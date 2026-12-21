@@ -1,0 +1,1 @@
+The composition of a CIRCULAR string: the de Bruijn graph is balanced, with no unbalanced start or end node. Your Eulerian path code must handle this case (for example by spelling the full cycle); any rotation with matching composition is accepted.

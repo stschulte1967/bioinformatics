@@ -1,0 +1,1 @@
+This test checks that your algorithm recognizes ascending runs of negative elements as adjacencies: a pair like (-5, -4) IS of the form (k, k+1), so the only breakpoints here are the two framing pairs (0, -5) and (-1, n+1).

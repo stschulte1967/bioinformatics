@@ -1,0 +1,1 @@
+Exactly ONE iteration on a two-symbol string: one E-step (forward-backward responsibilities) and one M-step. Note that the given transition rows need not sum to 1 exactly; use them as given.

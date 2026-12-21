@@ -1,0 +1,1 @@
+Three spectral vectors against one proteome with threshold 20: two of them clear it and the third does not, so your output should contain exactly the two winners.

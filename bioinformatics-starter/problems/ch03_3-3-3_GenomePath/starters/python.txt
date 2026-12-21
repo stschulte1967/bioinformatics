@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your genome_path function here, along with any subroutines you need
+def genome_path(path: list[str]) -> str:
+    """Forms the genome path formed by a collection of patterns."""
+    return ""

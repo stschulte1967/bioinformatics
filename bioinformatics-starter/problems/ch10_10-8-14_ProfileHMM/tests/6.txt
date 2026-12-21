@@ -1,0 +1,1 @@
+Two insertion columns in a row before the single match column: one row emits TWO symbols from I0 in succession, exercising the I0 -> I0 self-loop.

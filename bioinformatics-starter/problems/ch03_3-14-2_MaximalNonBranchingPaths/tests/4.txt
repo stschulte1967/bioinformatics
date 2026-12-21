@@ -1,0 +1,1 @@
+A node with out-degree 3 (node 2): each edge leaving it starts its own maximal path; one-edge paths like 2 3 are valid outputs.

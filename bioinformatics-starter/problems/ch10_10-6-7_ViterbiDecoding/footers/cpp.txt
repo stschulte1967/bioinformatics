@@ -1,0 +1,263 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// These includes are repeated deliberately: five C++ sections do not include
+// <iostream> themselves, and a header guard makes a second include free.
+#include <iostream>
+#include <ostream>
+#include <streambuf>
+#include <exception>
+#include <cstdio>
+#include <cstdarg>
+#include <vector>
+
+// Watches std::cout so the runner can tell whether the LEARNER printed
+// anything before the answer was emitted. Writes are forwarded as they
+// arrive, so output still appears in order and survives a timeout.
+class _AnswerWatch : public std::streambuf {
+public:
+  explicit _AnswerWatch(std::streambuf* inner) : _inner(inner) {}
+  bool used = false;
+
+protected:
+  int overflow(int ch) override {
+    if (ch == EOF) {
+      return 0;
+    }
+    used = true;
+    return _inner->sputc(static_cast<char>(ch));
+  }
+
+  std::streamsize xsputn(const char* text, std::streamsize count) override {
+    if (count > 0) {
+      used = true;
+    }
+    return _inner->sputn(text, count);
+  }
+
+  int sync() override { return _inner->pubsync(); }
+
+private:
+  std::streambuf* _inner;
+};
+
+static _AnswerWatch* _answerWatch = nullptr;
+static bool _answerStarted = false;
+
+static void _installAnswerWatch() {
+  std::cout << std::unitbuf;
+  _answerWatch = new _AnswerWatch(std::cout.rdbuf());
+  std::cout.rdbuf(_answerWatch);
+}
+
+// Emitted only when the learner actually printed, so quiet code produces the
+// answer alone and looks exactly as it did before any of this existed.
+static void _beginAnswer() {
+  if (_answerStarted) {
+    return;
+  }
+  _answerStarted = true;
+  if (_answerWatch != nullptr && _answerWatch->used) {
+    std::cout << "----- your answer is below -----" << "\n";
+  }
+}
+
+// The marker has to be decided AFTER the answer expression is evaluated, not
+// before: the footer's emission usually looks like
+//     std::cout << _Testing::run_test(input);
+// and C++17 sequences the left operand first, so a plain function returning
+// std::ostream& would test the watch before the learner's code had run and
+// miss every print. A proxy defers the check into operator<<, whose body runs
+// once both operands are evaluated.
+struct _AnswerProxy {
+  template <class T>
+  std::ostream& operator<<(const T& value) {
+    _beginAnswer();
+    return std::cout << value;
+  }
+
+  std::ostream& operator<<(std::ostream& (*manipulator)(std::ostream&)) {
+    _beginAnswer();
+    return std::cout << manipulator;
+  }
+};
+
+static _AnswerProxy _answerOut() { return _AnswerProxy(); }
+
+// Same ordering problem, same solution: the arguments are evaluated at the
+// call, so the learner's code has already run by the time the body marks.
+static int _answerPrintf(const char* format, ...) {
+  va_list args;
+  va_start(args, format);
+  va_list measure;
+  va_copy(measure, args);
+  int needed = std::vsnprintf(nullptr, 0, format, measure);
+  va_end(measure);
+  if (needed < 0) {
+    va_end(args);
+    return needed;
+  }
+  std::vector<char> buffer(static_cast<size_t>(needed) + 1);
+  std::vsnprintf(buffer.data(), buffer.size(), format, args);
+  va_end(args);
+  _beginAnswer();
+  std::cout << buffer.data();
+  return needed;
+}
+// --- END auto-generated runner support ---
+
+static inline std::string trim(std::string s){
+  auto notspace = [](unsigned char c){ return !std::isspace(c); };
+  s.erase(s.begin(), std::find_if(s.begin(), s.end(), notspace));
+  s.erase(std::find_if(s.rbegin(), s.rend(), notspace).base(), s.end());
+  return s;
+}
+
+static std::vector<std::string> split_blocks(const std::string& text){
+  std::vector<std::string> blocks;
+  std::string cur;
+  std::istringstream in(text);
+  std::string line;
+  while(std::getline(in, line)){
+    if(trim(line) == "--------"){
+      auto t = trim(cur);
+      if(!t.empty()) blocks.push_back(t);
+      cur.clear();
+    }else{
+      cur += line;
+      cur.push_back('\n');
+    }
+  }
+  auto t = trim(cur);
+  if(!t.empty()) blocks.push_back(t);
+  return blocks;
+}
+
+static std::vector<std::string> split_ws(const std::string& line){
+  std::istringstream in(line);
+  std::vector<std::string> toks;
+  std::string t;
+  while(in >> t) toks.push_back(t);
+  return toks;
+}
+
+static std::vector<char> parse_alphabet_chars(const std::string& line){
+  auto toks = split_ws(line);
+  std::vector<char> out;
+  out.reserve(toks.size());
+  for(const auto& t : toks){
+    out.push_back(t.empty() ? '\0' : t[0]);
+  }
+  return out;
+}
+
+static Matrix parse_matrix_dense(const std::string& block,
+                                 const std::vector<std::string>& row_symbols,
+                                 const std::vector<std::string>& col_symbols){
+  // read non-empty lines (preserve internal tabs/spaces)
+  std::istringstream in(block);
+  std::string line;
+  std::vector<std::string> lines;
+  while(std::getline(in, line)){
+    line = trim(line);
+    if(!line.empty()) lines.push_back(line);
+  }
+  if(lines.empty()) return {};
+
+  auto header = split_ws(lines[0]);
+
+  // allow extra leading token
+  if(header != col_symbols){
+    if(header.size() == col_symbols.size() + 1){
+      header.erase(header.begin());
+    }
+  }
+
+  std::unordered_map<std::string,int> rix;
+  rix.reserve(row_symbols.size());
+  for(int i=0;i<(int)row_symbols.size();i++) rix[row_symbols[i]] = i;
+
+  std::unordered_map<std::string,int> cix;
+  cix.reserve(col_symbols.size());
+  for(int j=0;j<(int)col_symbols.size();j++) cix[col_symbols[j]] = j;
+
+  int R = (int)row_symbols.size();
+  int C = (int)col_symbols.size();
+  Matrix M(R, std::vector<double>(C, 0.0));
+
+  for(size_t i=1;i<lines.size();i++){
+    auto toks = split_ws(lines[i]);
+    std::string row = toks[0];
+    int r = rix[row];
+    for(size_t j=1;j<toks.size();j++){
+      std::string col = header[j-1];
+      int c = cix[col];
+      M[r][c] = std::stod(toks[j]);
+    }
+  }
+  return M;
+}
+
+class _Testing{
+public:
+  static std::string read_all(std::istream& in){
+    std::string line, all;
+    while(std::getline(in, line)){
+      all += line;
+      all.push_back('\n');
+    }
+    if(!all.empty()) all.pop_back();
+    return all;
+  }
+
+  static std::tuple<std::string, std::vector<char>, std::vector<std::string>, Matrix, Matrix>
+  parse_input(const std::string& test_input){
+    auto blocks = split_blocks(test_input);
+    std::string x = trim(blocks[0]);
+    auto alphabet = parse_alphabet_chars(blocks[1]);
+    auto states = split_ws(blocks[2]);
+    auto transition = parse_matrix_dense(blocks[3], states, states);
+    // emission cols are alphabet symbols, but stored as chars; build col symbol strings
+    std::vector<std::string> alpha_cols;
+    alpha_cols.reserve(alphabet.size());
+    for(char a : alphabet) alpha_cols.push_back(std::string(1, a));
+    auto emission = parse_matrix_dense(blocks[4], states, alpha_cols);
+    return {x, alphabet, states, transition, emission};
+  }
+
+  static std::string run_test(const std::string& test_input){
+    auto [x, alphabet, states, transition, emission] = parse_input(test_input);
+    auto path = ViterbiDecoding(x, alphabet, states, transition, emission);
+    std::ostringstream out;
+    for(size_t i=0;i<path.size();i++){
+      if(i) out << "";
+      out << path[i];
+    }
+    return out.str();
+  }
+};
+
+int _guardedMain(){
+  auto test_input = _Testing::read_all(std::cin);
+  _answerOut() << _Testing::run_test(test_input);
+  return 0;
+}
+
+
+
+int main() {
+  _installAnswerWatch();
+  try {
+    return _guardedMain();
+  } catch (const std::exception& error) {
+    std::cout.flush();
+    std::cout << "\n" << "----- your code crashed; the error is below -----"
+              << "\n" << error.what() << std::endl;
+    return 0;
+  } catch (...) {
+    std::cout.flush();
+    std::cout << "\n" << "----- your code crashed; the error is below -----"
+              << "\n" << "an exception that is not a std::exception"
+              << std::endl;
+    return 0;
+  }
+}

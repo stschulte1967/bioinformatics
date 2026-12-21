@@ -1,0 +1,1 @@
+One row has a space in the second (insertion) column and one does not: the profile has one match column, and pseudocounts fill in every allowed edge of the diagram with nonzero probability, including D and I states that were never observed.

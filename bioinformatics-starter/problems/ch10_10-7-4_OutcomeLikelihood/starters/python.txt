@@ -1,0 +1,14 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your outcome_likelihood function here, along with any subroutines you need
+def outcome_likelihood(x: str, alphabet: list[str], states: list[str],
+                       transition: list[list[float]],
+                       emission: list[list[float]]) -> float:
+    """
+    Computes the probability Pr(x) that the HMM emits x using the forward algorithm.
+
+    transition[i][j] is the probability of transitioning from states[i] to states[j].
+    emission[i][j] is the probability of emitting alphabet[j] from states[i].
+    """
+    return 0.0

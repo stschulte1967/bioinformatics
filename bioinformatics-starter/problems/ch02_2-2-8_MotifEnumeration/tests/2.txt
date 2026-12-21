@@ -1,0 +1,1 @@
+This dataset checks for off-by-one errors, both at the beginning and at the end. The 3-mers ACG and CGT both appear perfectly in all 3 strings in Dna. Thus, if your output doesn’t contain ACG, you are most likely not counting the first k-mer of every string. Similarly, if your output doesn’t contain CGT, you are most likely not counting the last k-mer of every string.

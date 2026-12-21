@@ -1,0 +1,1 @@
+Pattern is a single symbol here, so its 1-neighborhood is the entire alphabet. This is the base case a recursive solution bottoms out on, and it should return A, C, G, and T rather than an empty collection or Pattern alone.

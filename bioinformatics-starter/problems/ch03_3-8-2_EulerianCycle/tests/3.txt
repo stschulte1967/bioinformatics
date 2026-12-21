@@ -1,0 +1,1 @@
+Node 0 has out-degree 2, so the cycle passes through node 0 twice; Hierholzer's algorithm must splice the second loop into the first.

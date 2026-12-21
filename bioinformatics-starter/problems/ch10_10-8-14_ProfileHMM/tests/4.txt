@@ -1,0 +1,1 @@
+The same alignment as the previous test but with a three-letter alphabet: the extra symbol C never occurs, so its emission column is all zeros.

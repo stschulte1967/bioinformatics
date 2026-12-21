@@ -1,0 +1,24 @@
+import sys
+import math
+
+# Please do not remove package declarations because these are used by the autograder.
+
+def profile_hmm(theta: float,
+                alphabet: list[str],
+                alignment: list[str]) -> tuple[list[str], list[str], list[list[float]], list[list[float]]]:
+    """
+    Construct a Profile HMM from a multiple sequence alignment.
+
+    Input:
+        theta: gap threshold for determining match vs insertion columns
+        alphabet: list of emission symbols (column order for emission matrix)
+        alignment: list of aligned sequences
+
+    Output:
+        states: list of state names in the exact order used by the matrices
+        alphabet_out: list of alphabet symbols in the exact order used by emission columns
+                      (typically this is just `alphabet` unchanged)
+        transition: dense matrix [n_states x n_states] aligned with `states` rows/cols
+        emission: dense matrix [n_states x n_alphabet] aligned with `states` rows and `alphabet_out` cols
+    """
+    return ([], [], [], [])

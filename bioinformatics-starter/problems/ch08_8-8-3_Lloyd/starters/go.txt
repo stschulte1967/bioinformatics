@@ -1,0 +1,18 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+)
+
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your Lloyd function here, along with any subroutines you need 
+func Lloyd(k, m int, data[][]float64 ) [][]float64 {
+  var _result0 [][]float64
+  return _result0
+}

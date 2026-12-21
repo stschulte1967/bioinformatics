@@ -1,0 +1,6 @@
+This dataset checks if your code correctly returns the final value in the
+array in the dynamic programming approach for solving this problem. It is
+possible that an off-by-one indexing error (could be related to confusing
+0/1 indexing) results in your code outputting the minimum number of coins
+needed to make change for money-1 instead of money. In this case your code
+will output 3, the answer for 11, instead of the correct answer, 4.

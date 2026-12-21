@@ -1,0 +1,11 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.Scanner;
+import java.util.List;
+import java.util.ArrayList;
+
+class solution {
+    // Insert your SpectralConvolution function here, along with any subroutines you need
+    public static List<Integer> SpectralConvolution(List<Integer> Spectrum) {
+        return null;
+    }
+}

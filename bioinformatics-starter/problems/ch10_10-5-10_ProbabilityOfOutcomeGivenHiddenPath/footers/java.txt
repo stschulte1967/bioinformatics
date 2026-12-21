@@ -1,0 +1,168 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// Types are named in full on purpose: this is appended AFTER the learner's
+// class, and Java requires every import to precede all type declarations.
+class _Runner {
+    static boolean learnerPrinted = false;
+    static boolean atLineStart = true;
+    static boolean answerStarted = false;
+    static java.io.PrintStream real = System.out;
+
+    static void watchStandardOut() {
+        java.io.OutputStream watching = new java.io.FilterOutputStream(real) {
+            @Override
+            public void write(int oneByte) throws java.io.IOException {
+                learnerPrinted = true;
+                atLineStart = (oneByte == '\n');
+                real.write(oneByte);
+            }
+
+            @Override
+            public void write(byte[] bytes, int offset, int length) throws java.io.IOException {
+                if (length > 0) {
+                    learnerPrinted = true;
+                    atLineStart = (bytes[offset + length - 1] == '\n');
+                }
+                real.write(bytes, offset, length);
+            }
+        };
+        System.setOut(new java.io.PrintStream(watching, true));
+    }
+
+    static void beginAnswer() {
+        if (answerStarted) {
+            return;
+        }
+        answerStarted = true;
+        if (learnerPrinted) {
+            if (!atLineStart) {
+                real.println();
+            }
+            real.println("----- your answer is below -----");
+        }
+    }
+
+    static void print(Object value) {
+        beginAnswer();
+        real.print(value);
+    }
+
+    static void println(Object value) {
+        beginAnswer();
+        real.println(value);
+    }
+
+    static void println() {
+        beginAnswer();
+        real.println();
+    }
+
+    static void printf(String format, Object... values) {
+        beginAnswer();
+        real.printf(format, values);
+    }
+
+    static void reportCrash(Throwable problem) {
+        beginAnswer();
+        real.flush();
+        real.println("----- your code crashed; the error is below -----");
+        real.println(problem);
+    }
+}
+// --- END auto-generated runner support ---
+public class Main {
+    static List<String> splitBlocks(String s) {
+        String[] parts = s.split("--------");
+        List<String> out = new ArrayList<>();
+        for (String p : parts) {
+            String t = p.trim();
+            if (!t.isEmpty()) out.add(t);
+        }
+        return out;
+    }
+
+    static String readAllStdin() throws IOException {
+        StringBuilder sb = new StringBuilder();
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        String line;
+        while ((line = br.readLine()) != null) sb.append(line).append("\n");
+        if (sb.length() > 0) sb.setLength(sb.length() - 1);
+        return sb.toString();
+    }
+
+    static char[] parseAlphabetChars(String block) {
+        String[] toks = block.trim().split("\\s+");
+        char[] out = new char[toks.length];
+        for (int i = 0; i < toks.length; i++) {
+            out[i] = toks[i].isEmpty() ? '\0' : toks[i].charAt(0);
+        }
+        return out;
+    }
+
+    static List<String> parsePathList(String block) {
+        // Path line typically like "ABABBBAAAA" (no spaces).
+        String s = block.trim();
+        List<String> out = new ArrayList<>(s.length());
+        for (int i = 0; i < s.length(); i++) {
+            out.add(String.valueOf(s.charAt(i)));
+        }
+        return out;
+    }
+
+    static double[][] parseEmissionMatrix(String block, List<String> states, char[] alphabet) {
+        int n = states.size();
+        int m = alphabet.length;
+
+        Map<String, Integer> rowIdx = new HashMap<>();
+        for (int i = 0; i < n; i++) rowIdx.put(states.get(i), i);
+
+        Map<Character, Integer> colIdx = new HashMap<>();
+        for (int j = 0; j < m; j++) colIdx.put(alphabet[j], j);
+
+        double[][] E = new double[n][m];
+
+        String[] lines = block.split("\\R");
+        List<String> cleaned = new ArrayList<>();
+        for (String ln : lines) {
+            ln = ln.trim();
+            if (!ln.isEmpty()) cleaned.add(ln);
+        }
+
+        String[] header = cleaned.get(0).trim().split("\\s+"); // alphabet tokens as strings
+
+        for (int i = 1; i < cleaned.size(); i++) {
+            String[] toks = cleaned.get(i).trim().split("\\s+");
+            String row = toks[0];
+            int ri = rowIdx.get(row);
+            for (int j = 1; j < toks.length; j++) {
+                char sym = header[j-1].charAt(0);
+                int cj = colIdx.get(sym);
+                E[ri][cj] = Double.parseDouble(toks[j]);
+            }
+        }
+        return E;
+    }
+
+    public static void _guardedMain(String[] args) throws Exception {
+        String input = readAllStdin();
+        List<String> blocks = splitBlocks(input);
+
+        String x = blocks.get(0).trim();
+        char[] alphabet = parseAlphabetChars(blocks.get(1));
+        List<String> path = parsePathList(blocks.get(2));
+        List<String> states = Arrays.asList(blocks.get(3).trim().split("\\s+"));
+        double[][] emission = parseEmissionMatrix(blocks.get(4), states, alphabet);
+
+        _Runner.print(solution.ProbabilityOfOutcomeGivenHiddenPath(x, alphabet, path, states, emission));
+    }
+
+    public static void main(String[] args) {
+        _Runner.watchStandardOut();
+        try {
+            _guardedMain(args);
+        } catch (Throwable problem) {
+            _Runner.reportCrash(problem);
+        }
+    }
+
+}

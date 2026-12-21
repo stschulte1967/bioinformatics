@@ -1,0 +1,30 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+# Standard integer mass table (plus toy X=4, Z=5)
+AMINO_ACID_MASSES = {
+    'G': 57, 'A': 71, 'S': 87, 'P': 97, 'V': 99,
+    'T': 101, 'C': 103, 'I': 113, 'L': 113, 'N': 114, 'D': 115,
+    'K': 128, 'Q': 128, 'E': 129, 'M': 131, 'H': 137,
+    'F': 147, 'R': 156, 'Y': 163, 'W': 186,
+    'X': 4, 'Z': 5
+}
+
+# Insert your spectral_alignment function here, along with any subroutines you need
+def spectral_alignment(peptide: str, spectral_vector: list[int], k: int) -> str:
+    """
+    Solves the Spectral Alignment Problem.
+
+    Finds a modified version of peptide with up to k modifications that maximizes
+    the score against the spectral vector. A modification changes one amino acid's
+    mass by some integer delta != 0.
+
+    Output format: amino acids are listed in order; modified ones are followed by
+    (+delta) or (delta) in parentheses. E.g. 'XX(-1)Z(+2)' means X unchanged,
+    X with delta=-1, Z with delta=+2.
+
+    The modified peptide must have total mass equal to len(spectral_vector).
+    Each modification must leave its amino acid with positive mass
+    (delta > -mass of the original amino acid).
+    """
+    return ""

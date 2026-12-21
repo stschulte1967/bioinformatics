@@ -1,0 +1,1 @@
+This dataset checks that your output only contains a single k-mer. Notice that there are technically two solutions to the problem (AAG and AAT are equally optimal), but the problem specifically states to only return a single output (you can arbitrarily pick any optimal solution).

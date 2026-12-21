@@ -1,0 +1,1 @@
+This test checks that your algorithm is able to apply 2-break on the colored edges and only affect the edges that are being switched and nothing else. Additionally, if you do not replace (8, 5) and (7, 9) with (5, 7) and (8, 9), the correct edges are not being swapped.

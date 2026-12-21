@@ -1,0 +1,1 @@
+A single-symbol outcome over a one-letter alphabet: the answer is one emission probability, which is 1 here. Note that transition probabilities play no role in Pr(x|pi).

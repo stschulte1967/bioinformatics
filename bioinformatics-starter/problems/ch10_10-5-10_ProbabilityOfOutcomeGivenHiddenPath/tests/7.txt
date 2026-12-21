@@ -1,0 +1,1 @@
+State A emits x with probability 1 and y with probability 0, and the path visits only A while the outcome ends in y. One zero factor makes the whole product zero: the correct answer is exactly 0.

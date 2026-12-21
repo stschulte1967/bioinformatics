@@ -1,0 +1,1 @@
+State B never appears in the path: an unvisited state gets UNIFORM rows, 1/2 in the transition matrix and 1/2 in the emission matrix. (The same convention the sample dataset uses for state C.)

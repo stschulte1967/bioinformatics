@@ -1,0 +1,1 @@
+A length-186 vector with a low threshold of 1. Several candidate peptides' running scores leave the table; if you get 7 instead of 3, your dynamic program keeps negative running scores.

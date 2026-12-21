@@ -1,0 +1,121 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// Types are named in full on purpose: this is appended AFTER the learner's
+// class, and Java requires every import to precede all type declarations.
+class _Runner {
+    static boolean learnerPrinted = false;
+    static boolean atLineStart = true;
+    static boolean answerStarted = false;
+    static java.io.PrintStream real = System.out;
+
+    static void watchStandardOut() {
+        java.io.OutputStream watching = new java.io.FilterOutputStream(real) {
+            @Override
+            public void write(int oneByte) throws java.io.IOException {
+                learnerPrinted = true;
+                atLineStart = (oneByte == '\n');
+                real.write(oneByte);
+            }
+
+            @Override
+            public void write(byte[] bytes, int offset, int length) throws java.io.IOException {
+                if (length > 0) {
+                    learnerPrinted = true;
+                    atLineStart = (bytes[offset + length - 1] == '\n');
+                }
+                real.write(bytes, offset, length);
+            }
+        };
+        System.setOut(new java.io.PrintStream(watching, true));
+    }
+
+    static void beginAnswer() {
+        if (answerStarted) {
+            return;
+        }
+        answerStarted = true;
+        if (learnerPrinted) {
+            if (!atLineStart) {
+                real.println();
+            }
+            real.println("----- your answer is below -----");
+        }
+    }
+
+    static void print(Object value) {
+        beginAnswer();
+        real.print(value);
+    }
+
+    static void println(Object value) {
+        beginAnswer();
+        real.println(value);
+    }
+
+    static void println() {
+        beginAnswer();
+        real.println();
+    }
+
+    static void printf(String format, Object... values) {
+        beginAnswer();
+        real.printf(format, values);
+    }
+
+    static void reportCrash(Throwable problem) {
+        beginAnswer();
+        real.flush();
+        real.println("----- your code crashed; the error is below -----");
+        real.println(problem);
+    }
+}
+// --- END auto-generated runner support ---
+public class Main {
+    public static Map<Integer, List<Integer>> parseInput(String testInput) {
+        Map<Integer, List<Integer>> Graph = new LinkedHashMap<Integer, List<Integer>>();
+        for (String line : testInput.split("\n")) {
+            String stripped = line.trim();
+            if (stripped.isEmpty() || !stripped.contains(":")) {
+                continue;
+            }
+            int colon = stripped.indexOf(':');
+            int node = Integer.parseInt(stripped.substring(0, colon).trim());
+            List<Integer> successors = new ArrayList<Integer>();
+            for (String token : stripped.substring(colon + 1).trim().split("\\s+")) {
+                if (!token.isEmpty()) {
+                    successors.add(Integer.parseInt(token));
+                }
+            }
+            Graph.put(node, successors);
+        }
+        return Graph;
+    }
+
+    public static String formatted(List<Integer> result) {
+        return result.stream().map(Object::toString).collect(Collectors.joining(" "));
+    }
+
+    public static void run_test() throws IOException {
+        BufferedReader reader = new BufferedReader(new InputStreamReader(System.in));
+        StringBuilder builder = new StringBuilder();
+        String line;
+        while ((line = reader.readLine()) != null) {
+            builder.append(line).append("\n");
+        }
+        _Runner.println(formatted(solution.TopologicalOrdering(parseInput(builder.toString()))));
+    }
+
+    public static void _guardedMain(String[] args) throws Exception {
+        run_test();
+    }
+
+    public static void main(String[] args) {
+        _Runner.watchStandardOut();
+        try {
+            _guardedMain(args);
+        } catch (Throwable problem) {
+            _Runner.reportCrash(problem);
+        }
+    }
+
+}

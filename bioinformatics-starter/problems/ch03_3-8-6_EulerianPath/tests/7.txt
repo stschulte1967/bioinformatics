@@ -1,0 +1,1 @@
+Parallel edges: 0 -> 1 appears twice; the path starts at 0, uses both copies, and ends with the edge 1 -> 2.

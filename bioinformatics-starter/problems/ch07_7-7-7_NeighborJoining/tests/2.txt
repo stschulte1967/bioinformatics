@@ -1,0 +1,1 @@
+This dataset will produce a tree where all edges are equal. This unrooted tree only has 3 leaves. Have you observed anything different here?

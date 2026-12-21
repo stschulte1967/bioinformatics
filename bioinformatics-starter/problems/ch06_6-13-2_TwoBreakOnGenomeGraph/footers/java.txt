@@ -1,0 +1,116 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// Types are named in full on purpose: this is appended AFTER the learner's
+// class, and Java requires every import to precede all type declarations.
+class _Runner {
+    static boolean learnerPrinted = false;
+    static boolean atLineStart = true;
+    static boolean answerStarted = false;
+    static java.io.PrintStream real = System.out;
+
+    static void watchStandardOut() {
+        java.io.OutputStream watching = new java.io.FilterOutputStream(real) {
+            @Override
+            public void write(int oneByte) throws java.io.IOException {
+                learnerPrinted = true;
+                atLineStart = (oneByte == '\n');
+                real.write(oneByte);
+            }
+
+            @Override
+            public void write(byte[] bytes, int offset, int length) throws java.io.IOException {
+                if (length > 0) {
+                    learnerPrinted = true;
+                    atLineStart = (bytes[offset + length - 1] == '\n');
+                }
+                real.write(bytes, offset, length);
+            }
+        };
+        System.setOut(new java.io.PrintStream(watching, true));
+    }
+
+    static void beginAnswer() {
+        if (answerStarted) {
+            return;
+        }
+        answerStarted = true;
+        if (learnerPrinted) {
+            if (!atLineStart) {
+                real.println();
+            }
+            real.println("----- your answer is below -----");
+        }
+    }
+
+    static void print(Object value) {
+        beginAnswer();
+        real.print(value);
+    }
+
+    static void println(Object value) {
+        beginAnswer();
+        real.println(value);
+    }
+
+    static void println() {
+        beginAnswer();
+        real.println();
+    }
+
+    static void printf(String format, Object... values) {
+        beginAnswer();
+        real.printf(format, values);
+    }
+
+    static void reportCrash(Throwable problem) {
+        beginAnswer();
+        real.flush();
+        real.println("----- your code crashed; the error is below -----");
+        real.println(problem);
+    }
+}
+// --- END auto-generated runner support ---
+
+class Main {
+    public static void _guardedMain(String[] args) throws Exception {
+        Scanner scanner = new Scanner(System.in);
+        String input = scanner.nextLine();
+        String input2 = scanner.nextLine();
+        String[] parts = input2.split(",\\s*");
+        int i1 = Integer.parseInt(parts[0]);
+        int i2 = Integer.parseInt(parts[1]);
+        int i3 = Integer.parseInt(parts[2]);
+        int i4 = Integer.parseInt(parts[3]);
+
+        String[] pairs = input.substring(1, input.length() - 1).split("\\), \\(");
+        List<int[]> pairsList = new ArrayList<>();
+        for (String pair : pairs) {
+            String[] nums = pair.split(", ");
+            int[] pairArr = new int[2];
+            pairArr[0] = Integer.parseInt(nums[0]);
+            pairArr[1] = Integer.parseInt(nums[1]);
+            pairsList.add(pairArr);
+        }
+        int[][] pairsArr = pairsList.toArray(new int[0][0]);
+        List<int[]> result = solution.TwoBreakOnGenomeGraph(pairsArr, i1, i2, i3, i4);
+        StringBuilder sb = new StringBuilder();
+        for (int[] pair : result) {
+            if (sb.length() > 0) {
+                sb.append(", ");
+            }
+            sb.append("(").append(pair[0]).append(", ").append(pair[1]).append(")");
+        }
+        String formattedResult = sb.toString();
+        _Runner.println(formattedResult);
+    }
+
+    public static void main(String[] args) {
+        _Runner.watchStandardOut();
+        try {
+            _guardedMain(args);
+        } catch (Throwable problem) {
+            _Runner.reportCrash(problem);
+        }
+    }
+
+}

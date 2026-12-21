@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your contig_generation function here, along with any subroutines you need
+def contig_generation(patterns: list[str]) -> list[str]:
+    """Generates contigs from a list of patterns."""
+    return []

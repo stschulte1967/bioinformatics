@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your trie_matching function here, along with any subroutines you need
+def trie_matching(text: str, patterns: list[str]) -> dict[str, list[int]]:
+    """
+    Find all starting positions in Text where a string from Patterns appears as a substring.
+    """
+    return {}

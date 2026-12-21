@@ -1,0 +1,1 @@
+The second row has a space symbol in the first match column followed by a symbol in the insertion region after it, so its path passes directly from a deletion state to an insertion state (D1 -> I1). Make sure your transition matrix counts these D -> I transitions; deletion states have edges to the insertion state of the same column, not only to the next match/deletion states.

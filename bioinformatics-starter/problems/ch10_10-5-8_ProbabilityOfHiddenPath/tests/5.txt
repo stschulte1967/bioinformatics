@@ -1,0 +1,1 @@
+Four states instead of two, including several zero transition probabilities that the path avoids. Remember that the initial factor is 1/(number of states), which is 1/4 here, not 1/2.

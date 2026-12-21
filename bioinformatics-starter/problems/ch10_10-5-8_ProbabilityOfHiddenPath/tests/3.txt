@@ -1,0 +1,1 @@
+This HMM has a deterministic state A: Pr(A -> A) = 1 and Pr(A -> B) = 0. The path AAB ends with the forbidden transition A -> B, so its probability is exactly 0.

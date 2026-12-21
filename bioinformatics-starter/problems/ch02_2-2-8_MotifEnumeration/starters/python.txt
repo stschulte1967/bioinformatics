@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your motif_enumeration function here, along with any subroutines you need
+def motif_enumeration(dna: list[str], k: int, d: int) -> list[str]:
+    """Implements the MotifEnumeration algorithm."""
+    return []

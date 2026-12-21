@@ -1,0 +1,18 @@
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "strings"
+  "strconv"
+  "os"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your FindClumps function here, along with any subroutines you need
+func FindClumps(Genome string, k int, L int, t int) []string {
+  var _result0 []string
+  return _result0
+}
+    

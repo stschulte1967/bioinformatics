@@ -1,0 +1,21 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    // Insert your MiddleEdge function here, along with any subroutines you need
+    public static Tuple[] MiddleEdge(double matchReward, double mismatchPenalty,
+                                     double indelPenalty, String s, String t) {
+        return null;
+    }
+
+    public static class Tuple {
+        int first;
+        int second;
+
+        Tuple(int first, int second) {
+            this.first = first;
+            this.second = second;
+      }
+    }
+}

@@ -1,0 +1,1 @@
+A length-128 vector against a short proteome: the best peptide is the two-amino-acid substring GA.

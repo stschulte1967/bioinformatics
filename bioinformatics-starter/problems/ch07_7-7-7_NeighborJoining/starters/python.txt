@@ -1,0 +1,12 @@
+import sys
+import itertools as it
+
+# Please do not remove package declarations because these are used by the autograder.
+
+
+# Insert your neighbor_joining function here, along with any subroutines you need
+def neighbor_joining(
+        distance_matrix: list[list[int]]) -> dict[tuple[int, int], float]:
+    # Returns a dictionary mapping each edge (parent, child) to its weight,
+    # which is a decimal number.
+    return {}

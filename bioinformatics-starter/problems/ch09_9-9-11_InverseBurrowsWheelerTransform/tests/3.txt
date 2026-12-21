@@ -1,0 +1,1 @@
+The transform is a single character repeated ten times, which is the opposite extreme: every A has to be matched to the right occurrence of A, so the occurrence ranks carry all of the information. A solution that maps characters by identity rather than by their rank will loop or rebuild the wrong string here.

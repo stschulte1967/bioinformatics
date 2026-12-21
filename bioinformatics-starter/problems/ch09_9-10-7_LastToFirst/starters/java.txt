@@ -1,0 +1,10 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    // Insert your LastToFirst function here, along with any subroutines you need
+    public static int LastToFirst(String Transform, int i) {
+        return 0;
+    }
+}

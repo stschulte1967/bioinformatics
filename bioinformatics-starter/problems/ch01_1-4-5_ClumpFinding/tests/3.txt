@@ -1,0 +1,1 @@
+This dataset checks if your code has an off-by-one error when checking k-mers within an L-window. Notice that, for each 1-mer (A, C, G, and T), there are 3 nucleotides between the first and second occurrence. In other words, each nucleotide occurs twice in a specific 5-window: once at the beginning of the 5-window, and once at the end: ACGTACGT ACGTACGT ACGTACGT ACGTACGT.

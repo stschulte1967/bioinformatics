@@ -1,0 +1,16 @@
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+  "strconv"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your PatternToNumber function here, along with any subroutines you need
+func PatternToNumber(Pattern string) int {
+  var _result0 int
+  return _result0
+}

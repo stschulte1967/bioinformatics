@@ -1,0 +1,1 @@
+Ten 3-mers including a duplicated pattern (TCT appears twice). Each distinct pattern gets at most one line of output, and TCT's line lists both of its overlap neighbors.

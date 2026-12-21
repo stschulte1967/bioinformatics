@@ -1,0 +1,1 @@
+Two states over a short string for ten iterations: Viterbi learning converges to a fixed point within a few iterations here; extra iterations must not change the answer.

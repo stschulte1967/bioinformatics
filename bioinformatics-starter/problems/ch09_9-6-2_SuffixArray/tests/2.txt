@@ -1,0 +1,1 @@
+Text repeats the block AATC, so pairs of suffixes agree for four characters and their relative order is decided only by what follows. Comparing suffixes by their first character, or truncating the comparison at a fixed length, gets this array wrong even though it works on text without repeats.

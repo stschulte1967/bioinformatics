@@ -1,0 +1,1 @@
+This test checks your algorithm when the 2-break distance is maximal (n − 1).

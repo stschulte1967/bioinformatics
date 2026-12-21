@@ -1,0 +1,16 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strconv"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your KUniversalString function here, along with any subroutines you need 
+func KUniversalString( k int) string{
+  var _result0 string
+  return _result0
+}

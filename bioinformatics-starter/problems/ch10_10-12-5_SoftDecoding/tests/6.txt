@@ -1,0 +1,1 @@
+FIVE states, all of which emit the single observed symbol with probability 1: the responsibilities equal the (uniform) initial distribution, 0.2 each.

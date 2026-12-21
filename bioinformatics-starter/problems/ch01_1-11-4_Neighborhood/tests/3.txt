@@ -1,0 +1,1 @@
+Every symbol of Pattern is the same, so the 1-neighborhood is as large as it can be for a 3-mer: Pattern itself plus three positions times three replacement symbols, ten strings in all. If you return nine, you have left Pattern out of its own neighborhood; if you return thirteen, you are counting the unchanged symbol at each position as a substitution.

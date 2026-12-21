@@ -1,0 +1,1 @@
+One symbol, two states: the responsibilities are proportional to (1/2) * emission, normalized; no transitions are involved for a length-1 outcome.

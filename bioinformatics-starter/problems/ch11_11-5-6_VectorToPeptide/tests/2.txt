@@ -1,0 +1,1 @@
+A vector with a single 1 in its final position: the whole vector is one amino acid, glycine.

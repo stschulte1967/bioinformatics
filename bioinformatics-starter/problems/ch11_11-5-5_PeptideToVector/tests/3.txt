@@ -1,0 +1,1 @@
+Two amino acids: 1s at the two prefix masses 57 and 128, and the vector's length equals the total mass.

@@ -1,0 +1,1 @@
+This dataset gives you another perspective on a 3-degree node. We have learned about the degree of a node. For example, a leaf is a node with degree 1 while an internal node is with degree 3. However, what if the edge weight between the 2 3-degree nodes is 0? This means, technically, we could represent a tree having nodes with degree higher than 3.

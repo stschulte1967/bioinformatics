@@ -1,0 +1,1 @@
+Text1 and Text2 are completely different (no shared characters).

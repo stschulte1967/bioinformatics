@@ -1,0 +1,1 @@
+This test checks that your algorithm produces a one-step scenario when the two genomes are a single 2-break apart. Note that P and Q are the FIRST TWO lines of the input; the grader reads exactly those two lines.

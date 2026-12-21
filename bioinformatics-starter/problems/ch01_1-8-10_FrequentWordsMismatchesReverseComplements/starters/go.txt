@@ -1,0 +1,17 @@
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+  "strconv"
+  "strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your FrequentWordsMismatchesReverseComplements function here, along with any subroutines you need 
+func FrequentWordsMismatchesReverseComplements(Text string, k int, d int) []string {
+  var _result0 []string
+  return _result0
+}

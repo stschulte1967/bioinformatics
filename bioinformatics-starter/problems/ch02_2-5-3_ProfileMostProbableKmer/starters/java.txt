@@ -1,0 +1,14 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.Scanner;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Arrays;
+
+class solution {
+    // Insert your ProfileMostProbableKmer function here, along with any subroutines you need.
+    // The first index in the profile matrix represents the row (indexed 0 to 3) and the 
+    // second index represents the column.
+    public static String ProfileMostProbableKmer(String text, int k, double[][] profile) {
+        return "";
+    }
+}

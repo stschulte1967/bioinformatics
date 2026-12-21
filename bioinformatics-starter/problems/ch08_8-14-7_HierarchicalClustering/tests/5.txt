@@ -1,0 +1,1 @@
+A chain-like dataset: one growing cluster keeps absorbing its nearest remaining neighbor, one point at a time. This stresses the average-distance update as cluster sizes become unequal.

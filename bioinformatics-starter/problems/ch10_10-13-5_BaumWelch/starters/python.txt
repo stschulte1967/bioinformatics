@@ -1,0 +1,15 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your baum_welch function here, along with any subroutines you need
+def baum_welch(num_iterations: int, x: str, alphabet: list[str],
+               states: list[str], transition: list[list[float]],
+               emission: list[list[float]]) -> tuple[list[list[float]], list[list[float]]]:
+    """
+    Implements Baum-Welch learning for estimating the parameters of an HMM.
+
+    Returns (transition, emission) after num_iterations iterations, where:
+        transition[i][j] is the probability of transitioning from states[i] to states[j].
+        emission[i][j] is the probability of emitting alphabet[j] from states[i].
+    """
+    return ([], [])

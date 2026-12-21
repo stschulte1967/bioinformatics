@@ -1,0 +1,1 @@
+This four-leaf matrix joins leaves 0 and 1 under one internal node and leaves 2 and 3 under the other, with a single internal edge of length 4 between them. Every limb has a different length, so the dataset checks the arithmetic of the neighbor-joining formula and not just which pair your code decides to join first.

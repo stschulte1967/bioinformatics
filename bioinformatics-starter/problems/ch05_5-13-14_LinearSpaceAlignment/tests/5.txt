@@ -1,0 +1,1 @@
+A high mismatch penalty (10) against a cheap indel penalty (1) forces the optimal alignment to prefer long runs of gaps over mismatched columns. Runs of indels straddle the half-way row where the recursion splits, so this checks that you stitch the two halves together without dropping or duplicating a column.

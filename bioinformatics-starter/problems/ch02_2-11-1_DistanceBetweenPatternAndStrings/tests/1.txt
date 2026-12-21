@@ -1,0 +1,1 @@
+This dataset checks that you are able to identify mismatches between Pattern and individual sequences in Dna when the mismatch occurs in the beginning, middle, and end of the sequence.

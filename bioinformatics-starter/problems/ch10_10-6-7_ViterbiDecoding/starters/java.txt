@@ -1,0 +1,15 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    // Insert your ViterbiDecoding function here, along with any subroutines you need
+    public static List<String> ViterbiDecoding(String x,
+                                               char[] alphabet,
+                                               List<String> states,
+                                               double[][] transition,
+                                               double[][] emission) {
+        List<String> path = new ArrayList<>();
+        return path;
+    }
+}

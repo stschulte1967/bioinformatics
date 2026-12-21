@@ -1,0 +1,1 @@
+This test checks that your algorithm counts pairs of consecutive negative elements correctly: a pair like (-1, -2) is NOT of the form (k, k+1), so every consecutive pair in this permutation is a breakpoint, including the two framing pairs.

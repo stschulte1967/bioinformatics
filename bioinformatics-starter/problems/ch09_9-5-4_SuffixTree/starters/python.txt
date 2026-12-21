@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your suffix_tree function here, along with any subroutines you need
+def suffix_tree(text: str) -> list[str]:
+    """
+    Construct a suffix tree from the given text.
+    """
+    return []

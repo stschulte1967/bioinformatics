@@ -1,0 +1,1 @@
+The cyclospectrum of the peptide 160-170 with one false mass (58) added. With M = 1, ties keep only 160 and 170 as candidate masses, so the answer is 160-170 or its rotation. Checks that you select the top M convolution elements (with ties) correctly.

@@ -1,0 +1,1 @@
+The first column is an insertion column and the second a match column: one row passes I0 -> D1 (space in the match column), and the pseudocount step gives D1 nonzero transitions to I1, M2... even though D1 -> E was the only observed exit.

@@ -1,0 +1,1 @@
+A very stiff beta on well-separated one-dimensional data. As beta grows, the partition function drives every responsibility toward 0 or 1, so soft k-means converges on the same answer that hard k-means (the Lloyd algorithm) would give: the mean of the high group and the mean of the low group. Compare this with the next test.

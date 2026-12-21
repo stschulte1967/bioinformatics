@@ -1,0 +1,1 @@
+This dataset checks that you are able to identify perfect matches of Pattern within individual sequences of Dna when Pattern occurs in the beginning, middle, and end of the sequence.

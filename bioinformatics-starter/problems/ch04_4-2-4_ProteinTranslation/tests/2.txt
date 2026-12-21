@@ -1,0 +1,1 @@
+An RNA string with only a single codon between the start codon and the stop codon. Checks that your code handles very short coding regions and does not include the stop codon in the translated peptide.

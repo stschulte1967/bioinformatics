@@ -1,0 +1,9 @@
+import sys
+from typing import Iterable
+from itertools import combinations
+# Insert your hierarchical_clustering function here, along with any subroutines you need
+def hierarchical_clustering(n: int, D: list[list[float]]) -> list[list[int]]:
+    """
+    Implement hierarchical clustering algorithm.
+    """
+    return []

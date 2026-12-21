@@ -1,0 +1,1 @@
+This test checks that your algorithm is able to identify all the colored edges present in a genome, where both genomes are all positive. If the edges are identified incorrectly, then it is likely an issue in the algorithm with identifying the edges and not direction.

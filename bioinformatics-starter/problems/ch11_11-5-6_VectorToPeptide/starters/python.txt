@@ -1,0 +1,20 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+# Mass-to-amino-acid lookup (for ambiguous masses 113 and 128, any choice is accepted)
+MASS_TO_AMINO_ACID = {
+    4: 'X', 5: 'Z', 57: 'G', 71: 'A', 87: 'S', 97: 'P', 99: 'V',
+    101: 'T', 103: 'C', 113: 'L', 114: 'N', 115: 'D',
+    128: 'Q', 129: 'E', 131: 'M', 137: 'H',
+    147: 'F', 156: 'R', 163: 'Y', 186: 'W'
+}
+
+# Insert your vector_to_peptide function here, along with any subroutines you need
+def vector_to_peptide(vec: list[int]) -> str:
+    """
+    Converts a binary peptide vector into an amino acid string.
+
+    The vector has a 1 at each prefix mass position.
+    Returns a peptide whose peptide vector matches the input.
+    """
+    return ""

@@ -1,0 +1,7 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your convolution_cyclopeptide_sequencing function here, along with any subroutines you need
+def convolution_cyclopeptide_sequencing(spectrum: list[int], m: int, n: int) -> list[int]:
+    return []

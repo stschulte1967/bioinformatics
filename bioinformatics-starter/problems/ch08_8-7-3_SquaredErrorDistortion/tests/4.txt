@@ -1,0 +1,1 @@
+One-dimensional data with three centers. Several data points tie between centers or sit exactly on one; the distortion works out to a small value (1.333). If you got something larger, check that you take the minimum over centers before squaring and averaging.

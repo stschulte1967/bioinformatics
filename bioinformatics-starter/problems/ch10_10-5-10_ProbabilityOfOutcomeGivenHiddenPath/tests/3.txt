@@ -1,0 +1,1 @@
+A two-symbol outcome emitted by the path AB: the answer is the product of exactly two emission factors, Pr(x|A) * Pr(x|B).

@@ -1,0 +1,20 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+sys.setrecursionlimit(100000)
+
+# Insert your large_parsimony_nni function here, along with any subroutines you need
+def large_parsimony_nni(n: int, adj: dict) -> list:
+    """
+    Solves the Large Parsimony Problem using the NNI heuristic.
+
+    Parameters:
+        n: number of leaves
+        adj: adjacency dict mapping node -> list of neighbors.
+             Leaf nodes are DNA strings; internal nodes are integers.
+
+    Returns a list of (parsimony_score, labels_dict, adj_dict) tuples,
+    one per NNI improvement step. Does NOT include the initial tree.
+    Stops when no NNI gives a strictly lower parsimony score.
+    """
+    return []

@@ -1,0 +1,1 @@
+A chain. Every node except the first has exactly one incoming edge, so exactly one topological ordering exists and your answer must be that one. A good check that you remove edges as you go: if you never decrement in-degrees, no node after 0 will ever become a candidate.

@@ -1,0 +1,19 @@
+import sys
+import math
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your profile_hmm_with_pseudocounts function here, along with any subroutines you need
+def profile_hmm_with_pseudocounts(theta: float, sigma: float,
+                                  alphabet: list[str],
+                                  alignment: list[str]) -> tuple[list[str], list[str], list[list[float]], list[list[float]]]:
+    """
+    Build a Profile HMM with pseudocounts from a multiple alignment.
+
+    Output:
+        states: state names in the exact order used by the matrices
+        alphabet_out: alphabet symbols in the exact order used by emission columns
+        transition: [n_states x n_states] float matrix aligned with `states`
+        emission: [n_states x n_alphabet] float matrix aligned with `states` and `alphabet_out`
+    """
+    return ([], [], [], [])

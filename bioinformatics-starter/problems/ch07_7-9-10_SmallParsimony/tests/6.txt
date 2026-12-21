@@ -1,0 +1,1 @@
+This dataset tests your dynamic programming code logic. Your code would need to, for each position in the sequence, consider the whole tree to get the global optimal solution.

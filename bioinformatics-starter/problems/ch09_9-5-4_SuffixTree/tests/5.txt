@@ -1,0 +1,1 @@
+A larger (but still readable) 94-character text: a mix of unique and repeated substrings, so the tree has both leaf edges running to the terminal $ and internal edges with multi-symbol labels.

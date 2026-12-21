@@ -1,0 +1,1 @@
+Both centers are themselves points of the dataset, so those two points contribute zero to the distortion. Remember that every point contributes the SQUARED distance to its nearest center, and the total is divided by the number of data points n (here n = 6, not n = 8: the centers above the dash are not data points).

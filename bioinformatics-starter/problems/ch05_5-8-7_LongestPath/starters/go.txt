@@ -1,0 +1,18 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strconv"
+    "strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your LongestPath function here, along with any subroutines you need
+func LongestPath(G [][3]int, s int, t int) (int, []int){
+  var _result0 int
+  var _result1 []int
+  return _result0, _result1
+}

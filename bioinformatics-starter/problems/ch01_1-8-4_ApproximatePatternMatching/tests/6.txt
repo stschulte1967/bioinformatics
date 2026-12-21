@@ -1,0 +1,1 @@
+This dataset checks if you are only counting instances of Pattern with less than d mismatches (as opposed to instances of Pattern with less than or equal to d mismatches).

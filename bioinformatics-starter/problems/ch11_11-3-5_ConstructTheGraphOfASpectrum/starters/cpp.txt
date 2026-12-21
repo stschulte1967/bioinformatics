@@ -1,0 +1,49 @@
+#include <iostream>
+#include <string>
+#include <tuple>
+#include <sstream>
+#include <ranges>
+#include <vector>
+#include <algorithm>
+#include <numeric>
+#include <cassert>
+#include <set>
+#include <map>
+#include <unordered_map>
+#include <unordered_set>
+#include <functional>
+#include <utility>
+#include <array>
+#include <deque>
+#include <queue>
+#include <stack>
+#include <cstdint>
+#include <cstring>
+#include <cmath>
+#include <limits>
+#include <optional>
+#include <variant>
+// Please do not remove package declarations because these are used by the autograder.
+
+struct Edge {
+    int src, dst;
+    char label;
+};
+
+// Standard integer mass table for the 20 amino acids
+// Available as a convenience; you may build your own.
+inline const std::map<int, char>& AminoMassTable() {
+    static const std::map<int, char> table = {
+        {57,'G'},{71,'A'},{87,'S'},{97,'P'},{99,'V'},
+        {103,'C'},{101,'T'},{113,'I'},{114,'N'},
+        {115,'D'},{128,'K'},{129,'E'},{131,'M'},
+        {137,'H'},{147,'F'},{156,'R'},{163,'Y'},{186,'W'}
+    };
+    return table;
+}
+
+// Insert your SpectrumGraph function here, along with any subroutines you need
+// Returns edges (src, dst, amino_acid_label) where dst - src equals an amino acid mass.
+std::vector<Edge> SpectrumGraph(const std::vector<int>& spectrum) {
+  return {};
+}

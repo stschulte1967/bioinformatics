@@ -1,0 +1,19 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "sort"
+    "strconv"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+type kMerEdgelist map[string][]string
+
+// Insert your DeBruijnString function here, along with any subroutines you need 
+func DeBruijnString( text string,  k int ) kMerEdgelist{
+  var _result0 kMerEdgelist
+  return _result0
+}

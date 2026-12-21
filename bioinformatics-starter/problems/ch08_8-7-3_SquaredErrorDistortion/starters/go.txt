@@ -1,0 +1,18 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+)
+
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your FarthestFirstTraversal function here, along with any subroutines you need 
+func SquaredErrorDistortion(k, m int, enters [][]float64, data [][]float64 ) float64 {
+  var _result0 float64
+  return _result0
+}

@@ -1,0 +1,18 @@
+
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+  "strconv"
+  "strings"
+)
+
+// Please do not remove package imports because these are used by the autograder.
+
+// Insert your KmerComposition function here, along with any subroutines you need
+func KmerComposition(Text string, k int) []string {
+  var _result0 []string
+  return _result0
+}

@@ -1,0 +1,16 @@
+package main
+
+import (
+    "bufio"
+    "fmt"
+    "os"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your ReverseComplement function here, along with any subroutines you need
+func ReverseComplement(Pattern string) string {
+  var _result0 string
+  return _result0
+}
+  

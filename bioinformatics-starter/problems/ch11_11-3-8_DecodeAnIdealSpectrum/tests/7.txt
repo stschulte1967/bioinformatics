@@ -1,0 +1,1 @@
+NG and GN tie: this ideal spectrum has two decodings that are reversals of each other, and the checker accepts any of them.

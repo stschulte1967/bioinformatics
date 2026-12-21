@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your gapped_genome_path function here, along with any subroutines you need
+def gapped_genome_path(gapped_patterns: list[tuple[str, str]], k: int, d: int) -> str:
+    """Constructs a genome path from gapped patterns."""
+    return ""

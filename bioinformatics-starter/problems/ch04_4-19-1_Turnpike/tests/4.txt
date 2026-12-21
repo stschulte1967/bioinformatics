@@ -1,0 +1,1 @@
+Points at every integer from 0 through 20, producing heavily repeated differences. Checks that your code handles difference multiplicities.

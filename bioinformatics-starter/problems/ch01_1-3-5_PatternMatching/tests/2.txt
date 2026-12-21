@@ -1,0 +1,1 @@
+This dataset checks if your code is written correctly but is also taking into account reverse complements, which we are not yet doing. Even though the reverse complement of ACAC (which is GTGT) occurs in Genome, we only want to count occurrences of ACAC specifically, which only occurs at index 4.

@@ -1,0 +1,10 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    // Insert your HierarchicalClustering function implementation here, along with any subroutines you need
+    public static List<List<Integer>> HierarchicalClustering(int n, double[][] D) {
+        return new ArrayList<>(); 
+    }
+}

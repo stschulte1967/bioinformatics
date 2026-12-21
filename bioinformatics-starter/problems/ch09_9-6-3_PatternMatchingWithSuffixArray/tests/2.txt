@@ -1,0 +1,1 @@
+The same input as the TrieMatching problem, now with the terminal "$" that the suffix array needs, and the same output convention. Comparing your answer with the one you got from the trie is a quick way to confirm that the two data structures agree.

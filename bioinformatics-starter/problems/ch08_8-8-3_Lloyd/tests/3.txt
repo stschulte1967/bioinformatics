@@ -1,0 +1,1 @@
+Here k = 1: every point belongs to the single cluster, so the answer is simply the centroid (coordinate-wise mean) of all the points, reached after one update.

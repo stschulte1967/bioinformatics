@@ -1,0 +1,18 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    // Insert your SpectralDictProb function here, along with any subroutines you need
+    // Returns the probability of the spectral dictionary: sum of Pr(peptide) over
+    // all peptides with score in [threshold, maxScore].
+    // Use maxScore as the DP table height: only prefix scores in [0, maxScore] are kept.
+    //
+    // Alphabet depends on spectralVector.length:
+    //   >= 57: standard 20 AA alphabet (masses 57-186), each AA has prob 1/20.
+    //          I and L share mass 113; K and Q share mass 128 (each still 1/20).
+    //   <  57: toy alphabet { X=4, Z=5 }, each with prob 1/2.
+    public static double SpectralDictProb(int[] spectralVector, int threshold, int maxScore) {
+        return 0.0;
+    }
+}

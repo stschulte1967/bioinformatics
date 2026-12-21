@@ -1,0 +1,1 @@
+This tree looks like a star with all leaves connected to 1 internal node.

@@ -1,0 +1,1 @@
+This adjacency list represents an unbalanced tree, where there is at least 1 internal node between 1 leaf and another internal node. This dataset tests if your code is traversing correctly from 1 leaf to another through more than 1 internal node.

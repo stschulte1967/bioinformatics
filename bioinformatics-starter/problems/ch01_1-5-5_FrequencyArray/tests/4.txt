@@ -1,0 +1,1 @@
+This dataset checks if your code actually increments each count, or if your code instead just sets the count equal to one each time. In other words, this dataset checks if your code is doing something like array[k-mer] = 1 instead of array[k-mer] += 1.

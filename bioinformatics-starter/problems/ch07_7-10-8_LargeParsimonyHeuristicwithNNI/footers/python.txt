@@ -1,0 +1,120 @@
+# --- BEGIN auto-generated runner support (do not edit) ---
+import sys as _sys
+import traceback as _traceback
+
+
+class _AnswerChannel:
+    """Pass the learner's prints through, and note that they happened."""
+
+    def __init__(self, stream):
+        self._stream = stream
+        self.used = False
+
+    def write(self, text):
+        """Forward one write, remembering the learner produced output."""
+        if text:
+            self.used = True
+        return self._stream.write(text)
+
+    def flush(self):
+        """Flush the underlying stream."""
+        return self._stream.flush()
+
+    def __getattr__(self, name):
+        """Defer anything else to the real stream."""
+        return getattr(self._stream, name)
+
+
+try:
+    _sys.stdout.reconfigure(line_buffering=True)
+except AttributeError:
+    pass
+_sys.stdout = _AnswerChannel(_sys.stdout)
+_answer_started = []
+
+
+def _begin_answer():
+    """Mark where the answer starts, but only if the learner printed."""
+    if _answer_started:
+        return
+    _answer_started.append(True)
+    if _sys.stdout.used:
+        _sys.stdout.write("%s\n" % "----- your answer is below -----")
+
+
+def _answer_print(*values, **options):
+    """Emit part of the answer."""
+    _begin_answer()
+    return print(*values, **options)
+
+
+def _answer_write(text):
+    """Emit part of the answer, for footers that use sys.stdout.write."""
+    _begin_answer()
+    return _sys.stdout.write(text)
+
+
+def _run_guarded(entry):
+    """Run the program, reporting a crash instead of dying on it."""
+    try:
+        entry()
+    except Exception:
+        _sys.stdout.flush()
+        print("%s" % "----- your code crashed; the error is below -----")
+        _traceback.print_exc(file=_sys.stdout)
+# --- END auto-generated runner support ---
+
+def hamming(s1, s2):
+    return sum(c1 != c2 for c1, c2 in zip(s1, s2))
+
+class Testing:
+    @staticmethod
+    def parse_input(test_input: str) -> tuple:
+        lines = [l.strip() for l in test_input.strip().splitlines()]
+        n = int(lines[0])
+        adj = {}
+        for line in lines[1:]:
+            if '->' not in line:
+                continue
+            u_s, v_s = line.split('->')
+            try:
+                u = int(u_s)
+            except ValueError:
+                u = u_s
+            try:
+                v = int(v_s)
+            except ValueError:
+                v = v_s
+            if u not in adj:
+                adj[u] = []
+            if v not in adj[u]:
+                adj[u].append(v)
+        return n, adj
+
+    @staticmethod
+    def format_step(score, labels, adj) -> str:
+        lines = [str(score)]
+        for u in adj:
+            for v in adj[u]:
+                lu = labels.get(u)
+                lv = labels.get(v)
+                if lu and lv:
+                    lines.append('{}->{}:{}'.format(lu, lv, hamming(lu, lv)))
+        return '\n'.join(lines)
+
+    @staticmethod
+    def formatted(steps) -> str:
+        return '\n\n'.join(Testing.format_step(s, l, a) for s, l, a in steps)
+
+    @staticmethod
+    def run_test():
+        test_input = sys.stdin.read()
+        n, adj = Testing.parse_input(test_input)
+        steps = large_parsimony_nni(n, adj)
+        _answer_print(Testing.formatted(steps))
+
+def main():
+    Testing.run_test()
+
+if __name__ == "__main__":
+    _run_guarded(main)

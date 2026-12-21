@@ -1,0 +1,1 @@
+The alignment has five columns but x = AB has only two symbols: the optimal path must DELETE most match columns, chaining deletion states.

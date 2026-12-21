@@ -1,0 +1,1 @@
+All leaves have the same color, so no node is purple: node 2 has two red children, and node 3 has a single child (an internal node may have just one child), so both simply inherit red.

@@ -1,0 +1,38 @@
+#include <iostream>
+#include <string>
+#include <unordered_map>
+#include <vector>
+#include <tuple>
+#include <sstream>
+#include <algorithm>
+#include <cassert>
+#include <ranges>
+#include <unordered_set>
+#include <map>
+#include <set>
+#include <functional>
+#include <numeric>
+#include <utility>
+#include <array>
+#include <deque>
+#include <queue>
+#include <stack>
+#include <cstdint>
+#include <cstring>
+#include <cmath>
+#include <limits>
+#include <optional>
+#include <variant>
+
+// Please do not remove package declarations because these are used by the autograder.
+
+std::unordered_map<std::string, int> MASSES = {
+    {"G", 57}, {"A", 71}, {"S", 87}, {"P", 97}, {"V", 99}, {"T", 101}, {"C", 103},
+    {"I", 113}, {"L", 113}, {"N", 114}, {"D", 115}, {"K", 128}, {"Q", 128}, {"E", 129},
+    {"M", 131}, {"H", 137}, {"F", 147}, {"R", 156}, {"Y", 163}, {"W", 186},
+};
+
+// Insert your LinearPeptideScoring function here, along with any subroutines you need
+int LinearPeptideScoring(std::string Peptide, std::vector<int> Spectrum){
+  return {};
+}

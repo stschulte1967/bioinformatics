@@ -1,0 +1,1 @@
+No two reads share a (k-1)-mer: the graph is three disjoint edges, one line each.

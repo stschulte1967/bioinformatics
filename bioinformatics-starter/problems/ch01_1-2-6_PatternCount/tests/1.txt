@@ -1,0 +1,1 @@
+This dataset just checks if you’re correctly counting. It is the “easiest” test. Notice that all occurrences of CG in Text (ACGTACGTACGT) are away from the very edges (so your code won’t fail on off-by-one errors at the beginning or at the end of Text) and that none of the occurrences of Pattern overlap (so your code won’t fail if you fail to account for overlaps).

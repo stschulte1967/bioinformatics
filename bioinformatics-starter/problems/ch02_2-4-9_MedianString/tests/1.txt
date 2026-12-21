@@ -1,0 +1,1 @@
+This is the sample dataset from the problem statement. Note that this autograder does run the sample dataset on your code as a test. Notice that there are technically two solutions to the problem (ACG and GAC are equally optimal), but the problem specifically states to only return a single output (you can arbitrarily pick any optimal solution).

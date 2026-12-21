@@ -1,0 +1,45 @@
+#include <iostream>
+#include <string>
+#include <sstream>
+#include <vector>
+#include <unordered_map>
+#include <climits>
+#include <tuple>
+#include <cassert>
+#include <algorithm>
+#include <ranges>
+#include <unordered_set>
+#include <map>
+#include <set>
+#include <functional>
+#include <numeric>
+#include <utility>
+#include <array>
+#include <deque>
+#include <queue>
+#include <stack>
+#include <cstdint>
+#include <cstring>
+#include <cmath>
+#include <limits>
+#include <optional>
+#include <variant>
+// Please do not remove package declarations because these are used by the autograder.
+
+// Standard integer mass table for the 20 amino acids + toy masses
+inline const std::unordered_map<int, char>& MassToAA() {
+    static const std::unordered_map<int, char> table = {
+        {4,'X'},{5,'Z'}, {57,'G'},{71,'A'},{87,'S'},
+        {97,'P'},{99,'V'}, {101,'T'},{103,'C'},{113,'L'},
+        {114,'N'},{115,'D'},{128,'Q'},{129,'E'},{131,'M'},
+        {137,'H'},{147,'F'},{156,'R'},{163,'Y'},{186,'W'}
+    };
+    return table;
+}
+
+// Insert your PeptideSequencing function here, along with any subroutines you need
+// Returns an amino acid string with maximum score against the spectral vector.
+// Alphabet rule: toy {X=4, Z=5} if the vector is shorter than 57, else the standard 20 AAs.
+std::string PeptideSequencing(const std::vector<int>& spectralVector) {
+  return {};
+}

@@ -1,0 +1,16 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your AlignSequenceToProfileHMM function here, along with any subroutines you need
+func AlignSequenceToProfileHMM(x string, theta float64, sigma float64,
+	alphabet []byte, alignment []string) []string {
+	return []string{}
+}

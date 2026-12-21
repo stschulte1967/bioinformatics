@@ -1,0 +1,24 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"math"
+	"os"
+	"strconv"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+type ProfileHMMResult struct {
+	States     []string
+	Alphabet   []byte
+	Transition [][]float64
+	Emission   [][]float64
+}
+
+// Insert your ProfileHMM function here, along with any subroutines you need
+func ProfileHMM(theta float64, alphabet []byte, alignment []string) ProfileHMMResult {
+	return ProfileHMMResult{Alphabet: alphabet}
+}

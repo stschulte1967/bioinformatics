@@ -1,0 +1,1 @@
+A vector of length exactly 57: the only standard amino acid that fits is glycine, and its score is the final entry of the vector.

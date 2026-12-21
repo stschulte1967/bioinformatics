@@ -1,0 +1,1 @@
+This test checks that your algorithm is able to convert from cycle to chromosome for the end values. The end values are the only ones with flipped order in the integer pairs so they should be negative.

@@ -1,0 +1,1 @@
+Exactly ONE iteration: decode once with the INITIAL parameters, re-estimate once, and stop. If your loop runs one iteration too many, this test and the next one together will catch it.

@@ -1,0 +1,1 @@
+A tiny toy case built to expose the table clamp: the peptide XZ's running score dips to -2, so only ZX (probability 1/4) is counted; an answer of 0.5 means your DP keeps negative running scores.

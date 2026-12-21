@@ -1,0 +1,17 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strconv"
+    "strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your MotifEnumeration function here, along with any subroutines you need 
+func MotifEnumeration( Dna []string,  k int , d int) []string{
+  var _result0 []string
+  return _result0
+}

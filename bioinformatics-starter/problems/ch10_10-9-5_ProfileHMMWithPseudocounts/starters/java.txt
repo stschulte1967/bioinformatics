@@ -1,0 +1,22 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    public static class Result {
+        public List<String> states;
+        public List<Character> alphabet;
+        public double[][] transition; // [n_states x n_states]
+        public double[][] emission;   // [n_states x n_alphabet]
+        public Result(List<String> s, List<Character> a, double[][] t, double[][] e) {
+            states = s; alphabet = a; transition = t; emission = e;
+        }
+    }
+
+    // Insert your ProfileHMMWithPseudocounts function here, along with any subroutines you need
+    public static Result ProfileHMMWithPseudocounts(double theta, double sigma,
+                                                    List<Character> alphabet,
+                                                    List<String> alignment) {
+        return new Result(new ArrayList<>(), alphabet, new double[0][0], new double[0][0]);
+    }
+}

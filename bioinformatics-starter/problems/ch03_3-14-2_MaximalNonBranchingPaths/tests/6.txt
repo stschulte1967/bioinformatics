@@ -1,0 +1,1 @@
+Three kinds of cycle behavior: the path 1 2 into a branching node, the cycle 2 5 10 2 that starts and ends at branching node 2, and two isolated cycles (9 7 3 4 8 9 and 111 16 111) reported once each, starting at any node.

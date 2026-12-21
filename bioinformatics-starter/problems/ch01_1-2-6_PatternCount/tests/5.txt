@@ -1,0 +1,1 @@
+This test dataset checks if your code is also counting occurrences of the Reverse Complement of Pattern (which would have an output of 9 here rather than 6), which is out of the scope of this problem (that will come up later in the chapter). Your code should only be looking for perfect matches of Pattern in Text at this point.

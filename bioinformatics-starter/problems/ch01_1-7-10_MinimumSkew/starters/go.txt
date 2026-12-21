@@ -1,0 +1,17 @@
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+  "strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your MinimumSkew function here, along with any subroutines you need
+func MinimumSkew(Genome string) []int {
+  var _result0 []int
+  return _result0
+}
+    

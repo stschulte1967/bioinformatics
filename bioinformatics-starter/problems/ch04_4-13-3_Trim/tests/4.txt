@@ -1,0 +1,1 @@
+A tie-handling case. The spectrum is the exact linear spectrum of WAS; WAS scores 7 and SAD scores 5, while GAS and MAS tie with score 4. With N = 3, BOTH tied peptides must be kept, so four peptides survive.

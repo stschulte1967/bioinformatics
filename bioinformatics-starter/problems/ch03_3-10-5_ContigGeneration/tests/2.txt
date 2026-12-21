@@ -1,0 +1,1 @@
+A branching node: G has out-degree 2, giving contigs GTAG and GC; contigs may be printed in any order.

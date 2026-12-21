@@ -1,0 +1,1 @@
+The smallest interesting graph: one edge and two nodes. Node 1 appears only as a successor, so a solution that collects nodes solely from the left-hand side of the colon will drop it. Here the ordering is forced.

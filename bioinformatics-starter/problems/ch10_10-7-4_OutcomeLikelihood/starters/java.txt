@@ -1,0 +1,14 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+
+class solution {
+    // Insert your OutcomeLikelihood function here, along with any subroutines you need
+    // transition[i][j] is the probability of transitioning from states[i] to states[j].
+    // emission[i][j] is the probability of emitting alphabet[j] from states[i].
+    public static double OutcomeLikelihood(String x, char[] alphabet,
+                                           List<String> states,
+                                           double[][] transition,
+                                           double[][] emission) {
+        return 0.0;
+    }
+}

@@ -1,0 +1,1 @@
+The transition matrix is uniform, so the decoding is driven entirely by the emissions: each symbol picks the state most likely to emit it. Several paths can tie in general; any path achieving the maximum probability is accepted.

@@ -1,0 +1,1 @@
+An RNA string that uses every non-stop codon, in random order. If any entry of your codon table is wrong, this dataset will catch it.

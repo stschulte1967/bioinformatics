@@ -1,0 +1,1 @@
+Mass 128. Exactly three linear peptides have this mass: GA, AG, and the single amino acid of mass 128. K and Q share mass 128 and count once; the alphabet here is the 18 DISTINCT integer masses.

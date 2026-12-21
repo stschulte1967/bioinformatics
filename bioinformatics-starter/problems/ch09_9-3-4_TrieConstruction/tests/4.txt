@@ -1,0 +1,1 @@
+Patterns have common prefixes and suffixes.

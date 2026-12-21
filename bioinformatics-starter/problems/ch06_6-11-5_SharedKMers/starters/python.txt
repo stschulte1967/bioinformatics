@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your shared_kmers function here, along with any subroutines you need
+def shared_kmers(k: int, s: str, t: str) -> list[tuple[int, int]]:
+    """
+    Find all shared k-mers between two strings s and t.
+    """
+    return []

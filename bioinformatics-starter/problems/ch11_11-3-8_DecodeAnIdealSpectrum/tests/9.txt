@@ -1,0 +1,1 @@
+The single mass 186 is the ideal spectrum of the one-letter peptide W. The spectrum graph also contains the path 0->57->186 (G then E), but the peptide GE has a three-mass ideal spectrum, so it must be rejected.

@@ -1,0 +1,1 @@
+The smallest possible instance: the differences between two points, 0 and 50.

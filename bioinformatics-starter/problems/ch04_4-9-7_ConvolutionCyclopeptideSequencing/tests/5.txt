@@ -1,0 +1,5 @@
+A second spectrum of the same shape (the cyclospectrum of 150-180 with one
+false mass, 58, added), run with M = 3 and N = 1. Aggressive leaderboard
+trimming eliminates the false-mass peptide early, because its LINEAR score
+is worse than 150-180's, so the correct peptide survives. Any rotation of
+150-180 is accepted.

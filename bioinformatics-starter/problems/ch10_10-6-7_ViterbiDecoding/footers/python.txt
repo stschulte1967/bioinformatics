@@ -1,0 +1,138 @@
+# --- BEGIN auto-generated runner support (do not edit) ---
+import sys as _sys
+import traceback as _traceback
+
+
+class _AnswerChannel:
+    """Pass the learner's prints through, and note that they happened."""
+
+    def __init__(self, stream):
+        self._stream = stream
+        self.used = False
+
+    def write(self, text):
+        """Forward one write, remembering the learner produced output."""
+        if text:
+            self.used = True
+        return self._stream.write(text)
+
+    def flush(self):
+        """Flush the underlying stream."""
+        return self._stream.flush()
+
+    def __getattr__(self, name):
+        """Defer anything else to the real stream."""
+        return getattr(self._stream, name)
+
+
+try:
+    _sys.stdout.reconfigure(line_buffering=True)
+except AttributeError:
+    pass
+_sys.stdout = _AnswerChannel(_sys.stdout)
+_answer_started = []
+
+
+def _begin_answer():
+    """Mark where the answer starts, but only if the learner printed."""
+    if _answer_started:
+        return
+    _answer_started.append(True)
+    if _sys.stdout.used:
+        _sys.stdout.write("%s\n" % "----- your answer is below -----")
+
+
+def _answer_print(*values, **options):
+    """Emit part of the answer."""
+    _begin_answer()
+    return print(*values, **options)
+
+
+def _answer_write(text):
+    """Emit part of the answer, for footers that use sys.stdout.write."""
+    _begin_answer()
+    return _sys.stdout.write(text)
+
+
+def _run_guarded(entry):
+    """Run the program, reporting a crash instead of dying on it."""
+    try:
+        entry()
+    except Exception:
+        _sys.stdout.flush()
+        print("%s" % "----- your code crashed; the error is below -----")
+        _traceback.print_exc(file=_sys.stdout)
+# --- END auto-generated runner support ---
+
+def _split_blocks(text: str) -> list[str]:
+    parts = [p.strip("\n") for p in text.strip().split("--------")]
+    return [p.strip() for p in parts if p.strip()]
+
+def _parse_symbols(line: str) -> list[str]:
+    return [tok for tok in line.strip().split() if tok]
+
+def _parse_matrix_dense(block: str, row_symbols: list[str], col_symbols: list[str]) -> list[list[float]]:
+    """
+    Parses a matrix block like:
+        A   B
+    A  0.1 0.9
+    B  0.4 0.6
+    Returns dense matrix aligned to row_symbols and col_symbols.
+    """
+    lines = [ln.rstrip("\n") for ln in block.splitlines() if ln.strip() != ""]
+    header = lines[0].split()
+
+    # allow header to have an extra leading token (rare)
+    if header != col_symbols:
+        if len(header) == len(col_symbols) + 1:
+            header = header[1:]
+        if header != col_symbols:
+            raise ValueError(f"Matrix header {header} does not match expected cols {col_symbols}")
+
+    rix = {r: i for i, r in enumerate(row_symbols)}
+    cix = {c: j for j, c in enumerate(col_symbols)}
+    R, C = len(row_symbols), len(col_symbols)
+    M = [[0.0] * C for _ in range(R)]
+
+    for ln in lines[1:]:
+        toks = ln.split()
+        row = toks[0]
+        vals = list(map(float, toks[1:]))
+        i = rix[row]
+        for j, col in enumerate(header):
+            M[i][cix[col]] = vals[j]
+
+    return M
+
+class _Testing(object):
+    @staticmethod
+    def parse_input(test_input: str):
+        blocks = _split_blocks(test_input)
+        # Expected order:
+        # 0: x
+        # 1: alphabet line
+        # 2: states line
+        # 3: transition matrix block (states x states)
+        # 4: emission matrix block (states x alphabet)
+        x = blocks[0].strip()
+        alphabet = _parse_symbols(blocks[1])
+        states = _parse_symbols(blocks[2])
+
+        transition = _parse_matrix_dense(blocks[3], states, states)
+        emission = _parse_matrix_dense(blocks[4], states, alphabet)
+
+        return x, alphabet, states, transition, emission
+
+    @staticmethod
+    def run_test():
+        test_input = sys.stdin.read()
+        x, alphabet, states, transition, emission = _Testing.parse_input(test_input)
+        ans = viterbi_decoding(x, alphabet, states, transition, emission)
+        _answer_print("".join(ans))
+
+def main():
+    _Testing.run_test()
+
+if __name__ == "__main__":
+    _run_guarded(main)
+

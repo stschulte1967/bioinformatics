@@ -1,0 +1,19 @@
+
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+  "strings"
+  "strconv"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your ApproximatePatternCount function here, along with any subroutines you need
+func ApproximatePatternCount(Text string, Pattern string, d int) int {
+  var _result0 int
+  return _result0
+}
+    

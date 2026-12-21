@@ -1,0 +1,1 @@
+A minimal case: k = 3 and a 5-nucleotide Text produce exactly len(Text) - k + 1 = 3 k-mers. If you output fewer, check the upper bound of your loop over starting positions.

@@ -1,0 +1,17 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your soft_decoding function here, along with any subroutines you need
+def soft_decoding(x: str, alphabet: list[str], states: list[str],
+                  transition: list[list[float]],
+                  emission: list[list[float]]) -> list[list[float]]:
+    """
+    Solves the Soft Decoding Problem using the forward-backward algorithm.
+
+    Returns an |x| x |states| matrix whose (i, k)-th element holds
+    the conditional probability Pr(pi_i = k | x).
+
+    transition[i][j] is the probability of transitioning from states[i] to states[j].
+    emission[i][j] is the probability of emitting alphabet[j] from states[i].
+    """
+    return []

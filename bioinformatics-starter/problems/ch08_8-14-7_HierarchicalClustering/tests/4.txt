@@ -1,0 +1,1 @@
+A matrix full of ties: several pairs of points are at distance zero, and different tie-breaks give different valid merge orders. The grader verifies that every line merges two CLOSEST remaining clusters, so any consistent tie-break is accepted.

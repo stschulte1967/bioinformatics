@@ -1,0 +1,9 @@
+import sys
+from typing import Iterable
+
+# Please do not remove package declarations because these are used by the autograder.
+     
+# Insert your maximal_non_branching_paths function here, along with any subroutines you need
+def maximal_non_branching_paths(g: dict[int, list[int]]) -> Iterable[Iterable[int]]:
+    """Finds maximal non-branching paths in a graph."""
+    return []

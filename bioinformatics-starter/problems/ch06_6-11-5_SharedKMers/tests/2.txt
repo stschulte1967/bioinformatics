@@ -1,0 +1,1 @@
+This test checks that your algorithm is able to identify shared k-mers that are present at the start and end of the sequence.

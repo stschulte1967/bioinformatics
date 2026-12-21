@@ -1,0 +1,1 @@
+AGG is the prefix of two reads, so node AGG has two outgoing edges (GGT and GGC) grouped on one line.

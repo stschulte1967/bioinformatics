@@ -1,0 +1,1 @@
+This dataset represents a special "star" tree, which has 1 node with degrees larger than 3.

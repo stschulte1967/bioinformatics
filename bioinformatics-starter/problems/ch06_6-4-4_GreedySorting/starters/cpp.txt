@@ -1,0 +1,32 @@
+#include <iostream>
+#include <string>
+#include <tuple>
+#include <sstream>
+#include <ranges>
+#include <vector>
+#include <algorithm>
+#include <numeric>
+#include <cassert>
+#include <unordered_map>
+#include <unordered_set>
+#include <map>
+#include <set>
+#include <functional>
+#include <utility>
+#include <array>
+#include <deque>
+#include <queue>
+#include <stack>
+#include <cstdint>
+#include <cstring>
+#include <cmath>
+#include <limits>
+#include <optional>
+#include <variant>
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your GreedySorting function here, along with any subroutines you need
+std::vector<std::vector<int>> GreedySorting(std::vector<int> P){
+  return {};
+}

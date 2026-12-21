@@ -1,0 +1,1 @@
+This dataset checks for off-by-one errors at the beginning of Genome. Notice that AAA occurs at the very beginning of Genome, so if you were to miss the first k-mer of Genome, your code would output the following: 7 12 16.

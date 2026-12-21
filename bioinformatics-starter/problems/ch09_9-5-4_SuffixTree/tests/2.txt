@@ -1,0 +1,1 @@
+Text repeats the block AATC, so suffixes share prefixes and the tree branches below the root in four places, producing the internal edges labeled A, ATC, C, and TC. The same repeat is why the leaf label AATC$ occurs four times. A solution that hangs each suffix off the root whole would emit nine labels instead of these fourteen.

@@ -1,0 +1,1 @@
+Two 1s, at positions 57 and 128: the gaps between consecutive 1s (57, then 71) are the amino acid masses.

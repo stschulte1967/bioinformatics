@@ -1,0 +1,1 @@
+This dataset checks that your code considers the last column of Down and the first row of Right. If there is some off-by-one error (possibly due to 0/1 indexing confusion) in updating the dynamic programming matrix it could be possible to miss these edges. This dataset is very similar to test case 2.

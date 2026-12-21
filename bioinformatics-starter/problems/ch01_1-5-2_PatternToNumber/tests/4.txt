@@ -1,0 +1,1 @@
+This is the shortest pattern the problem allows, a single T, whose number is just that symbol's own index of 3. It checks the base case of your recursion or loop, where there is no prefix left to multiply by 4.

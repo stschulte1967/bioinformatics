@@ -1,0 +1,27 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    public static class ProfileHMMResult {
+        public List<String> states;          // aligned row/col order
+        public List<Character> alphabet;     // aligned emission col order
+        public double[][] transition;        // [n_states x n_states]
+        public double[][] emission;          // [n_states x n_alpha]
+
+        public ProfileHMMResult(List<String> states,
+                      List<Character> alphabet,
+                      double[][] transition,
+                      double[][] emission) {
+            this.states = states;
+            this.alphabet = alphabet;
+            this.transition = transition;
+            this.emission = emission;
+        }
+    }
+
+    // Insert your ProfileHMM function here, along with any subroutines you need
+    public static ProfileHMMResult ProfileHMM(double theta, List<Character> alphabet, List<String> alignment) {
+        return new ProfileHMMResult(new ArrayList<>(), alphabet, new double[0][0], new double[0][0]);
+    }
+}

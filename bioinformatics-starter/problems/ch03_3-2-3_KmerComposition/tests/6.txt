@@ -1,0 +1,1 @@
+k = 1: the composition is the eight single nucleotides of Text, one per position, in any order.

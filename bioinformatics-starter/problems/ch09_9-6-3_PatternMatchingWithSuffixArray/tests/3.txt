@@ -1,0 +1,1 @@
+Neither pattern occurs in Text. Both binary searches then collapse onto an empty block of the suffix array, and each pattern still gets its own output line with nothing after the colon. A solution that forgets to check whether the row it lands on actually starts with Pattern will report a spurious position here.

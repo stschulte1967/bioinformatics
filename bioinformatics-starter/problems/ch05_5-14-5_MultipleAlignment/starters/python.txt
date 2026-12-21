@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your multiple_alignment function here, along with any subroutines you need
+def multiple_alignment(s1: str, s2: str, s3: str) -> tuple[int, str, str, str]:
+    """
+    Compute a multiple alignment solving the Multiple Longest Common Subsequence Problem for three input strings.
+    """
+    return (0, "", "", "")

@@ -1,0 +1,10 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.util.stream.Collectors;
+
+class solution {
+    // Insert your BetterBWMatching function here, along with any subroutines you need
+    public static List<Integer> BetterBWMatching(String BWT, List<String> Patterns) {
+        return null;
+    }
+}

@@ -1,0 +1,15 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your InverseBurrowsWheelerTransform function here, along with any subroutines you need
+func InverseBurrowsWheelerTransform(text string) string {
+  var _result0 string
+  return _result0
+}

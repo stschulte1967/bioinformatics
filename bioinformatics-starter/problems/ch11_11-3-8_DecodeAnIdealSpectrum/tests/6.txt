@@ -1,0 +1,1 @@
+The element 186 can be explained either as tryptophan (W) or as the two-step path through 57 (G then E); only one choice decodes the whole spectrum, so a graph path is not automatically an answer.

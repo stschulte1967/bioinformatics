@@ -1,0 +1,15 @@
+package main
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+    "math/rand" //This should be helpful
+  )
+
+//Insert your RandomizedMotifSearch function here, along with any subroutines you need
+func RandomizedMotifSearch(Dna []string, k int, t int) []string {
+  var _result0 []string
+  return _result0
+}

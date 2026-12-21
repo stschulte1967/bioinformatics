@@ -1,0 +1,9 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.Scanner;
+
+class solution {
+    // Insert your PatternToNumber function here, along with any subroutines you need
+    public static long PatternToNumber(String Pattern) {
+        return 0;
+    }
+}

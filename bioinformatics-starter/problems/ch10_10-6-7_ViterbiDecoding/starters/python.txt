@@ -1,0 +1,19 @@
+import sys
+import math
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your viterbi_decoding function here, along with any subroutines you need
+def viterbi_decoding(x: str,
+                    alphabet: list[str],
+                    states: list[str],
+                    transition: list[list[float]],
+                    emission: list[list[float]]) -> list[str]:
+    """
+    Return a path as a list of state symbols maximizing Pr(x, pi).
+    Assumes uniform initial distribution over states.
+    transition: n_states x n_states aligned with `states`
+    emission:   n_states x n_alpha  aligned with `states` rows and `alphabet` cols
+    """
+    return []
+

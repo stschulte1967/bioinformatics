@@ -1,0 +1,1 @@
+This dataset checks if your code works with input where d = 0 (i.e. only perfect matches are allowed).

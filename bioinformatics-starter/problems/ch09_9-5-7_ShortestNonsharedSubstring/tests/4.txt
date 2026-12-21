@@ -1,0 +1,1 @@
+Text1 ’s prefix is the same as Text2 ’s suffix, or vice versa.

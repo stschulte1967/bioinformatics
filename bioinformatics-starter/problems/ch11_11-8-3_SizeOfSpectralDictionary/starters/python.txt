@@ -1,0 +1,19 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your spectral_dict_size function here, along with any subroutines you need
+def spectral_dict_size(spectral_vector: list[int], threshold: int,
+                       max_score: int) -> int:
+    """
+    Computes the size of the spectral dictionary.
+
+    Returns the number of peptides (using the 20 amino acid alphabet) whose
+    score against the spectral vector is at least threshold and at most max_score.
+    Use max_score as the height of your dynamic programming table: only
+    prefix scores between 0 and max_score are kept (a peptide whose running
+    score ever leaves this range is not counted).
+    Amino acid masses: G=57, A=71, S=87, P=97, V=99, T=101, C=103,
+    I=L=113, N=114, D=115, K=Q=128, E=129, M=131, H=137, F=147, R=156, Y=163, W=186.
+    Note: I and L both have mass 113, and K and Q both have mass 128.
+    """
+    return 0

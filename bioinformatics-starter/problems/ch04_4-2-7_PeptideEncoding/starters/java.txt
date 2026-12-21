@@ -1,0 +1,29 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.Scanner;
+import java.util.Map;
+import static java.util.Map.entry;
+import java.util.List;
+import java.util.ArrayList;
+
+class solution {
+    public static Map<String, String> GENETIC_CODE = Map.ofEntries(
+        entry("AAA", "K"), entry("AAC", "N"), entry("AAG", "K"), entry("AAU", "N"), entry("ACA", "T"),
+        entry("ACC", "T"), entry("ACG", "T"), entry("ACU", "T"), entry("AGA", "R"), entry("AGC", "S"),
+        entry("AGG", "R"), entry("AGU", "S"), entry("AUA", "I"), entry("AUC", "I"), entry("AUG", "M"),
+        entry("AUU", "I"), entry("CAA", "Q"), entry("CAC", "H"), entry("CAG", "Q"), entry("CAU", "H"),
+        entry("CCA", "P"), entry("CCC", "P"), entry("CCG", "P"), entry("CCU", "P"), entry("CGA", "R"),
+        entry("CGC", "R"), entry("CGG", "R"), entry("CGU", "R"), entry("CUA", "L"), entry("CUC", "L"),
+        entry("CUG", "L"), entry("CUU", "L"), entry("GAA", "E"), entry("GAC", "D"), entry("GAG", "E"),
+        entry("GAU", "D"), entry("GCA", "A"), entry("GCC", "A"), entry("GCG", "A"), entry("GCU", "A"),
+        entry("GGA", "G"), entry("GGC", "G"), entry("GGG", "G"), entry("GGU", "G"), entry("GUA", "V"),
+        entry("GUC", "V"), entry("GUG", "V"), entry("GUU", "V"), entry("UAA", ""), entry("UAC", "Y"),
+        entry("UAG", ""), entry("UAU", "Y"), entry("UCA", "S"), entry("UCC", "S"), entry("UCG", "S"),
+        entry("UCU", "S"), entry("UGA", ""), entry("UGC", "C"), entry("UGG", "W"), entry("UGU", "C"),
+        entry("UUA", "L"), entry("UUC", "F"), entry("UUG", "L"), entry("UUU", "F")
+    );
+
+    // Insert your PeptideEncoding function here, along with any subroutines you need
+    public static List<String> PeptideEncoding(String Text, String Peptide) {
+        return null;
+    }
+}

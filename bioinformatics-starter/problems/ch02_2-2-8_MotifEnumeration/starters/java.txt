@@ -1,0 +1,14 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.Scanner;
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Arrays;
+import java.util.Set;
+import java.util.HashSet;
+
+class solution {
+    // Insert your MotifEnumeration function here, along with any subroutines you need
+    public static List<String> MotifEnumeration(List<String> Dna, int k, int d) {
+        return new ArrayList<>();
+    }
+}

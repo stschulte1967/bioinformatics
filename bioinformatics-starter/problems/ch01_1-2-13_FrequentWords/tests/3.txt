@@ -1,0 +1,1 @@
+This dataset checks that your code handles overlapping occurrences of a pattern. For example, AACAACAA contains two overlapping occurrences of AACAA; if your code counts them as a single occurrence, it will fail this case.

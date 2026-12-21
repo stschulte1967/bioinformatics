@@ -1,0 +1,15 @@
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+  "strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your TrieMatching function here, along with any subroutines you need
+func TrieMatching(Text string, Patterns []string) map[string][]int {
+  return nil
+}

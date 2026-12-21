@@ -1,0 +1,1 @@
+This is the sample dataset from the problem statement. Note that this autograder does run the sample dataset on your code as a test. Each output line is a newly created cluster, printed at the moment it is formed by merging the two closest clusters (average distance).

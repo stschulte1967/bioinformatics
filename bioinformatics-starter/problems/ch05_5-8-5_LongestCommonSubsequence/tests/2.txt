@@ -1,0 +1,1 @@
+This dataset checks that your code solves the longest common subsequence problem instead of the related longest common substring problem. The longest common substring between ACTGAG and GACTGG is ACTG, but the longest common subsequence between ACTGAG and GACTGG is the longer ACTGG.

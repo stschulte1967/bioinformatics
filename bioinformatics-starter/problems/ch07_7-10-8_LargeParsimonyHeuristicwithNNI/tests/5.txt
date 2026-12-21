@@ -1,0 +1,1 @@
+A 5-leaf tree that is already at a local optimum. Like the previous dataset, this checks that your code still reports the starting tree when it cannot improve on it.

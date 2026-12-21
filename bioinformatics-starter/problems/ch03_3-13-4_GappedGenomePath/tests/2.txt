@@ -1,0 +1,1 @@
+k = 2, d = 1: the shortest case; the genome has length n + 2k + d - 1 = 8.

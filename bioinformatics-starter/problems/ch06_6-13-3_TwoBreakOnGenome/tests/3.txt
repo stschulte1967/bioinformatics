@@ -1,0 +1,1 @@
+This test checks that your algorithm works on the edge between the end values in the genome. There should be two chromosomes that are created as a result of this break.

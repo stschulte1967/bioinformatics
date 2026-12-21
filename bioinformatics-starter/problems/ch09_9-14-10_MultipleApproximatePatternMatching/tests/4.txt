@@ -1,0 +1,1 @@
+Patterns contains no matches, but has exactly d mismatches.

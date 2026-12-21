@@ -1,0 +1,1 @@
+This distance matrix is additive. How will this affect your tree?

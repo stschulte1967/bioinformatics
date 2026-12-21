@@ -1,0 +1,14 @@
+import sys
+from collections import defaultdict
+import queue
+import itertools
+import re
+
+# Please do not remove package declarations because these are used by the autograder.
+
+
+# Insert your small_parsimony_unrooted_tree function here, along with any subroutines you need
+def small_parsimony_unrooted_tree(leaves_labels: list[str],
+                                  edge_list: list[tuple[int, int]]
+                                  ) -> tuple[int, list[str]]:
+    return (0, [])

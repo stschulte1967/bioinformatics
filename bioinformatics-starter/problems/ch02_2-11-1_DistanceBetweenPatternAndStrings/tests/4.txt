@@ -1,0 +1,1 @@
+This dataset gives you four strings rather than three, and Pattern appears in none of them exactly: in every string the closest 4-mer is one substitution away, so the answer is exactly the number of strings. If you get a smaller number, check that you loop over all of Dna instead of assuming a fixed count of strings.

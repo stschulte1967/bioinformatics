@@ -1,0 +1,1 @@
+Node TT branches (in-degree and out-degree 2): contigs GTT, TTAC, and the self-loop contig TTT.

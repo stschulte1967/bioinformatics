@@ -1,0 +1,18 @@
+package main
+
+import (
+  "fmt"
+  "bufio"
+  "os"
+  "strings"
+  "strconv"
+  "sort"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your Turnpike function here, along with any subroutines you need
+func Turnpike(L []int) []int {
+  var _result0 []int
+  return _result0
+}

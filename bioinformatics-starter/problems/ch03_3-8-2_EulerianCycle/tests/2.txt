@@ -1,0 +1,1 @@
+The smallest interesting graph: a directed triangle. Your cycle must start and end at the same node and use each edge exactly once; any starting node is accepted.

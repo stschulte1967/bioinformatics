@@ -1,0 +1,8 @@
+import sys
+
+# Insert your suffix_tree_from_suffix_array function here, along with any subroutines you need
+def suffix_tree_from_suffix_array(text: str, suffix_array: list[int], lcp: list[int]) -> list[str]:
+    """
+    Construct a suffix tree from a given text, its suffix array, and the longest common prefix array.
+    """
+    return []

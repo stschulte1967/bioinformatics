@@ -1,0 +1,1 @@
+Three states whose emissions of z are all tiny (0.01): the likelihood of this x ending in zz is small but positive; a good check that you multiply by the emission of the CURRENT position after summing over previous states.

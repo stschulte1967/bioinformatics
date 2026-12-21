@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your greedy_sorting function here along with any subroutines you need.
+def greedy_sorting(P: list[int]) -> list[list[int]]:
+    """
+    Perform the Greedy Sorting algorithm on a given permutation.
+    """
+    return []

@@ -1,0 +1,40 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <sstream>
+#include <tuple>
+#include <cassert>
+#include <algorithm>
+#include <ranges>
+#include <unordered_map>
+#include <unordered_set>
+#include <map>
+#include <set>
+#include <functional>
+#include <numeric>
+#include <utility>
+#include <array>
+#include <deque>
+#include <queue>
+#include <stack>
+#include <cstdint>
+#include <cstring>
+#include <cmath>
+#include <iomanip>
+#include <limits>
+#include <optional>
+#include <variant>
+using namespace std;
+
+// Please do not remove package declarations because these are used by the autograder.
+
+using Matrix = vector<vector<double>>;
+
+// Insert your ProbabilityOfOutcomeGivenHiddenPath function here, along with any subroutines you need
+long double ProbabilityOfOutcomeGivenHiddenPath(const string& x,
+                                                const vector<char>& alphabet,
+                                                const vector<string>& path,
+                                                const vector<string>& states,
+                                                const Matrix& emission){
+  return 0.0;
+}

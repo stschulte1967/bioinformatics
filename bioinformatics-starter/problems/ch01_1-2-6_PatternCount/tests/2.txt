@@ -1,0 +1,1 @@
+This dataset checks if your code correctly handles cases where occurrences of Pattern overlap.

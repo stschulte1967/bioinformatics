@@ -1,0 +1,1 @@
+Here k = 1, so the traversal ends immediately: the output is just the first point of the dataset. This case also contains a duplicate point. If you returned anything other than the first point, check how you initialize the algorithm.

@@ -1,0 +1,34 @@
+#include <iostream>
+#include <string>
+#include <sstream>
+#include <vector>
+#include <map>
+#include <set>
+#include <tuple>
+#include <cassert>
+#include <algorithm>
+#include <ranges>
+#include <unordered_map>
+#include <unordered_set>
+#include <functional>
+#include <numeric>
+#include <utility>
+#include <array>
+#include <deque>
+#include <queue>
+#include <stack>
+#include <cstdint>
+#include <cstring>
+#include <cmath>
+#include <limits>
+#include <optional>
+#include <variant>
+// Please do not remove package declarations because these are used by the autograder.
+
+using AdjList = std::map<int, std::vector<int>>;
+
+// Insert your NearestNeighbors function here, along with any subroutines you need
+// Returns pair of adjacency lists for the two NNI neighbors of edge (a,b)
+std::pair<AdjList, AdjList> NearestNeighbors(int a, int b, const AdjList& adj) {
+    return {adj, adj};
+}

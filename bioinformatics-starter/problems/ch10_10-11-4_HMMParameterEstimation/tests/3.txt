@@ -1,0 +1,1 @@
+A one-letter alphabet: every state's emission row is trivially (1); the interest is in the transition counts of the path AABBABA.

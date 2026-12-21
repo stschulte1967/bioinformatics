@@ -1,0 +1,1 @@
+Nine points in three dimensions with k = 3, initialized to the first three points. The grader accepts your centers in any order, with each coordinate accurate to three decimal places.

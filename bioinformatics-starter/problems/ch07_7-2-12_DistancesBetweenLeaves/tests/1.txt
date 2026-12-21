@@ -1,0 +1,1 @@
+This sample dataset tests your base case. This tree is very small, consisting of only 2 leaves. Your code should work well with this tree.

@@ -1,0 +1,23 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+type Matrix = [][]float64
+
+// Insert your HmmParameterEstimation function here, along with any subroutines you need
+// Returns (transition, emission) where:
+//   transition[i][j] is the probability of transitioning from states[i] to states[j].
+//   emission[i][j] is the probability of emitting alphabet[j] from states[i].
+func HmmParameterEstimation(x string, alphabet []byte, pi string,
+	states []string) (Matrix, Matrix) {
+  var _result0 Matrix
+  var _result1 Matrix
+  return _result0, _result1
+}

@@ -1,0 +1,1 @@
+This test checks that your algorithm is able to convert from cycle to chromosome and get the correct sign. Since this input has all the integer pairs flipped, this means that all chromosome numbers should be negative.

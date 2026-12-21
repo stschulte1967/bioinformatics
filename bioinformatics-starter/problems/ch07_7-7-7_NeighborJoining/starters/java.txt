@@ -1,0 +1,9 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+
+class solution {
+    // Insert your NeighborJoining function here, along with any subroutines you need
+    public static List<List<Double>> NeighborJoining(HashMap<Integer, HashMap<Integer, Double>> D) {
+        return new ArrayList<>();
+    }
+}

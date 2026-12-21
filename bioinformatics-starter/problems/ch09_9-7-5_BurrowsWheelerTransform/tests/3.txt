@@ -1,0 +1,1 @@
+Text is a single character repeated ten times, so the rotations differ only in where the $ falls and the transform comes back looking exactly like the input. That coincidence is a useful check on your ordering, because it holds only if $ sorts ahead of A.

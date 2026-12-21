@@ -1,0 +1,23 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    // Standard integer mass table for the 20 amino acids (plus toy alphabet X=4, Z=5)
+    public static final Map<Character, Integer> AMINO_MASS_TABLE = Map.ofEntries(
+        Map.entry('G', 57), Map.entry('A', 71), Map.entry('S', 87),
+        Map.entry('P', 97), Map.entry('V', 99), Map.entry('T', 101),
+        Map.entry('C', 103), Map.entry('I', 113), Map.entry('L', 113),
+        Map.entry('N', 114), Map.entry('D', 115), Map.entry('K', 128),
+        Map.entry('Q', 128), Map.entry('E', 129), Map.entry('M', 131),
+        Map.entry('H', 137), Map.entry('F', 147), Map.entry('R', 156),
+        Map.entry('Y', 163), Map.entry('W', 186),
+        Map.entry('X', 4), Map.entry('Z', 5)
+    );
+
+    // Insert your PeptideToVector function here, along with any subroutines you need
+    // Returns a binary vector of length equal to the total mass, with 1s at prefix mass positions.
+    public static int[] PeptideToVector(String peptide) {
+        return new int[0];
+    }
+}

@@ -1,0 +1,7 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+        
+# Insert your PatternCount function here, along with any subroutines you need
+def pattern_count(text: str, pattern: str) -> int:
+    return 0

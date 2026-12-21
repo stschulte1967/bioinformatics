@@ -1,0 +1,1 @@
+The gap is longer than the reads (k = 2, d = 4): the prefix and suffix strings overlap by only a short stretch, stressing the consistency check.

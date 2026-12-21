@@ -1,0 +1,1 @@
+Length 128 admits two-amino-acid peptides (57+71); the values of the vector decide between GA and AG.

@@ -1,0 +1,1 @@
+All four characters of Text are distinct, so the sorted order of the suffixes is exactly the sorted order of their first characters, with the suffix $ first. It is the dataset to check first when a harder input comes out wrong, because it isolates the sort from any tie-breaking.

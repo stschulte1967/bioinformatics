@@ -1,0 +1,1 @@
+k = 4 on a 5-character Text: the graph is a path of two edges (AGC -> GCC -> CCT).

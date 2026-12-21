@@ -1,0 +1,1 @@
+An RNA string consisting entirely of methionine (AUG) codons before the stop codon, so the correct peptide is a run of M's. Checks in-frame translation of repeated codons.

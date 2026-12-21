@@ -1,0 +1,4 @@
+This dataset checks that your output has length k. Here k = 4 and every
+string in Dna is ACGT, so the only median string is ACGT itself: code
+that hard-codes a 3-mer, or that trims or pads the answer, fails here
+even though its search may be correct.

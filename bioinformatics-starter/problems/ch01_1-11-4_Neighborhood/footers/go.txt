@@ -1,0 +1,89 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// Only "fmt" and "os" are used here. Go requires imports to sit in the file's
+// import block, which lives in the learner-visible ::code section, so support
+// code that needed sync/atomic could not compile without editing what the
+// learner reads. _copyDone orders the write before the read instead.
+var _realStdout = os.Stdout
+var _learnerPrinted bool
+var _answerStarted bool
+var _copyDone = make(chan struct{})
+
+// _watchStdout copies the learner's output straight through as it arrives, so
+// it still appears as it is produced and survives a timeout, while noting
+// that they produced some.
+func _watchStdout() {
+	reader, writer, err := os.Pipe()
+	if err != nil {
+		close(_copyDone)
+		return
+	}
+	os.Stdout = writer
+	go func() {
+		chunk := make([]byte, 4096)
+		for {
+			count, readErr := reader.Read(chunk)
+			if count > 0 {
+				_learnerPrinted = true
+				_realStdout.Write(chunk[:count])
+			}
+			if readErr != nil {
+				break
+			}
+		}
+		close(_copyDone)
+	}()
+}
+
+func _beginAnswer() {
+	if _answerStarted {
+		return
+	}
+	_answerStarted = true
+	if os.Stdout != _realStdout {
+		os.Stdout.Close()
+		<-_copyDone
+		os.Stdout = _realStdout
+	}
+	if _learnerPrinted {
+		fmt.Fprintln(_realStdout, "----- your answer is below -----")
+	}
+}
+
+func _answerPrintln(values ...interface{}) {
+	_beginAnswer()
+	fmt.Fprintln(_realStdout, values...)
+}
+
+func _answerPrint(values ...interface{}) {
+	_beginAnswer()
+	fmt.Fprint(_realStdout, values...)
+}
+
+func _answerPrintf(format string, values ...interface{}) {
+	_beginAnswer()
+	fmt.Fprintf(_realStdout, format, values...)
+}
+
+// _guard reports a panic instead of letting it kill the program, so the
+// learner keeps the output they printed while debugging.
+func _guard() {
+	if problem := recover(); problem != nil {
+		_beginAnswer()
+		fmt.Fprintln(_realStdout, "----- your code crashed; the error is below -----")
+		fmt.Fprintln(_realStdout, problem)
+	}
+}
+// --- END auto-generated runner support ---
+func main() {
+	_watchStdout()
+	defer _guard()
+  scanner := bufio.NewScanner(os.Stdin)
+  // raise the buffer so very long input lines are not truncated
+  scanner.Buffer(make([]byte, 1024*1024), 16*1024*1024)
+  scanner.Scan()
+  Pattern := scanner.Text()
+  scanner.Scan()
+  d, _ := strconv.Atoi(scanner.Text())
+  _answerPrintln(strings.Join(Neighbors(Pattern, d), " "))
+}

@@ -1,0 +1,1 @@
+A peptide with just two amino acids, the smallest case this autograder tests. For a 2-residue cyclic peptide, the spectrum has exactly four masses.

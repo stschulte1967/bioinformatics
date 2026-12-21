@@ -1,0 +1,15 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.Scanner;
+import java.util.Map;
+import java.util.HashMap;
+import java.util.AbstractMap;
+import java.util.List;
+import java.util.ArrayList;
+import java.util.Collections;
+
+class solution {
+    // Insert your ConvolutionCyclopeptideSequencing function here, along with any subroutines you need
+    public static List<Integer> ConvolutionCyclopeptideSequencing(List<Integer> Spectrum, int M, int N) {
+        return null;
+    }
+}

@@ -1,0 +1,1 @@
+Tryptophan, the heaviest amino acid: a 186-entry vector with a single 1 at the end.

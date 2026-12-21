@@ -1,0 +1,1 @@
+One-dimensional data with k = 2. The points split into a high group (9, 8, 9, 8) and a low group (6, 5), giving centers 8.5 and 5.5. A good case for checking your convergence loop on the simplest possible geometry.

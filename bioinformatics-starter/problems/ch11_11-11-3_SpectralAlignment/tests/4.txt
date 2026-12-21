@@ -1,0 +1,1 @@
+A single glycine against a length-58 vector: one modification of +1 is required to reach the end, giving G(+1).

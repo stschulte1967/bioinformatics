@@ -1,0 +1,1 @@
+Text consists of a single repeated nucleotide, so the composition is the same 2-mer (CC) six times. Duplicated k-mers must be printed once per occurrence, not deduplicated.

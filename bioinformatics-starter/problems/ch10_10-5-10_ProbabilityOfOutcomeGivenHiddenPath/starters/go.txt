@@ -1,0 +1,17 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strconv"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your ProbabilityOfOutcomeGivenHiddenPath function here, along with any subroutines you need
+func ProbabilityOfOutcomeGivenHiddenPath(x string, alphabet []byte, path []string,
+	states []string, emission [][]float64) float64 {
+	return 0
+}

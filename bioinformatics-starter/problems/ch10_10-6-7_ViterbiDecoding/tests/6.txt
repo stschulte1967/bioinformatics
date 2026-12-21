@@ -1,0 +1,1 @@
+Three states with structural zeros in both matrices: state A cannot emit x at all, and state C cannot emit y. Make sure zero probabilities EXCLUDE paths from consideration instead of crashing your logarithms.

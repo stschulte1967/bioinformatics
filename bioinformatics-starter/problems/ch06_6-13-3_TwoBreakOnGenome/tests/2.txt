@@ -1,0 +1,1 @@
+This test checks that your algorithm works on a simple genome with only positiveoriented edges. The edge swap should result in only an inversion in -2 and one chromosome.

@@ -1,0 +1,1 @@
+A seven-amino-acid optimum: the longest chain in the visible set, so it checks that your dynamic program keeps extending past the shorter peptides that also reach intermediate masses.

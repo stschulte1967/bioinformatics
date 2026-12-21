@@ -1,0 +1,288 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// These includes are repeated deliberately: five C++ sections do not include
+// <iostream> themselves, and a header guard makes a second include free.
+#include <iostream>
+#include <ostream>
+#include <streambuf>
+#include <exception>
+#include <cstdio>
+#include <cstdarg>
+#include <vector>
+
+// Watches std::cout so the runner can tell whether the LEARNER printed
+// anything before the answer was emitted. Writes are forwarded as they
+// arrive, so output still appears in order and survives a timeout.
+class _AnswerWatch : public std::streambuf {
+public:
+  explicit _AnswerWatch(std::streambuf* inner) : _inner(inner) {}
+  bool used = false;
+
+protected:
+  int overflow(int ch) override {
+    if (ch == EOF) {
+      return 0;
+    }
+    used = true;
+    return _inner->sputc(static_cast<char>(ch));
+  }
+
+  std::streamsize xsputn(const char* text, std::streamsize count) override {
+    if (count > 0) {
+      used = true;
+    }
+    return _inner->sputn(text, count);
+  }
+
+  int sync() override { return _inner->pubsync(); }
+
+private:
+  std::streambuf* _inner;
+};
+
+static _AnswerWatch* _answerWatch = nullptr;
+static bool _answerStarted = false;
+
+static void _installAnswerWatch() {
+  std::cout << std::unitbuf;
+  _answerWatch = new _AnswerWatch(std::cout.rdbuf());
+  std::cout.rdbuf(_answerWatch);
+}
+
+// Emitted only when the learner actually printed, so quiet code produces the
+// answer alone and looks exactly as it did before any of this existed.
+static void _beginAnswer() {
+  if (_answerStarted) {
+    return;
+  }
+  _answerStarted = true;
+  if (_answerWatch != nullptr && _answerWatch->used) {
+    std::cout << "----- your answer is below -----" << "\n";
+  }
+}
+
+// The marker has to be decided AFTER the answer expression is evaluated, not
+// before: the footer's emission usually looks like
+//     std::cout << _Testing::run_test(input);
+// and C++17 sequences the left operand first, so a plain function returning
+// std::ostream& would test the watch before the learner's code had run and
+// miss every print. A proxy defers the check into operator<<, whose body runs
+// once both operands are evaluated.
+struct _AnswerProxy {
+  template <class T>
+  std::ostream& operator<<(const T& value) {
+    _beginAnswer();
+    return std::cout << value;
+  }
+
+  std::ostream& operator<<(std::ostream& (*manipulator)(std::ostream&)) {
+    _beginAnswer();
+    return std::cout << manipulator;
+  }
+};
+
+static _AnswerProxy _answerOut() { return _AnswerProxy(); }
+
+// Same ordering problem, same solution: the arguments are evaluated at the
+// call, so the learner's code has already run by the time the body marks.
+static int _answerPrintf(const char* format, ...) {
+  va_list args;
+  va_start(args, format);
+  va_list measure;
+  va_copy(measure, args);
+  int needed = std::vsnprintf(nullptr, 0, format, measure);
+  va_end(measure);
+  if (needed < 0) {
+    va_end(args);
+    return needed;
+  }
+  std::vector<char> buffer(static_cast<size_t>(needed) + 1);
+  std::vsnprintf(buffer.data(), buffer.size(), format, args);
+  va_end(args);
+  _beginAnswer();
+  std::cout << buffer.data();
+  return needed;
+}
+// --- END auto-generated runner support ---
+
+static inline string trim(string s){
+  auto notspace = [](unsigned char c){ return !isspace(c); };
+  s.erase(s.begin(), find_if(s.begin(), s.end(), notspace));
+  s.erase(find_if(s.rbegin(), s.rend(), notspace).base(), s.end());
+  return s;
+}
+
+static vector<string> split_blocks(const string& text){
+  vector<string> blocks;
+  string cur;
+  istringstream in(text);
+  string line;
+  while(getline(in, line)){
+    if(trim(line) == "--------"){
+      auto t = trim(cur);
+      if(!t.empty()) blocks.push_back(t);
+      cur.clear();
+    } else {
+      cur += line;
+      cur.push_back('\n');
+    }
+  }
+  auto t = trim(cur);
+  if(!t.empty()) blocks.push_back(t);
+  return blocks;
+}
+
+static vector<string> split_ws(const string& line){
+  istringstream in(line);
+  vector<string> toks;
+  string t;
+  while(in >> t) toks.push_back(t);
+  return toks;
+}
+
+static vector<string> split_lines(const string& block){
+  istringstream in(block);
+  vector<string> out;
+  string line;
+  while(getline(in, line)){
+    line = trim(line);
+    if(!line.empty()) out.push_back(line);
+  }
+  return out;
+}
+
+static string fmt_prob(double p){
+  if(fabs(p) < 5e-13) return "0";
+  ostringstream os;
+  os.setf(ios::fixed); os.precision(3);
+  os << p;
+  string s = os.str();
+  auto dot = s.find('.');
+  if(dot != string::npos){
+    while(!s.empty() && s.back()=='0') s.pop_back();
+    if(!s.empty() && s.back()=='.') s.push_back('0');
+  }
+  return s;
+}
+
+static string join_states(const vector<string>& v){
+  string out;
+  for(size_t i=0;i<v.size();i++){
+    if(i) out += " ";
+    out += v[i];
+  }
+  return out;
+}
+
+static string join_alphabet(const vector<char>& v){
+  string out;
+  for(size_t i=0;i<v.size();i++){
+    if(i) out += " ";
+    out += v[i];
+  }
+  return out;
+}
+
+static string format_matrix(const vector<string>& rows,
+                            const vector<string>& cols,
+                            const vector<vector<double>>& mat){
+  ostringstream out;
+  out << "\t";
+  for(size_t j=0;j<cols.size();j++){
+    if(j) out << "\t";
+    out << cols[j];
+  }
+  out << "\n";
+  for(size_t i=0;i<rows.size();i++){
+    out << rows[i];
+    for(size_t j=0;j<cols.size();j++){
+      out << "\t" << fmt_prob(mat[i][j]);
+    }
+    out << "\n";
+  }
+  string s = out.str();
+  if(!s.empty()) s.pop_back();
+  return s;
+}
+
+static string format_emission(const vector<string>& rows,
+                              const vector<char>& alphabet,
+                              const vector<vector<double>>& em){
+  ostringstream out;
+  out << "\t";
+  for(size_t j=0;j<alphabet.size();j++){
+    if(j) out << "\t";
+    out << alphabet[j];
+  }
+  out << "\n";
+  for(size_t i=0;i<rows.size();i++){
+    out << rows[i];
+    for(size_t j=0;j<alphabet.size();j++){
+      out << "\t" << fmt_prob(em[i][j]);
+    }
+    out << "\n";
+  }
+  string s = out.str();
+  if(!s.empty()) s.pop_back();
+  return s;
+}
+
+int _guardedMain(){
+  ios::sync_with_stdio(false);
+  cin.tie(nullptr);
+
+  string all, line;
+  while(getline(cin, line)){
+    all += line;
+    all.push_back('\n');
+  }
+  if(!all.empty()) all.pop_back();
+
+  auto blocks = split_blocks(all);
+
+  double theta=0.0, sigma=0.0;
+  {
+    istringstream iss(trim(blocks[0]));
+    iss >> theta >> sigma;
+  }
+
+  auto alpha_strs = split_ws(blocks[1]);
+  vector<char> alphabet;
+  alphabet.reserve(alpha_strs.size());
+  for(const auto& s : alpha_strs){
+    if(!s.empty()) alphabet.push_back(s[0]);
+  }
+
+  vector<string> alignment = split_lines(blocks[2]);
+
+  Result res = ProfileHMMWithPseudocounts(theta, sigma, alphabet, alignment);
+
+  cout << join_states(res.states) << "\n";
+  cout << "--------\n";
+  cout << join_alphabet(res.alphabet) << "\n";
+  cout << "--------\n";
+  cout << format_matrix(res.states, res.states, res.transition) << "\n";
+  cout << "--------\n";
+  cout << format_emission(res.states, res.alphabet, res.emission);
+
+  return 0;
+}
+
+
+int main() {
+  _installAnswerWatch();
+  try {
+    return _guardedMain();
+  } catch (const std::exception& error) {
+    std::cout.flush();
+    std::cout << "\n" << "----- your code crashed; the error is below -----"
+              << "\n" << error.what() << std::endl;
+    return 0;
+  } catch (...) {
+    std::cout.flush();
+    std::cout << "\n" << "----- your code crashed; the error is below -----"
+              << "\n" << "an exception that is not a std::exception"
+              << std::endl;
+    return 0;
+  }
+}

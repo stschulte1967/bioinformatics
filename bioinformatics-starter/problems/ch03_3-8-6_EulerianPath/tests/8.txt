@@ -1,0 +1,1 @@
+A balanced graph: every node has in-degree equal to out-degree, so no node is unbalanced and the Eulerian path is an Eulerian cycle. Code that starts by looking for a node whose out-degree exceeds its in-degree must fall back on starting anywhere when no such node exists. Any starting node is accepted here, as long as the walk uses each of the three edges exactly once.

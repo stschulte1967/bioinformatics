@@ -1,0 +1,15 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your LongestSharedSubstring function here, along with any subroutines you need
+func LongestSharedSubstring(text string, text2 string) string {
+  var _result0 string
+  return _result0
+}

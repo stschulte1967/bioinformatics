@@ -1,0 +1,9 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+
+class solution {
+    // Insert your LimbLength function here, along with any subroutines you need
+    public static double LimbLength(int j, HashMap<Integer, HashMap<Integer, Integer>> D) {
+        return 0.0;
+    }
+}

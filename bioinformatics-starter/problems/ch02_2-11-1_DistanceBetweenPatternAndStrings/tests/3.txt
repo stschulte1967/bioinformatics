@@ -1,0 +1,1 @@
+Pattern occurs exactly in the second string of Dna and at distance 1 in the other two, so the total is 2. If your code returns 0, it is probably stopping at the first exact match instead of adding one minimum per string; if it returns something larger, it is likely summing over every k-mer of a string rather than keeping only the closest one.

@@ -1,0 +1,20 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+# Standard integer mass table for the 20 amino acids
+AMINO_ACID_MASSES = {
+    'G': 57, 'A': 71, 'S': 87, 'P': 97, 'V': 99,
+    'T': 101, 'C': 103, 'I': 113, 'L': 113, 'N': 114, 'D': 115,
+    'K': 128, 'Q': 128, 'E': 129, 'M': 131, 'H': 137,
+    'F': 147, 'R': 156, 'Y': 163, 'W': 186
+}
+
+# Insert your decode_ideal_spectrum function here, along with any subroutines you need
+def decode_ideal_spectrum(spectrum: list[int]) -> str:
+    """
+    Finds an amino acid string that explains the given ideal spectrum.
+
+    The ideal spectrum of a peptide is the union of its prefix and suffix masses.
+    Returns any peptide whose ideal spectrum matches the input.
+    """
+    return ""

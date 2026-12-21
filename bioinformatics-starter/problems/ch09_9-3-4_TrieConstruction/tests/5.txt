@@ -1,0 +1,1 @@
+Patterns comprised of repeats or palindromes.

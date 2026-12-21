@@ -1,0 +1,12 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+
+# Insert your change function here, along with any subroutines you need
+def change(money: int, coins: list[int]) -> int:
+    """
+    Function solving the Change Problem.
+    """
+    return 0  # Implement your function logic here
+

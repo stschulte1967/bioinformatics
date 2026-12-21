@@ -1,0 +1,1 @@
+Nine points in three dimensions with k = 3. The centers move over several iterations before converging; remember to alternate assigning every point to its nearest center (Centers to Clusters) and replacing each center with the average of its cluster (Clusters to Centers).

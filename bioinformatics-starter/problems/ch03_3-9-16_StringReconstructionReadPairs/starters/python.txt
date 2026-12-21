@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your string_reconstruction_read_pairs function here, along with any subroutines you need
+def string_reconstruction_read_pairs(paired_reads: list[tuple[str, str]],
+                                     k: int, d: int) -> str:
+    return ""

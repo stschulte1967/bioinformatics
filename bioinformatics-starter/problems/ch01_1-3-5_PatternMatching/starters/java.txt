@@ -1,0 +1,13 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.Scanner;
+import java.util.List;
+import java.util.ArrayList;
+import java.util.Arrays;
+
+class solution {
+    // Insert your PatternMatching function here, along with any subroutines you need
+    public static List<Integer> PatternMatching(String Pattern, String Genome) {
+    
+        return new ArrayList<>();
+    }
+}

@@ -1,0 +1,1 @@
+State C is locked out by structural zeros (no transitions in or out, and it emits only the unseen symbol z): the Viterbi path never visits it, so it keeps uniform re-estimated rows.

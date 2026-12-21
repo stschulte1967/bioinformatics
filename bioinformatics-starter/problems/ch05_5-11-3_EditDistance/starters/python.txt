@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your edit_distance function here, along with any subroutines you need
+def edit_distance(s: str, t: str) -> int:
+    """
+    Calculate the edit distance between two strings.
+    """
+    return 0  # Implement the function logic here

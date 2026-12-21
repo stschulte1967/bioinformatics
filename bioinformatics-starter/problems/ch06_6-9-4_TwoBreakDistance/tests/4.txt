@@ -1,0 +1,1 @@
+This test checks your algorithm on multi-chromosome genomes in which every block's sign is flipped between P and Q. Flipping the signs of a whole chromosome is not free: the distance still comes from blocks(P, Q) minus the number of red-blue cycles in the breakpoint graph.

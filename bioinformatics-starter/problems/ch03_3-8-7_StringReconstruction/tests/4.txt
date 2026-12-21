@@ -1,0 +1,1 @@
+A graph with a branching node: a greedy walk that never backtracks can strand edges. Any output whose 4-mer composition equals the input collection is accepted.

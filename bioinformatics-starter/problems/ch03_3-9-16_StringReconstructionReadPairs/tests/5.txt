@@ -1,0 +1,1 @@
+Repeat-heavy pairs (GGG|GGG three times) produce parallel edges in the paired de Bruijn graph.

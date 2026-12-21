@@ -1,0 +1,11 @@
+import java.io.*;
+import java.util.*;
+import java.util.stream.*;
+// Please do not remove package imports because these are used by the autograder.
+
+class solution {
+    // Insert your BreakpointCount function here, along with any subroutines you need
+    public static int BreakpointCount(List<Integer> P) {
+        return 0;
+    }
+}

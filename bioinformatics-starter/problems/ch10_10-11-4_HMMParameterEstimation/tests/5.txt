@@ -1,0 +1,1 @@
+The states and symbols are not single letters from the start of the alphabet (states D and X, symbols c, e, f): do not hard-code A/B or x/y/z anywhere.

@@ -1,0 +1,1 @@
+This dataset checks that you are not using some sort of greedy approach to solving this problem. If the movement with the highest weight is chosen at each step the first entry of Down should be chosen. This will result in missing the higher total weight that just goes all the way right then down.

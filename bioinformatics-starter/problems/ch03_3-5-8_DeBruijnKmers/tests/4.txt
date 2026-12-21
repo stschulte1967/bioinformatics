@@ -1,0 +1,1 @@
+Duplicated reads (TTCT and GGCT each appear twice): parallel edges must be listed once per occurrence (TTC: TCT TCT).

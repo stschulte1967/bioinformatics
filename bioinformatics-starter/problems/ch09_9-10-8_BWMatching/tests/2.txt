@@ -1,0 +1,1 @@
+Patterns includes a symbol that never occurs in Text (so its count is 0), a single-symbol pattern, and a pattern equal to the entire original Text. The input is BWT("ATTAGATTAG$").

@@ -1,0 +1,1 @@
+A slightly longer case with matches on both the forward strand and the reverse strand. Reverse-strand hits must be reported as the substring of Text itself, not as its reverse complement.

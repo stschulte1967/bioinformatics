@@ -1,0 +1,1 @@
+This test checks that your algorithm is able to successfully recreate a genome and incorporate the colored edges between the first and last segments of a chromosome.

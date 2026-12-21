@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your suffix_array function here, along with any subroutines you need
+def suffix_array(text: str) -> list[int]:
+    """
+    Generate the suffix array for the given text.
+    """
+    return []

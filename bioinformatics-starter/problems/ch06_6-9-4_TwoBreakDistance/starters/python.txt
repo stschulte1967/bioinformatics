@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your two_break_distance function here, along with any subroutines you need
+def two_break_distance(P: list[list[int]], Q: list[list[int]]) -> int:
+    """
+    Calculate the two-break distance between two genomes P and Q.
+    """
+    return 0

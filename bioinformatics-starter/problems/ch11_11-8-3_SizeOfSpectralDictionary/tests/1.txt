@@ -1,0 +1,1 @@
+A length-128 standard-alphabet vector with threshold 8 and max_score 30. One candidate peptide's running score dips below 0 partway through, so it is NOT counted (the DP table has no rows below 0); if you get 4 instead of 3, your dynamic program keeps negative running scores.

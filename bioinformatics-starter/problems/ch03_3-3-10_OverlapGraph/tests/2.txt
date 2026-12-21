@@ -1,0 +1,1 @@
+TTT overlaps itself: its line must include the self-loop TTT: TTT.

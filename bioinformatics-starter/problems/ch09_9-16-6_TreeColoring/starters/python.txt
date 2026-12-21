@@ -1,0 +1,11 @@
+import sys
+from itertools import takewhile
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your tree_coloring function here, along with any subroutines you need
+def tree_coloring(children: dict[int, list[int]], color: dict[int, str]) -> dict[int, str]:
+    """
+    Assign colors to nodes in a tree based on given conditions.
+    """
+    return {}

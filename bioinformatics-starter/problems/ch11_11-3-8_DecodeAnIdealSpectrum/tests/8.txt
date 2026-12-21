@@ -1,0 +1,1 @@
+A 10-amino-acid peptide whose spectrum contains several close pairs of masses; a good stress test for the path search before the full-size dataset.

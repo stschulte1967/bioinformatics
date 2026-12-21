@@ -1,0 +1,14 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    // Nodes are either String (leaves) or Integer (internal)
+    // NNI step: parsimony score, labels map (node -> DNA string), adjacency map
+
+    // Insert your LargeParsimonyNNI function here, along with any subroutines you need
+    // Returns list of [score, labels, adj] for each improvement step (not initial tree)
+    public static List<Object[]> LargeParsimonyNNI(int n, Map<Object, List<Object>> adj) {
+        return new ArrayList<>();
+    }
+}

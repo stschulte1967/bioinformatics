@@ -1,0 +1,1 @@
+This dataset sets d to 0, so the only string within distance 0 of Pattern is Pattern itself and the neighborhood is a single string. If your code returns four strings here, it is substituting every symbol before it checks the distance bound rather than after.

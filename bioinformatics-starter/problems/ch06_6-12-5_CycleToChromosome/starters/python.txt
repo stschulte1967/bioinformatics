@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your cycle_to_chromosome function here, along with any subroutines you need
+def cycle_to_chromosome(nodes: list[int]) -> list[int]:
+    """
+    Convert a sequence of nodes in a cycle into a chromosome.
+    """
+    return []

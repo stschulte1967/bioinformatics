@@ -1,0 +1,1 @@
+This test checks that your algorithm returns 0 on an already sorted permutation: once the permutation is framed with 0 at the front and n+1 at the end, every consecutive pair is an adjacency of the form (k, k+1).

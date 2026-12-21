@@ -1,0 +1,1 @@
+A peptide with just two amino acids. Its linear spectrum happens to equal its cyclic spectrum, since a 2-residue peptide has no wraparound subpeptides.

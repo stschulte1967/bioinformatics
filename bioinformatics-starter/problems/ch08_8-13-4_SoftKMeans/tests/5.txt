@@ -1,0 +1,1 @@
+Nine points in three dimensions with k = 3 and a moderate stiffness. No point is decisively closer to one center than another, so the centers keep moving for many iterations; this is the case where stopping early gives a visibly different answer, and where the pinned count of 100 iterations does its work.

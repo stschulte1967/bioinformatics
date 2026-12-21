@@ -1,0 +1,1 @@
+Patterns contains partial and complete matches.

@@ -1,0 +1,1 @@
+Node labels are not consecutive (0, 1, 2, ..., 14, 17): the path ends at node 17, which has no outgoing edges and so never appears as a key of the adjacency list.

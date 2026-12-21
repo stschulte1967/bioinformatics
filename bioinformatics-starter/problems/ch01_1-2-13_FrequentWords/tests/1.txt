@@ -1,0 +1,1 @@
+The sample dataset. TGG occurs four times and no other 3-mer occurs more than twice, so the answer is a single k-mer with a comfortable margin. Case 5 is the one that checks the boundary at the start of Text.

@@ -1,0 +1,1 @@
+A case with many repeated matches on the forward strand; every occurrence must be reported, including duplicates.

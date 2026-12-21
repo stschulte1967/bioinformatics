@@ -1,0 +1,1 @@
+This test makes sure that your code allows for an output beginning with an indel. If your code doesn’t make use of the base cases (first row and column of the dynamic programming matrix) scores then the correct score of 3 cannot be found. Be sure to correctly fill out your bases cases and consider them in your recursive cases.

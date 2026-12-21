@@ -1,0 +1,1 @@
+A path that ends in a branch: 0 1 2 is maximal because node 2 has out-degree 2; the two edges out of node 2 are their own one-edge paths.

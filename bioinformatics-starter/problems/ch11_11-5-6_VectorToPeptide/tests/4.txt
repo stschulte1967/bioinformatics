@@ -1,0 +1,1 @@
+Both gaps are ambiguous masses: 113 is shared by isoleucine and leucine, and 128 by lysine and glutamine, so LQ, IQ, LK and IK are all correct spellings of this vector.

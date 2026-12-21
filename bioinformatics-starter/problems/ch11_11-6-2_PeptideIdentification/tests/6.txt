@@ -1,0 +1,1 @@
+No substring of the proteome has total mass 7 (the toy masses are 4 and 5), so there is no peptide to report and the correct output is empty.

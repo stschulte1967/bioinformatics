@@ -1,0 +1,174 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// Only "fmt" and "os" are used here. Go requires imports to sit in the file's
+// import block, which lives in the learner-visible ::code section, so support
+// code that needed sync/atomic could not compile without editing what the
+// learner reads. _copyDone orders the write before the read instead.
+var _realStdout = os.Stdout
+var _learnerPrinted bool
+var _answerStarted bool
+var _copyDone = make(chan struct{})
+
+// _watchStdout copies the learner's output straight through as it arrives, so
+// it still appears as it is produced and survives a timeout, while noting
+// that they produced some.
+func _watchStdout() {
+	reader, writer, err := os.Pipe()
+	if err != nil {
+		close(_copyDone)
+		return
+	}
+	os.Stdout = writer
+	go func() {
+		chunk := make([]byte, 4096)
+		for {
+			count, readErr := reader.Read(chunk)
+			if count > 0 {
+				_learnerPrinted = true
+				_realStdout.Write(chunk[:count])
+			}
+			if readErr != nil {
+				break
+			}
+		}
+		close(_copyDone)
+	}()
+}
+
+func _beginAnswer() {
+	if _answerStarted {
+		return
+	}
+	_answerStarted = true
+	if os.Stdout != _realStdout {
+		os.Stdout.Close()
+		<-_copyDone
+		os.Stdout = _realStdout
+	}
+	if _learnerPrinted {
+		fmt.Fprintln(_realStdout, "----- your answer is below -----")
+	}
+}
+
+func _answerPrintln(values ...interface{}) {
+	_beginAnswer()
+	fmt.Fprintln(_realStdout, values...)
+}
+
+func _answerPrint(values ...interface{}) {
+	_beginAnswer()
+	fmt.Fprint(_realStdout, values...)
+}
+
+func _answerPrintf(format string, values ...interface{}) {
+	_beginAnswer()
+	fmt.Fprintf(_realStdout, format, values...)
+}
+
+// _guard reports a panic instead of letting it kill the program, so the
+// learner keeps the output they printed while debugging.
+func _guard() {
+	if problem := recover(); problem != nil {
+		_beginAnswer()
+		fmt.Fprintln(_realStdout, "----- your code crashed; the error is below -----")
+		fmt.Fprintln(_realStdout, problem)
+	}
+}
+// --- END auto-generated runner support ---
+func splitBlocks(s string) []string {
+	parts := strings.Split(s, "--------")
+	out := []string{}
+	for _, p := range parts {
+		t := strings.TrimSpace(p)
+		if t != "" {
+			out = append(out, t)
+		}
+	}
+	return out
+}
+
+func parseAlphabetBytes(block string) []byte {
+	toks := strings.Fields(strings.TrimSpace(block))
+	out := make([]byte, 0, len(toks))
+	for _, t := range toks {
+		if len(t) > 0 {
+			out = append(out, t[0])
+		}
+	}
+	return out
+}
+
+func parsePathList(block string) []string {
+	// Path line typically like "ABABBBAAAA" (no spaces).
+	s := strings.TrimSpace(block)
+	out := make([]string, 0, len(s))
+	for _, r := range s {
+		out = append(out, string(r))
+	}
+	return out
+}
+
+func parseEmissionMatrix(block string, states []string, alphabet []byte) [][]float64 {
+	rowIdx := make(map[string]int, len(states))
+	for i, s := range states {
+		rowIdx[s] = i
+	}
+	colIdx := make(map[byte]int, len(alphabet))
+	for j, a := range alphabet {
+		colIdx[a] = j
+	}
+
+	n := len(states)
+	m := len(alphabet)
+	E := make([][]float64, n)
+	for i := range E {
+		E[i] = make([]float64, m)
+	}
+
+	lines := []string{}
+	for _, ln := range strings.Split(block, "\n") {
+		ln = strings.TrimSpace(ln)
+		if ln != "" {
+			lines = append(lines, ln)
+		}
+	}
+	header := strings.Fields(lines[0]) // alphabet tokens as strings
+
+	for _, ln := range lines[1:] {
+		toks := strings.Fields(ln)
+		r := toks[0]
+		ri := rowIdx[r]
+		for j := 1; j < len(toks); j++ {
+			val, _ := strconv.ParseFloat(toks[j], 64)
+			sym := header[j-1][0]
+			cj := colIdx[sym]
+			E[ri][cj] = val
+		}
+	}
+	return E
+}
+
+func main() {
+	_watchStdout()
+	defer _guard()
+	reader := bufio.NewReader(os.Stdin)
+	var sb strings.Builder
+	for {
+		line, err := reader.ReadString('\n')
+		sb.WriteString(line)
+		if err != nil {
+			break
+		}
+	}
+	input := strings.TrimRight(sb.String(), "\n")
+
+	blocks := splitBlocks(input)
+	x := strings.TrimSpace(blocks[0])
+	alphabet := parseAlphabetBytes(blocks[1])
+	path := parsePathList(blocks[2])
+	states := strings.Fields(blocks[3])
+	emission := parseEmissionMatrix(blocks[4], states, alphabet)
+
+	_answerPrintln(ProbabilityOfOutcomeGivenHiddenPath(x, alphabet, path, states, emission))
+}
+

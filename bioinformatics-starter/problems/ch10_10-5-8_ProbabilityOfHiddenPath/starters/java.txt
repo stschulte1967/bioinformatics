@@ -1,0 +1,12 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+        // Insert your ProbabilityOfHiddenPath function here, along with any subroutines you need
+        public static double ProbabilityOfHiddenPath(List<String> path,
+                                                     List<String> states,
+                                                     double[][] transition) {
+            return 0.0;
+        }
+}

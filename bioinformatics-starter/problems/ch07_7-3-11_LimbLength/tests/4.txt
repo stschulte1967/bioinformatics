@@ -1,0 +1,1 @@
+A "star" tree which has 1 node with degrees larger than 3 might fit this distance matrix.

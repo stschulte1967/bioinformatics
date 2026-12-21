@@ -1,0 +1,22 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    // Mass-to-amino-acid lookup (for ambiguous masses 113 and 128, any choice is accepted)
+    public static final Map<Integer, Character> MASS_TO_AA = Map.ofEntries(
+        Map.entry(4, 'X'), Map.entry(5, 'Z'),
+        Map.entry(57, 'G'), Map.entry(71, 'A'), Map.entry(87, 'S'),
+        Map.entry(97, 'P'), Map.entry(99, 'V'), Map.entry(101, 'T'),
+        Map.entry(103, 'C'), Map.entry(113, 'L'), Map.entry(114, 'N'),
+        Map.entry(115, 'D'), Map.entry(128, 'Q'), Map.entry(129, 'E'),
+        Map.entry(131, 'M'), Map.entry(137, 'H'), Map.entry(147, 'F'),
+        Map.entry(156, 'R'), Map.entry(163, 'Y'), Map.entry(186, 'W')
+    );
+
+    // Insert your VectorToPeptide function here, along with any subroutines you need
+    // Returns an amino acid string whose peptide vector matches the input.
+    public static String VectorToPeptide(int[] vec) {
+        return "";
+    }
+}

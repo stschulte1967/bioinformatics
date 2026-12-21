@@ -1,0 +1,1 @@
+This is a dataset to quick check for your code to make sure you consider the base case. This tree is very small and straight forward, you would be able to expect how the tree looks like with the given algorithm without much thinking. Your code should produce an unrooted tree with only 2 leaves connected.

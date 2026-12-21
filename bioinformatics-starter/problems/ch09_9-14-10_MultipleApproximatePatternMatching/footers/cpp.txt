@@ -1,0 +1,223 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// These includes are repeated deliberately: five C++ sections do not include
+// <iostream> themselves, and a header guard makes a second include free.
+#include <iostream>
+#include <ostream>
+#include <streambuf>
+#include <exception>
+#include <cstdio>
+#include <cstdarg>
+#include <vector>
+
+// Watches std::cout so the runner can tell whether the LEARNER printed
+// anything before the answer was emitted. Writes are forwarded as they
+// arrive, so output still appears in order and survives a timeout.
+class _AnswerWatch : public std::streambuf {
+public:
+  explicit _AnswerWatch(std::streambuf* inner) : _inner(inner) {}
+  bool used = false;
+
+protected:
+  int overflow(int ch) override {
+    if (ch == EOF) {
+      return 0;
+    }
+    used = true;
+    return _inner->sputc(static_cast<char>(ch));
+  }
+
+  std::streamsize xsputn(const char* text, std::streamsize count) override {
+    if (count > 0) {
+      used = true;
+    }
+    return _inner->sputn(text, count);
+  }
+
+  int sync() override { return _inner->pubsync(); }
+
+private:
+  std::streambuf* _inner;
+};
+
+static _AnswerWatch* _answerWatch = nullptr;
+static bool _answerStarted = false;
+
+static void _installAnswerWatch() {
+  std::cout << std::unitbuf;
+  _answerWatch = new _AnswerWatch(std::cout.rdbuf());
+  std::cout.rdbuf(_answerWatch);
+}
+
+// Emitted only when the learner actually printed, so quiet code produces the
+// answer alone and looks exactly as it did before any of this existed.
+static void _beginAnswer() {
+  if (_answerStarted) {
+    return;
+  }
+  _answerStarted = true;
+  if (_answerWatch != nullptr && _answerWatch->used) {
+    std::cout << "----- your answer is below -----" << "\n";
+  }
+}
+
+// The marker has to be decided AFTER the answer expression is evaluated, not
+// before: the footer's emission usually looks like
+//     std::cout << _Testing::run_test(input);
+// and C++17 sequences the left operand first, so a plain function returning
+// std::ostream& would test the watch before the learner's code had run and
+// miss every print. A proxy defers the check into operator<<, whose body runs
+// once both operands are evaluated.
+struct _AnswerProxy {
+  template <class T>
+  std::ostream& operator<<(const T& value) {
+    _beginAnswer();
+    return std::cout << value;
+  }
+
+  std::ostream& operator<<(std::ostream& (*manipulator)(std::ostream&)) {
+    _beginAnswer();
+    return std::cout << manipulator;
+  }
+};
+
+static _AnswerProxy _answerOut() { return _AnswerProxy(); }
+
+// Same ordering problem, same solution: the arguments are evaluated at the
+// call, so the learner's code has already run by the time the body marks.
+static int _answerPrintf(const char* format, ...) {
+  va_list args;
+  va_start(args, format);
+  va_list measure;
+  va_copy(measure, args);
+  int needed = std::vsnprintf(nullptr, 0, format, measure);
+  va_end(measure);
+  if (needed < 0) {
+    va_end(args);
+    return needed;
+  }
+  std::vector<char> buffer(static_cast<size_t>(needed) + 1);
+  std::vsnprintf(buffer.data(), buffer.size(), format, args);
+  va_end(args);
+  _beginAnswer();
+  std::cout << buffer.data();
+  return needed;
+}
+// --- END auto-generated runner support ---
+
+
+class _Testing{
+public:  
+  template <typename T>
+  static std::string show_vector(const std::vector<T>& vec){
+    std::ostringstream os;
+    std::ranges::copy(vec,
+		      std::ostream_iterator<T>(os, " "));
+    return os.str().substr(0, (int)os.str().size() - 1);
+  }
+
+  template <typename T>
+  static std::vector<T> read_vector(const std::string& input){
+    using namespace std;
+    vector <T> vec;
+    istringstream in(input);
+    copy(istream_iterator<T>(in),
+	 istream_iterator<T>(),
+	 back_inserter(vec));
+    return vec;
+  }
+  
+  static std::vector<std::string> split(const std::string& input, const std::string sep){
+    using namespace std;
+    auto match = [&input, &sep](int i){
+      if (i + sep.size() > input.size()) return false;
+      for(int j : views::iota(0, (int) sep.size()))
+	if (input[i + j] != sep[j]) return false;
+      return true;
+    };
+
+    vector<string> blocks;
+    int block_begin = 0, pos = 0;
+    while (pos < input.size()){
+      if (match(pos)){
+	blocks.push_back(input.substr(block_begin, pos - block_begin));
+	block_begin = pos = pos + sep.size();
+      }
+      else{
+	pos++;
+      }
+    }
+    blocks.push_back(input.substr(block_begin));
+    return blocks;
+  }  
+
+  template <typename T>
+  static std::string join(const std::vector<T> tokens, std::string sep){
+    using namespace std;
+    ostringstream os;
+    ranges::copy(tokens.begin(), prev(tokens.end()),
+		 ostream_iterator<T>(os, sep.c_str()));
+    os << tokens.back();
+    return os.str();
+  }
+
+  static std::tuple<std::string, std::vector<std::string>, int>
+  parse_input(const std::string& test_input){
+    using namespace std;
+    istringstream in(test_input);
+    string Text, line;
+    vector<string> Patterns;
+    getline(in, Text);
+    getline(in, line);
+    Patterns = read_vector<string>(line);
+    getline(in, line);
+    int d = stoi(line);
+    return make_tuple(Text, Patterns, d);
+  }
+
+  static std::string formated(std::unordered_map<std::string, std::vector<int>> results){
+    using namespace std;
+    ostringstream os;
+    for(auto& [pattern, occurences] : results)
+      os << pattern << ": " << show_vector(occurences) << endl;
+    return os.str().substr(0, (int)os.str().size() - 1);  // remove last newline character
+  }
+  
+  static std::string run_test(const std::string& test_input){    
+    auto data = _Testing::parse_input(test_input);
+    return _Testing::formated(std::apply(MultipleApproximatePatternMatching, data));
+  }
+
+  static std::string read_lines(std::istream& in){
+    std::string line, lines;
+    while (std::getline(in, line)) lines += line + '\n';
+    lines.pop_back(); // delete last '\n'
+    return lines;
+  }  
+};
+
+int _guardedMain(){
+  auto test_input = _Testing::read_lines(std::cin);
+  _answerOut() << _Testing::run_test(test_input);
+  return 0;
+}
+
+
+
+int main() {
+  _installAnswerWatch();
+  try {
+    return _guardedMain();
+  } catch (const std::exception& error) {
+    std::cout.flush();
+    std::cout << "\n" << "----- your code crashed; the error is below -----"
+              << "\n" << error.what() << std::endl;
+    return 0;
+  } catch (...) {
+    std::cout.flush();
+    std::cout << "\n" << "----- your code crashed; the error is below -----"
+              << "\n" << "an exception that is not a std::exception"
+              << std::endl;
+    return 0;
+  }
+}

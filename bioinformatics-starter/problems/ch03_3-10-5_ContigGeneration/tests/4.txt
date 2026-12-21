@@ -1,0 +1,1 @@
+Contains an isolated cycle (AGA <-> GAG), which becomes the contig GAGAG; a contig from an isolated cycle may start at any of its positions.

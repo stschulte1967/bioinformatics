@@ -1,0 +1,1 @@
+This is a tree with more than 1 node whose degree is larger than 3. (Which nodes have degree 3?)

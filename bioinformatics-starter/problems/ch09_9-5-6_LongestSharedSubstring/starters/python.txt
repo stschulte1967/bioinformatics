@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your longest_shared_substring function here, along with any subroutines you need
+def longest_shared_substring(text1: str, text2: str) -> str:
+    """
+    Find the longest shared substring between two texts.
+    """
+    return ""

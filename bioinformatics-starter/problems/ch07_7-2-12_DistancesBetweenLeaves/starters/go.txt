@@ -1,0 +1,20 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+)
+
+
+// Please do not remove package declarations because these are used by the autograder.
+//Our weighted edge type is a slice  of ints, where the first int is the parent, the second the child, and the third, the weight
+type weightedEdge [3]int
+
+// Insert your DistancesBetweenLeaves function here, along with any subroutines you need 
+func DistancesBetweenLeaves(n int, adjList []weightedEdge) [][]int {
+  var _result0 [][]int
+  return _result0
+}

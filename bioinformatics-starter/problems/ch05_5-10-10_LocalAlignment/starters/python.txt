@@ -1,0 +1,11 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your local_alignment function here, along with any subroutines you need
+def local_alignment(match_reward: float, mismatch_penalty: float, indel_penalty: float,
+                    s: str, t: str) -> tuple[float, str, str]:
+    """
+    Compute the local alignment of two strings based on match reward, mismatch penalty, and indel penalty.
+    """
+    return (0.0, "", "")  # Implement the function logic here

@@ -1,0 +1,1 @@
+5-mers with duplicates (ACTGG and GACTT each appear twice); only patterns with at least one neighbor produce a line of output.

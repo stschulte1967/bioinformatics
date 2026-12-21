@@ -1,0 +1,1 @@
+The smallest graded case: k = 2. The string has length 4 and must contain 00, 01, 10, and 11 when read circularly (for example 0011).

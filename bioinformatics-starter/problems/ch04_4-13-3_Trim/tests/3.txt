@@ -1,0 +1,1 @@
+The sample dataset with N = 1; only the single best-scoring peptide survives.

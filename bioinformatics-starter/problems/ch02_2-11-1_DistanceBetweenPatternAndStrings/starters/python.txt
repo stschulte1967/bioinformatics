@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your distance_between_pattern_and_strings function here, along with any subroutines you need
+def distance_between_pattern_and_strings(pattern: str, dna: list[str]) -> int:
+    """Returns the sum of the Hamming distances between pattern and each string in dna."""
+    return 0

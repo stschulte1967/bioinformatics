@@ -1,0 +1,1 @@
+Every character of Text is distinct, so the suffix array is settled by first characters alone and no tie-breaking is needed. With K = 3 only the suffixes starting at 0 and 3 are kept, and they sit at positions 1 and 3 of the full array, so this dataset checks that you report the array index rather than a running count of the entries you kept.

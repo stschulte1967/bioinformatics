@@ -1,0 +1,1 @@
+This distance matrix is fitted by the balanced four-leaf tree: leaves 0 and 1 hang from one internal node, leaves 2 and 3 hang from the other, and a single internal edge of length 4 joins the two. All four limb lengths differ, so this dataset checks the arithmetic of your limb-length computation and not only the topology you recover.

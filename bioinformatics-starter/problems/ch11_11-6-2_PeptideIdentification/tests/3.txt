@@ -1,0 +1,1 @@
+The optimum GAG sits in the middle of the proteome, with decoy residues on both sides, so a solution that only ever looks at a prefix or a suffix will miss it.

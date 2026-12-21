@@ -1,0 +1,25 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+# Standard integer mass table for the 20 amino acids + toy masses
+AMINO_ACID_MASSES = {
+    'X': 4, 'Z': 5, 'G': 57, 'A': 71, 'S': 87, 'P': 97, 'V': 99,
+    'T': 101, 'C': 103, 'I': 113, 'L': 113, 'N': 114, 'D': 115,
+    'K': 128, 'Q': 128, 'E': 129, 'M': 131, 'H': 137,
+    'F': 147, 'R': 156, 'Y': 163, 'W': 186
+}
+
+# Insert your peptide_sequencing function here, along with any subroutines you need
+def peptide_sequencing(spectral_vector: list[int]) -> str:
+    """
+    Finds an amino acid string with maximum score against the spectral vector.
+
+    The spectral vector is 1-indexed (s0 = 0 is implicit). Find a path from
+    node 0 to node n in the spectrum graph that maximizes the sum of node weights
+    along the path, where edges correspond to amino acid masses.
+
+    Alphabet rule: if len(spectral_vector) < 57, use the toy alphabet
+    {X=4, Z=5} (the textbook examples); otherwise use the standard
+    20 amino acid alphabet (masses 57-186).
+    """
+    return ""

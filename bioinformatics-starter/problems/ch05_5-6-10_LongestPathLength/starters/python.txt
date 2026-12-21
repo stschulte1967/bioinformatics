@@ -1,0 +1,11 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your longest_path_length function here, along with any subroutines you need
+def longest_path_length(n: int, m: int, down: list[list[int]], right: list[list[int]]) -> int:
+    """
+    Calculate the longest path length in a rectangular grid.
+    """
+    return 0  # Implement the function logic here
+

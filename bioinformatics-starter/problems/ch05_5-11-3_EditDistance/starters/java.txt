@@ -1,0 +1,11 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+
+class solution {
+    // Insert your EditDistance function here, along with any subroutines you need
+    public static int EditDistance(String s, String t) {
+        return 0;
+    }
+}

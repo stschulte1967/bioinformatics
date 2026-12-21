@@ -1,0 +1,420 @@
+#!/usr/bin/env python3
+"""Run your Bioinformatics Algorithms solutions against every visible test.
+
+    python3 bioinfo list --chapter 5
+    python3 bioinfo new  ch05_5-10-10_LocalAlignment
+    python3 bioinfo test ch05_5-10-10_LocalAlignment
+    python3 bioinfo submit ch05_5-10-10_LocalAlignment
+
+Names can be abbreviated: `python3 bioinfo test LocalAlignment` works whenever
+it picks out one problem.
+"""
+from __future__ import annotations
+
+import argparse
+import io
+import json
+import os
+import shutil
+import subprocess
+import sys
+import tempfile
+import urllib.request
+import zipfile
+from typing import Dict, List, Optional, Tuple
+
+ROOT = os.path.abspath(os.path.dirname(__file__))
+KIT = os.path.join(ROOT, ".kit")
+sys.path.insert(0, KIT)
+
+import compare as compare_module  # noqa: E402
+import flatten as flatten_module  # noqa: E402
+
+EXTENSION = {"python": "py", "cpp": "cpp", "java": "java", "go": "go"}
+TIMEOUT_SECONDS = 60
+COMPILE_TIMEOUT_SECONDS = 300
+KIT_URL = "https://bioinformaticsalgorithms.com/data/starterkit/bioinformatics-starter.zip"
+
+GREEN = "\033[32m"
+RED = "\033[31m"
+YELLOW = "\033[33m"
+DIM = "\033[2m"
+BOLD = "\033[1m"
+OFF = "\033[0m"
+
+MANY_ANSWERS_NOTE = (
+    "This problem accepts more than one correct answer, so a difference below is\n"
+    "not necessarily a mistake. Compare them yourself, and let Cogniterra decide."
+)
+DIFFERENCE_NOTE = (
+    "The kit compares your output to one expected answer. Cogniterra checks\n"
+    "properly, and is the authority."
+)
+
+
+def paint(text: str, colour: str) -> str:
+    if not sys.stdout.isatty():
+        return text
+    return colour + text + OFF
+
+
+def read(path: str) -> str:
+    with open(path, "r", encoding="utf-8", errors="replace") as handle:
+        return handle.read()
+
+
+def load_manifest() -> Dict:
+    path = os.path.join(KIT, "problems.json")
+    if not os.path.exists(path):
+        raise SystemExit("this does not look like a starter kit folder (no .kit/problems.json)")
+    with open(path, "r", encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+def find_problem(catalog: List[Dict], wanted: str) -> Dict:
+    matches: List[Dict] = []
+    for entry in catalog:
+        if entry["slug"] == wanted:
+            return entry
+    lowered = wanted.lower()
+    for entry in catalog:
+        if lowered in entry["slug"].lower():
+            matches.append(entry)
+    if len(matches) == 1:
+        return matches[0]
+    if not matches:
+        raise SystemExit("no problem matches %r. Try: python3 bioinfo list" % wanted)
+    names: List[str] = []
+    for entry in matches[:8]:
+        names.append(entry["slug"])
+    raise SystemExit("%r matches %d problems:\n  %s" % (wanted, len(matches), "\n  ".join(names)))
+
+
+def problem_dir(entry: Dict) -> str:
+    return os.path.join(ROOT, "problems", entry["slug"])
+
+
+def solution_for(entry: Dict, language: Optional[str]) -> Tuple[str, str]:
+    directory = os.path.join(ROOT, "solutions")
+    if language is not None:
+        path = os.path.join(directory, entry["slug"] + "." + EXTENSION[language])
+        if not os.path.exists(path):
+            raise SystemExit("no %s solution yet. Run: python3 bioinfo new %s --lang %s"
+                             % (language, entry["slug"], language))
+        return (path, language)
+    found: List[Tuple[str, str]] = []
+    for name in sorted(EXTENSION):
+        path = os.path.join(directory, entry["slug"] + "." + EXTENSION[name])
+        if os.path.exists(path):
+            found.append((path, name))
+    if len(found) == 1:
+        return found[0]
+    if not found:
+        raise SystemExit("no solution yet. Run: python3 bioinfo new %s" % entry["slug"])
+    names: List[str] = []
+    for _, name in found:
+        names.append(name)
+    raise SystemExit("you have solutions in %s; add --lang to pick one" % ", ".join(names))
+
+
+def prepare(language: str, source_text: str) -> Tuple[str, str, List[str], str]:
+    """Write and compile once. Returns (outcome, workdir, run command, detail)."""
+    workdir = tempfile.mkdtemp(prefix="bioinfo-")
+    compile_command: Optional[List[str]] = None
+    if language == "python":
+        source = os.path.join(workdir, "main.py")
+        run_command = [sys.executable, source]
+    elif language == "cpp":
+        source = os.path.join(workdir, "main.cpp")
+        binary = os.path.join(workdir, "main")
+        compile_command = ["g++", "-std=c++20", "-O2", "-o", binary, source]
+        run_command = [binary]
+    elif language == "go":
+        source = os.path.join(workdir, "main.go")
+        binary = os.path.join(workdir, "main")
+        compile_command = ["go", "build", "-o", binary, source]
+        run_command = [binary]
+    elif language == "java":
+        source = os.path.join(workdir, "Main.java")
+        compile_command = ["javac", source]
+        run_command = ["java", "-cp", workdir, "Main"]
+    else:
+        raise SystemExit("unknown language: %s" % language)
+
+    with open(source, "w", encoding="utf-8") as handle:
+        handle.write(source_text)
+
+    if compile_command is None:
+        return ("ok", workdir, run_command, "")
+    try:
+        done = subprocess.run(compile_command, capture_output=True, text=True,
+                              cwd=workdir, timeout=COMPILE_TIMEOUT_SECONDS)
+    except FileNotFoundError:
+        return ("no_toolchain", workdir, run_command,
+                "%s is not installed, or not on your PATH" % compile_command[0])
+    except subprocess.TimeoutExpired:
+        return ("compile_error", workdir, run_command, "the compiler did not finish")
+    if done.returncode != 0:
+        return ("compile_error", workdir, run_command, done.stderr.strip() or done.stdout.strip())
+    return ("ok", workdir, run_command, "")
+
+
+def run_once(run_command: List[str], workdir: str, test_input: str) -> Tuple[str, str]:
+    try:
+        done = subprocess.run(run_command, input=test_input, capture_output=True,
+                              text=True, cwd=workdir, timeout=TIMEOUT_SECONDS)
+    except subprocess.TimeoutExpired:
+        return ("timeout", "still running after %d seconds" % TIMEOUT_SECONDS)
+    except FileNotFoundError:
+        return ("no_toolchain", "%s is not installed, or not on your PATH" % run_command[0])
+    if done.returncode != 0:
+        return ("crashed", done.stderr.strip() or done.stdout.strip())
+    return ("ok", done.stdout)
+
+
+def preview(text: str, limit: int = 12) -> str:
+    lines = text.strip().splitlines()
+    shown: List[str] = []
+    for line in lines[:limit]:
+        if len(line) > 100:
+            shown.append("        " + line[:100] + " ...")
+        else:
+            shown.append("        " + line)
+    if len(lines) > limit:
+        shown.append("        ... %d more lines" % (len(lines) - limit))
+    if not shown:
+        return "        (nothing)"
+    return "\n".join(shown)
+
+
+def declaration_lines(text: str, language: str) -> List[str]:
+    """The import or include lines a template declares, which its footer relies on."""
+    found: List[str] = []
+    for line in text.splitlines():
+        stripped = line.strip()
+        if not stripped:
+            continue
+        keep = False
+        if language == "python":
+            keep = stripped.startswith("import ") or stripped.startswith("from ")
+        elif language == "java":
+            keep = stripped.startswith("import ") and stripped.endswith(";")
+        elif language == "cpp":
+            keep = stripped.startswith("#include")
+        elif language == "go":
+            keep = stripped.startswith("\"") and stripped.endswith("\"")
+        if keep:
+            found.append(stripped)
+    return found
+
+
+def missing_declarations(starter: str, code: str, language: str) -> List[str]:
+    """Declarations the starter had that the learner's flattened code no longer has."""
+    have = declaration_lines(code, language)
+    missing: List[str] = []
+    for line in declaration_lines(starter, language):
+        if line not in have:
+            missing.append(line)
+    return missing
+
+
+def command_list(args: argparse.Namespace, manifest: Dict) -> int:
+    for entry in manifest["problems"]:
+        if args.chapter and entry["chapter"] != args.chapter:
+            continue
+        started = "   "
+        for extension in EXTENSION.values():
+            if os.path.exists(os.path.join(ROOT, "solutions", entry["slug"] + "." + extension)):
+                started = paint(" * ", DIM)
+        print("%s%-46s %s" % (started, entry["slug"], paint(entry["title"], DIM)))
+    return 0
+
+
+def command_new(args: argparse.Namespace, manifest: Dict) -> int:
+    entry = find_problem(manifest["problems"], args.problem)
+    language = args.lang or "python"
+    if language not in entry["languages"]:
+        raise SystemExit("%s has no %s starter" % (entry["slug"], language))
+    target = os.path.join(ROOT, "solutions", entry["slug"] + "." + EXTENSION[language])
+    if os.path.exists(target) and not args.force:
+        raise SystemExit("%s already exists. Use --force to start over."
+                         % os.path.relpath(target, ROOT))
+    os.makedirs(os.path.dirname(target), exist_ok=True)
+    shutil.copy2(os.path.join(problem_dir(entry), "starters", language + ".txt"), target)
+    print("created %s" % os.path.relpath(target, ROOT))
+    print("Edit it, then run: python3 bioinfo test %s" % entry["slug"])
+    return 0
+
+
+def command_test(args: argparse.Namespace, manifest: Dict) -> int:
+    entry = find_problem(manifest["problems"], args.problem)
+    path, language = solution_for(entry, args.lang)
+    try:
+        code = flatten_module.flatten(language, path, ROOT)
+    except flatten_module.FlattenError as error:
+        raise SystemExit("could not gather up %s:\n  %s"
+                         % (os.path.relpath(path, ROOT), error))
+    footer_path = os.path.join(problem_dir(entry), "footers", language + ".txt")
+    source_text = code.rstrip("\n") + "\n\n" + read(footer_path)
+
+    starter_path = os.path.join(problem_dir(entry), "starters", language + ".txt")
+    dropped = missing_declarations(read(starter_path), code, language)
+    if dropped:
+        print(paint("Heads up: your file no longer has these lines from the starter, "
+                    "and the\nautograder's own code may need them. Cogniterra will "
+                    "fail the same way.", YELLOW))
+        for line in dropped:
+            print("    " + line)
+        print()
+
+    names: List[str] = []
+    for name in entry["tests"]:
+        if args.test and name != args.test:
+            continue
+        names.append(name)
+    if not names:
+        raise SystemExit("no visible test named %s" % args.test)
+
+    print("%s  %s  %s" % (paint(entry["slug"], BOLD), paint(language, DIM),
+                          paint("%d tests" % len(names), DIM)))
+
+    outcome, workdir, run_command, detail = prepare(language, source_text)
+    if outcome != "ok":
+        shutil.rmtree(workdir, ignore_errors=True)
+        if outcome == "no_toolchain":
+            print("  %s %s" % (paint("cannot run", YELLOW), detail))
+            return 1
+        print("  %s your code did not compile" % paint("did not compile", RED))
+        print(preview(detail, 25))
+        return 1
+
+    matched = 0
+    differed = 0
+    many_answers = entry.get("many_answers", False)
+    if many_answers:
+        print(paint(MANY_ANSWERS_NOTE, DIM))
+    try:
+        for name in names:
+            tests = os.path.join(problem_dir(entry), "tests")
+            test_input = read(os.path.join(tests, name + ".in"))
+            expected = read(os.path.join(tests, name + ".out"))
+            description_path = os.path.join(tests, name + ".txt")
+            outcome, output = run_once(run_command, workdir, test_input)
+            if outcome != "ok":
+                print("  %s test %s" % (paint(outcome, RED), name))
+                print(preview(output, 20))
+                continue
+            rung, explanation = compare_module.compare(output, expected)
+            if rung != compare_module.DIFFERENT:
+                matched = matched + 1
+                if explanation:
+                    print("  %s test %s  %s" % (paint("matches", GREEN), name,
+                                                paint(explanation, DIM)))
+                else:
+                    print("  %s test %s" % (paint("matches", GREEN), name))
+                continue
+            differed = differed + 1
+            print("  %s test %s" % (paint("differs", YELLOW), name))
+            if os.path.exists(description_path):
+                print("      %s" % paint(read(description_path).strip()[:300], DIM))
+            print("      your output:")
+            print(preview(output))
+            print("      expected:")
+            print(preview(expected))
+            print("      input:")
+            print(preview(test_input, 6))
+    finally:
+        shutil.rmtree(workdir, ignore_errors=True)
+
+    print()
+    print("%d of %d tests match the expected answer." % (matched, len(names)))
+    if differed and not many_answers:
+        print(paint(DIFFERENCE_NOTE, DIM))
+    if matched == len(names):
+        print(paint("Paste it in with: python3 bioinfo submit %s" % entry["slug"], GREEN))
+        print(paint("There is also a larger hidden test on the platform.", DIM))
+        return 0
+    return 1
+
+
+def command_submit(args: argparse.Namespace, manifest: Dict) -> int:
+    entry = find_problem(manifest["problems"], args.problem)
+    path, language = solution_for(entry, args.lang)
+    code = flatten_module.flatten(language, path, ROOT)
+    if not args.print_only and shutil.which("pbcopy") is not None:
+        subprocess.run(["pbcopy"], input=code, text=True)
+        print(paint("Copied to your clipboard.", GREEN)
+              + " Paste it over the whole code box on Cogniterra.")
+        print(paint("%d lines, %d characters" % (len(code.splitlines()), len(code)), DIM))
+        return 0
+    sys.stdout.write(code)
+    return 0
+
+
+def command_update(args: argparse.Namespace, manifest: Dict) -> int:
+    print("current version: %s" % manifest.get("version", "unknown"))
+    print("fetching %s" % KIT_URL)
+    try:
+        with urllib.request.urlopen(KIT_URL, timeout=60) as response:
+            payload = response.read()
+    except Exception as error:
+        raise SystemExit("could not download the kit: %s" % error)
+    archive = zipfile.ZipFile(io.BytesIO(payload))
+    staging = tempfile.mkdtemp(prefix="bioinfo-update-")
+    try:
+        archive.extractall(staging)
+        inner = os.path.join(staging, "bioinformatics-starter")
+        if not os.path.isdir(inner):
+            raise SystemExit("the downloaded kit has an unexpected layout")
+        with open(os.path.join(inner, ".kit", "problems.json"), encoding="utf-8") as handle:
+            fresh = json.load(handle)
+        if fresh.get("version") == manifest.get("version"):
+            print("already up to date.")
+            return 0
+        for name in ("problems", ".kit"):
+            shutil.rmtree(os.path.join(ROOT, name), ignore_errors=True)
+            shutil.copytree(os.path.join(inner, name), os.path.join(ROOT, name))
+        shutil.copy2(os.path.join(inner, "bioinfo"), os.path.join(ROOT, "bioinfo"))
+        print("updated to %s. Your lib/ and solutions/ were not touched."
+              % fresh.get("version", "unknown"))
+    finally:
+        shutil.rmtree(staging, ignore_errors=True)
+    return 0
+
+
+def main(argv: List[str]) -> int:
+    parser = argparse.ArgumentParser(prog="bioinfo", description=__doc__,
+                                     formatter_class=argparse.RawDescriptionHelpFormatter)
+    subparsers = parser.add_subparsers(dest="command", required=True)
+
+    listing = subparsers.add_parser("list", help="show the problems")
+    listing.add_argument("--chapter", type=int, default=0)
+    listing.set_defaults(handler=command_list)
+
+    creating = subparsers.add_parser("new", help="create a starter file to edit")
+    creating.add_argument("problem")
+    creating.add_argument("--lang", choices=sorted(EXTENSION))
+    creating.add_argument("--force", action="store_true")
+    creating.set_defaults(handler=command_new)
+
+    testing = subparsers.add_parser("test", help="run every visible test")
+    testing.add_argument("problem")
+    testing.add_argument("--lang", choices=sorted(EXTENSION))
+    testing.add_argument("--test", default="")
+    testing.set_defaults(handler=command_test)
+
+    submitting = subparsers.add_parser("submit", help="gather your code into one block")
+    submitting.add_argument("problem")
+    submitting.add_argument("--lang", choices=sorted(EXTENSION))
+    submitting.add_argument("--print-only", action="store_true")
+    submitting.set_defaults(handler=command_submit)
+
+    updating = subparsers.add_parser("update", help="fetch the latest problems")
+    updating.set_defaults(handler=command_update)
+
+    args = parser.parse_args(argv)
+    return args.handler(args, load_manifest())
+
+
+if __name__ == "__main__":
+    raise SystemExit(main(sys.argv[1:]))

@@ -1,0 +1,17 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your SharedKMers function here, along with any subroutines you need 
+func SharedKMers(k int, s string, t string) [][2]int{
+  var _result0 [][2]int
+  return _result0
+}

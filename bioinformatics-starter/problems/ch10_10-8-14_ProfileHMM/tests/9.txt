@@ -1,0 +1,1 @@
+Every column has half its symbols as spaces, which is at least theta = 0.1, so there are NO match columns at all. The profile HMM degenerates to the three states S, I0, and E, and every aligned symbol is emitted by I0.

@@ -1,0 +1,1 @@
+This dataset checks if your code considers k-mers that do not occur in Dna. Notice that the best 3-mer is AAA, which does not actually occur in any of the sequences in Dna. It is perfectly fine that our optimal median string does not actually occur in any of the sequences in Dna (similar to the Frequent Words With Mismatches Problem from chapter one).

@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your k_universal_string function here, along with any subroutines you need
+def k_universal_string(k: int) -> str:
+    """Generates a k-universal circular string."""
+    return ""

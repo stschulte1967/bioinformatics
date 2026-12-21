@@ -1,0 +1,1 @@
+The smallest possible spectrum: a single element that is itself an amino acid mass, so the graph is the single edge 0->57 labeled G.

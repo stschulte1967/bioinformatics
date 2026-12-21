@@ -1,0 +1,1 @@
+A duplicated read (AAC twice): the Eulerian path uses both copies, and the spelled string revisits AAC.

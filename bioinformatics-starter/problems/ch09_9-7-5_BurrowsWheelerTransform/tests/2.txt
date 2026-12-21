@@ -1,0 +1,1 @@
+Text repeats the block AATC, so the rotation matrix contains rows that agree for several characters and sorting them requires looking past the shared prefix. The resulting transform CC$AATTAA groups identical characters together, which is the property that makes the transform compressible in the first place.

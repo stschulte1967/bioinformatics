@@ -1,0 +1,1 @@
+Here Transform[i] is "$", the smallest symbol in the string and the only copy of it. Every rotation matrix begins with the row that starts at that terminal symbol, so the answer is 0. If you sorted the alphabet by anything other than symbol order, or special-cased the terminator out of the counting, this test will catch it.

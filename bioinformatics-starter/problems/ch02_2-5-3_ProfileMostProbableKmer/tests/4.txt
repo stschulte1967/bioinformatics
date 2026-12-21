@@ -1,0 +1,1 @@
+This dataset checks how your code breaks ties. Under this profile every 3-mer of Text has the same probability (0.25 * 0.25 * 0.25), so every 3-mer of Text ties for most probable. The convention in the book is to return the first-occurring Profile-most probable k-mer (here TGC), although this autograder accepts any k-mer of Text in the event of a tie.

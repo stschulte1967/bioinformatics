@@ -1,0 +1,1 @@
+Longer 8-mers with heavy overlap: the answer is the first k-mer plus one character from each of the remaining five.

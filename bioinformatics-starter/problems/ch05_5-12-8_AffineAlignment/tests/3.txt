@@ -1,0 +1,1 @@
+This test makes sure that your code is implementing global alignment with affine gap penalties instead of fitting, overlap, or local alignment with affine gap penalties. All other types of alignment will simply align the two "AT" substrings and report a score of 2. Be sure that your implementation is of global alignment.

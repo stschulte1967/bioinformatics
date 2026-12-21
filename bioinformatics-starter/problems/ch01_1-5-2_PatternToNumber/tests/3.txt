@@ -1,0 +1,1 @@
+Pattern is eleven symbols long but every symbol except the last is A, so the number is only 2. Leading A's contribute nothing at all, which makes this a good check that you are multiplying the running total by 4 as you go rather than adding a fixed amount per symbol.

@@ -1,0 +1,38 @@
+#include <iostream>
+#include <string>
+#include <tuple>
+#include <sstream>
+#include <ranges>
+#include <vector>
+#include <cassert>
+#include <queue>
+#include <unordered_map>
+#include <algorithm>
+#include <unordered_set>
+#include <map>
+#include <set>
+#include <functional>
+#include <numeric>
+#include <utility>
+#include <array>
+#include <deque>
+#include <stack>
+#include <cstdint>
+#include <cstring>
+#include <cmath>
+#include <limits>
+#include <optional>
+#include <variant>
+
+// Please do not remove package declarations because these are used by the autograder.
+
+typedef std::tuple<int, int, int> WeightedEdge;
+typedef std::vector<std::vector<int>> DistMatrix;
+
+
+// Insert your DistancesBetweenLeaves function here, along with any subroutines you need
+DistMatrix DistancesBetweenLeaves(int n,
+				                  std::vector<WeightedEdge> edge_list){
+  return {};
+}
+

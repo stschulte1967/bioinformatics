@@ -1,0 +1,98 @@
+# --- BEGIN auto-generated runner support (do not edit) ---
+import sys as _sys
+import traceback as _traceback
+
+
+class _AnswerChannel:
+    """Pass the learner's prints through, and note that they happened."""
+
+    def __init__(self, stream):
+        self._stream = stream
+        self.used = False
+
+    def write(self, text):
+        """Forward one write, remembering the learner produced output."""
+        if text:
+            self.used = True
+        return self._stream.write(text)
+
+    def flush(self):
+        """Flush the underlying stream."""
+        return self._stream.flush()
+
+    def __getattr__(self, name):
+        """Defer anything else to the real stream."""
+        return getattr(self._stream, name)
+
+
+try:
+    _sys.stdout.reconfigure(line_buffering=True)
+except AttributeError:
+    pass
+_sys.stdout = _AnswerChannel(_sys.stdout)
+_answer_started = []
+
+
+def _begin_answer():
+    """Mark where the answer starts, but only if the learner printed."""
+    if _answer_started:
+        return
+    _answer_started.append(True)
+    if _sys.stdout.used:
+        _sys.stdout.write("%s\n" % "----- your answer is below -----")
+
+
+def _answer_print(*values, **options):
+    """Emit part of the answer."""
+    _begin_answer()
+    return print(*values, **options)
+
+
+def _answer_write(text):
+    """Emit part of the answer, for footers that use sys.stdout.write."""
+    _begin_answer()
+    return _sys.stdout.write(text)
+
+
+def _run_guarded(entry):
+    """Run the program, reporting a crash instead of dying on it."""
+    try:
+        entry()
+    except Exception:
+        _sys.stdout.flush()
+        print("%s" % "----- your code crashed; the error is below -----")
+        _traceback.print_exc(file=_sys.stdout)
+# --- END auto-generated runner support ---
+
+class _Testing:
+
+    @staticmethod
+    def parse_input(test_input: str) -> tuple:
+        """Parse the input for the test."""
+        lines = iter(test_input.splitlines())
+        leaderboard = next(lines).split()
+        spectrum_line = next(lines)
+        spectrum = [int(x) for x in spectrum_line.split()]
+        n = int(next(lines))
+        return leaderboard, spectrum, n
+
+    @staticmethod
+    def formatted(results) -> str:
+        """Format the results of the test."""
+        return " ".join(results)
+
+    @staticmethod
+    def run_test():
+        """Run the test using the student's function."""
+        test_input = sys.stdin.read()
+        data = _Testing.parse_input(test_input)
+        results = _Testing.formatted(trim(*data))
+        _answer_print(results)
+
+
+def main():
+    _Testing.run_test()
+
+
+if __name__ == "__main__":
+    _run_guarded(main)

@@ -1,0 +1,1 @@
+This dataset makes sure you are finding k-mers in both Text and the reverse complement of Text.

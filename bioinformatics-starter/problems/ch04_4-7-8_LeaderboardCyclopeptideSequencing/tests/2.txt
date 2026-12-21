@@ -1,0 +1,1 @@
+A near-theoretical spectrum of the peptide HEY in which three masses were nudged by one (129 to 128, 137 to 138, 163 to 164). With N = 1 the leaderboard keeps only the top-scoring peptide (and ties) each round, and only mass 128 survives the first expansion, because the nudged masses are not amino acid masses.

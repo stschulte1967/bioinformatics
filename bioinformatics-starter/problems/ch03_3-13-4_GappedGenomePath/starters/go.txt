@@ -1,0 +1,18 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strconv"
+    "strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+type readPair []string
+
+// Insert your GappedGenomePath function here, along with any subroutines you need 
+func GappedGenomePath( pairedReads []readPair,  k int , d int) string{
+  var _result0 string
+  return _result0
+}

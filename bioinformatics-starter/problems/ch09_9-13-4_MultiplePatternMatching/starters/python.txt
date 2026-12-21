@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your multiple_pattern_matching function here, along with any subroutines you need
+def multiple_pattern_matching(text: str, patterns: list[str]) -> dict[str, list[int]]:
+    """
+    Find all starting positions in text where each string from patterns appears as a substring.
+    """
+    return {}

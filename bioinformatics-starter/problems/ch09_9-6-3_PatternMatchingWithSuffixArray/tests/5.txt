@@ -1,0 +1,1 @@
+A one-symbol text with a pattern equal to all of Text apart from "$", a pattern occurring at every position, and a pattern longer than Text. The last one must produce an empty line: a suffix that is shorter than Pattern can never be a match, even when Pattern begins with that whole suffix.

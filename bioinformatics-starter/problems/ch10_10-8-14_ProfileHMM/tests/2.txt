@@ -1,0 +1,1 @@
+A gapless alignment of two identical rows: every column is a match column, every transition is forced (S -> M1 -> M2 -> E), and every emission probability is 1.

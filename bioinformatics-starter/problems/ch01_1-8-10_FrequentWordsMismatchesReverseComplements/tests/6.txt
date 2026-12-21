@@ -1,0 +1,1 @@
+This dataset checks that your code is looking at both Text and its reverse complement (i.e. not just looking at Text, and not just looking at the reverse complement of Text, but looking at both).

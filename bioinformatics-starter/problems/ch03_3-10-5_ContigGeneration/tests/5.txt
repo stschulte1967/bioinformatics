@@ -1,0 +1,1 @@
+A duplicated read (CTGA twice) creates parallel edges, so the contig CTGA is output twice; duplicates must be kept.

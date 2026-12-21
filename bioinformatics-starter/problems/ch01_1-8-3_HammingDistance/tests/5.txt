@@ -1,0 +1,1 @@
+This dataset checks if your code works on a dataset where the two input strings have no matches.

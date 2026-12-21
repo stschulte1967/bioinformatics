@@ -1,0 +1,1 @@
+A single-symbol outcome over a one-letter alphabet with symmetric states: the likelihood is 1/2 * 0.5 + 1/2 * 0.5 = 0.5. The smallest possible forward table.

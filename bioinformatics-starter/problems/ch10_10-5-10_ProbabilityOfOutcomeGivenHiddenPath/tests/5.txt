@@ -1,0 +1,1 @@
+Both states have the SAME emission distribution (0.01 / 0.99), so the answer does not depend on the path at all; it only depends on how many of each symbol x contains.

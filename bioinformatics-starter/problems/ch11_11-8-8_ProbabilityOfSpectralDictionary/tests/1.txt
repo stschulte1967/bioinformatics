@@ -1,0 +1,1 @@
+This is the sample dataset from the problem statement. Note that this autograder does run the sample dataset on your code as a test. The vector has 14 entries, so the toy alphabet {X=4, Z=5} applies, and each amino acid has probability 1/2.

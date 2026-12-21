@@ -1,0 +1,1 @@
+The two strings have no two consecutive characters in common, so the longest shared substring is a single character; both G and T qualify and either is accepted. This dataset catches a solution that reports a substring of Text1 without confirming that it also occurs in Text2.

@@ -1,0 +1,16 @@
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+  "strconv"
+  "strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your LastToFirst function here, along with any subroutines you need
+func LastToFirst(Transform string, i int) int {
+  return 0
+}

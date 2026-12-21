@@ -1,0 +1,1 @@
+Two identical strings. The optimal alignment is gap-free and the score is simply the match reward times the string length. If your middle-column search is off by one, the recursion will still return an alignment here but it will contain spurious indels and score below the maximum.

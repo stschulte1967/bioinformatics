@@ -1,0 +1,17 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your Change function here, along with any subroutines you need 
+func Change(money int, coins[]int) int{
+  var _result0 int
+  return _result0
+}

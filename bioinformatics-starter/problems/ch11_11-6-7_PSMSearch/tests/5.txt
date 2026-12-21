@@ -1,0 +1,1 @@
+The two spectral vectors are identical, so they share the same best peptide; report each peptide only once. (ZX and XZ tie for the maximum here, and the checker accepts either.)

@@ -1,0 +1,1 @@
+Text repeats the block AATC, so several suffixes agree for four characters and the underlying suffix array can only be ordered by looking past the shared prefix. Sampling it with K = 4 keeps the suffixes starting at 8, 4, and 0, which happen to be the first three entries of the full array.

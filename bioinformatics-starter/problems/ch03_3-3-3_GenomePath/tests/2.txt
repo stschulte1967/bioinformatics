@@ -1,0 +1,1 @@
+Three 3-mers: the genome has length k + n - 1 = 5. Append only the last character of each k-mer after the first.

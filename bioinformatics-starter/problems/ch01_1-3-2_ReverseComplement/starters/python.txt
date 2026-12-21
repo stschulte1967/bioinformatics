@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your reverse_complement function here, along with any subroutines you need
+def reverse_complement(pattern: str) -> str:
+    """Calculate the reverse complement of a DNA pattern."""
+    return ""

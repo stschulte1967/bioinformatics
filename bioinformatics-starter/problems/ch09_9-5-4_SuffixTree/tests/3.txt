@@ -1,0 +1,1 @@
+No character of Text repeats, so no two suffixes share a prefix and the tree collapses to a star: one edge per suffix, straight off the root, each labeled with a whole suffix. It is the simplest shape the construction can produce, and it catches code that assumes at least one internal node exists.

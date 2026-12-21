@@ -1,0 +1,26 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    // Insert your MultipleAlignment function here, along with any subroutines you need
+
+    public static Tuple MultipleAlignment(String s1, String s2, String s3) {
+        // Your implementation of the MultipleAlignment function goes here
+        return new Tuple(0, "", "", "");
+    }
+
+    public static class Tuple {
+        int alignmentScore;
+        String alignedS1;
+        String alignedS2;
+        String alignedS3;
+
+        public Tuple(int alignmentScore, String alignedS1, String alignedS2, String alignedS3) {
+            this.alignmentScore = alignmentScore;
+            this.alignedS1 = alignedS1;
+            this.alignedS2 = alignedS2;
+            this.alignedS3 = alignedS3;
+        }
+    }
+}

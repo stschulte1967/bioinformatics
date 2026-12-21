@@ -1,0 +1,13 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.Scanner;
+import java.util.Arrays;
+import java.util.List;
+import java.util.ArrayList;
+
+class solution {
+    // Insert your FrequentWords function here, along with any subroutines you need
+    public static List<String> FrequentWords(String Text, int k) {
+    
+        return new ArrayList<>();
+    }
+}

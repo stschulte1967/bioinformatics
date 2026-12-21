@@ -1,0 +1,13 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.Iterator;
+import java.util.List;
+import java.util.Scanner;
+
+class solution {
+    // Insert your LongestPathLength function here, along with any subroutines you need
+    public static int LongestPathLength(int n, int m, int[][] Down, int[][] Right) {
+        return 0;
+    }
+}

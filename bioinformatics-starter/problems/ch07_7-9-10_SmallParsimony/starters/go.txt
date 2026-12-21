@@ -1,0 +1,22 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+    "sort"
+)
+
+
+// Please do not remove package declarations because these are used by the autograder.
+//Our Edge type is a slice of two ints parent, then child
+type Edge [2]int
+
+// Insert your SmallParsimony function here, along with any subroutines you need 
+func SmallParsimony(edgeList []Edge, leavesLabels []string) (int,map[int]string) {
+  var _result0 int
+  var _result1 map[int]string
+  return _result0, _result1
+}

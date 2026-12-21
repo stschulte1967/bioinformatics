@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your graph_to_genome function here, along with any subroutines you need
+def graph_to_genome(genome_graph: list[tuple[int, int]]) -> list[list[int]]:
+    """
+    Convert a genome graph into a genome.
+    """
+    return []

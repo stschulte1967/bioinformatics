@@ -1,0 +1,19 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+
+class ScoreLabels {
+    int score;
+    HashMap<Integer, String> labels;
+    ScoreLabels(int score, HashMap<Integer, String> labels) {
+        this.score = score;
+        this.labels = labels;
+    }
+}
+
+class solution {
+    // Insert your SmallParsimony function here, along with any subroutines you need
+    public static ScoreLabels SmallParsimony(List<List<Integer>> edge_list,
+                                             List<String> leaves) {
+        return new ScoreLabels(0, new HashMap<Integer, String>());
+    }
+}

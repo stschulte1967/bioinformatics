@@ -1,0 +1,1 @@
+A balance tree which you can calculate parsimony score by hand, where some of the weights are 0.

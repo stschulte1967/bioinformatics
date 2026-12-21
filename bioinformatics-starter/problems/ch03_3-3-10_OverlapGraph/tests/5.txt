@@ -1,0 +1,1 @@
+GAT has two overlap neighbors (ATC and ATG), which must be grouped on one line in any order.

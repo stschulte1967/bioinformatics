@@ -1,0 +1,1 @@
+k = 4: the string must have length 2^4 = 16 and contain every binary 4-mer when read circularly.

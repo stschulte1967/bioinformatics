@@ -1,0 +1,1 @@
+A Pattern in Patterns is identical to Text.

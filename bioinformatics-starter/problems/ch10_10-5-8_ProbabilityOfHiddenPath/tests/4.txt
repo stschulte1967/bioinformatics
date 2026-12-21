@@ -1,0 +1,1 @@
+Same deterministic HMM as the previous test: the path ABB STARTS with the forbidden transition A -> B, so the whole product is 0 no matter what follows.

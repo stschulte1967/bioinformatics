@@ -1,0 +1,1 @@
+A LARGE pseudocount (sigma = 0.5) drowns out the observations: with one observed transition and sigma 0.5 everywhere, the S row becomes (1.5, 0.5, 0.5)/2.5. A good check that you add sigma to FREQUENCIES and renormalize, not to raw counts.

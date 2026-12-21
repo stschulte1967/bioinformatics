@@ -1,0 +1,1 @@
+2-mers: the nodes are single nucleotides, and node C has six outgoing edges including duplicates.

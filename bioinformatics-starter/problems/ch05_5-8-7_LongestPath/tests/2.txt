@@ -1,0 +1,1 @@
+This test makes sure that your code is actually finding the longest path in a DAG not the shortest path in a DAG. The shortest path in this DAG goes 0 1 2 3 with path length of 3 while the longest path goes 0 3 with a path length of 10. If your code outputs a path length of 3 it is likely that you are finding the shortest path instead of the longest path.

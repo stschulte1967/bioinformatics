@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your two_break_sorting function here, along with any subroutines you need
+def two_break_sorting(P: list[list[int]], Q: list[list[int]]) -> list[list[list[int]]]:
+    """
+    Perform Two-Break Sorting on genomes P and Q.
+    """
+    return []

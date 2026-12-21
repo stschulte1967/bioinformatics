@@ -1,0 +1,19 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+)
+
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your MultipleAlignment function here, along with any subroutines you need 
+func MultipleAlignment(s string, t string, u string) (int, string, string, string){
+  var _result0 int
+  var _result1 string
+  var _result2 string
+  var _result3 string
+  return _result0, _result1, _result2, _result3
+}

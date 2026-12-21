@@ -1,0 +1,1 @@
+A single state over nine positions: every responsibility is exactly 1; make sure your output has one row per POSITION of x, not per state.

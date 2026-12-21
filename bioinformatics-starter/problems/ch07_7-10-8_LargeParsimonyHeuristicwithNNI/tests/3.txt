@@ -1,0 +1,1 @@
+A 6-leaf tree whose starting topology is several interchanges away from a local optimum, so your output should contain more than one improving step.

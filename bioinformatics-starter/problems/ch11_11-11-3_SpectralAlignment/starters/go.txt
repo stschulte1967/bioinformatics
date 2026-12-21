@@ -1,0 +1,24 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strconv"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+var AminoMassTable = map[byte]int{
+	'G': 57, 'A': 71, 'S': 87, 'P': 97, 'V': 99,
+	'T': 101, 'C': 103, 'I': 113, 'L': 113, 'N': 114, 'D': 115,
+	'K': 128, 'Q': 128, 'E': 129, 'M': 131, 'H': 137,
+	'F': 147, 'R': 156, 'Y': 163, 'W': 186, 'X': 4, 'Z': 5,
+}
+
+// Insert your SpectralAlignment function here, along with any subroutines you need
+// Returns modified peptide string, e.g. "XX(-1)Z(+2)"
+func SpectralAlignment(peptide string, spectralVector []int, k int) string {
+	return ""
+}

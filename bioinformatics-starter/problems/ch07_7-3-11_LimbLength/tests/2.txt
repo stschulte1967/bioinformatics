@@ -1,0 +1,1 @@
+This matrix would give you a tree whose all edges have the same length/weight. All limbs then also have the same length. If you don't believe that, you might want to try with other limbs by changing the first parameter to any from 0 to 3.

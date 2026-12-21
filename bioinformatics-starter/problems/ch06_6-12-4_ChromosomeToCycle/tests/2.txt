@@ -1,0 +1,1 @@
+This test checks that your algorithm is able to successfully convert a negative permutation into the correct cycle representation.

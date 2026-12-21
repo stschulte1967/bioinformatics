@@ -1,0 +1,11 @@
+#include <iostream>
+#include <string>
+#include <sstream>
+#include <vector>
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your ComputingFrequencies function here, along with any subroutines you need
+std::vector<int> ComputingFrequencies(std::string Text, int k){
+  return {};
+}

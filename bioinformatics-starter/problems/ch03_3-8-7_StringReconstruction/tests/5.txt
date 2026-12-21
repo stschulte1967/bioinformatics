@@ -1,0 +1,1 @@
+Repeat-heavy input (CCC seven times): the answer is a long run of Cs, entered via TCC and left via CCG.

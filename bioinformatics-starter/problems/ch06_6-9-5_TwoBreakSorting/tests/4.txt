@@ -1,0 +1,1 @@
+This test checks your algorithm on multi-chromosome genomes in which every block's sign is flipped between P and Q; a shortest scenario here takes two 2-breaks.

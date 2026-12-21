@@ -1,0 +1,1 @@
+All symbols of Text are distinct, so the LCP array is all zeros and every suffix hangs directly off the root.

@@ -1,0 +1,1 @@
+This test checks that your algorithm is able to identify overlapping k-mers that are shared between two sequences.

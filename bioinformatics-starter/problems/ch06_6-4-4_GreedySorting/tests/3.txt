@@ -1,0 +1,1 @@
+This test checks your algorithm on an input of all negative sequences to make sure it is able to recognize the sign of the permutation.

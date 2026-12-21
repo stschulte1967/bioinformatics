@@ -1,0 +1,1 @@
+Neither pattern occurs in Text even with one mismatch allowed, so both output lines carry a pattern and no positions. Your program still has to print a line for every pattern; dropping the empty ones is the mistake this dataset is built to catch.

@@ -1,0 +1,1 @@
+The 2-mer TT appears twice in the path; the spelled genome (TTGTT) is still k + n - 1 = 5 characters long.

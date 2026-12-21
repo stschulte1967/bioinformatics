@@ -1,0 +1,222 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// These includes are repeated deliberately: five C++ sections do not include
+// <iostream> themselves, and a header guard makes a second include free.
+#include <iostream>
+#include <ostream>
+#include <streambuf>
+#include <exception>
+#include <cstdio>
+#include <cstdarg>
+#include <vector>
+
+// Watches std::cout so the runner can tell whether the LEARNER printed
+// anything before the answer was emitted. Writes are forwarded as they
+// arrive, so output still appears in order and survives a timeout.
+class _AnswerWatch : public std::streambuf {
+public:
+  explicit _AnswerWatch(std::streambuf* inner) : _inner(inner) {}
+  bool used = false;
+
+protected:
+  int overflow(int ch) override {
+    if (ch == EOF) {
+      return 0;
+    }
+    used = true;
+    return _inner->sputc(static_cast<char>(ch));
+  }
+
+  std::streamsize xsputn(const char* text, std::streamsize count) override {
+    if (count > 0) {
+      used = true;
+    }
+    return _inner->sputn(text, count);
+  }
+
+  int sync() override { return _inner->pubsync(); }
+
+private:
+  std::streambuf* _inner;
+};
+
+static _AnswerWatch* _answerWatch = nullptr;
+static bool _answerStarted = false;
+
+static void _installAnswerWatch() {
+  std::cout << std::unitbuf;
+  _answerWatch = new _AnswerWatch(std::cout.rdbuf());
+  std::cout.rdbuf(_answerWatch);
+}
+
+// Emitted only when the learner actually printed, so quiet code produces the
+// answer alone and looks exactly as it did before any of this existed.
+static void _beginAnswer() {
+  if (_answerStarted) {
+    return;
+  }
+  _answerStarted = true;
+  if (_answerWatch != nullptr && _answerWatch->used) {
+    std::cout << "----- your answer is below -----" << "\n";
+  }
+}
+
+// The marker has to be decided AFTER the answer expression is evaluated, not
+// before: the footer's emission usually looks like
+//     std::cout << _Testing::run_test(input);
+// and C++17 sequences the left operand first, so a plain function returning
+// std::ostream& would test the watch before the learner's code had run and
+// miss every print. A proxy defers the check into operator<<, whose body runs
+// once both operands are evaluated.
+struct _AnswerProxy {
+  template <class T>
+  std::ostream& operator<<(const T& value) {
+    _beginAnswer();
+    return std::cout << value;
+  }
+
+  std::ostream& operator<<(std::ostream& (*manipulator)(std::ostream&)) {
+    _beginAnswer();
+    return std::cout << manipulator;
+  }
+};
+
+static _AnswerProxy _answerOut() { return _AnswerProxy(); }
+
+// Same ordering problem, same solution: the arguments are evaluated at the
+// call, so the learner's code has already run by the time the body marks.
+static int _answerPrintf(const char* format, ...) {
+  va_list args;
+  va_start(args, format);
+  va_list measure;
+  va_copy(measure, args);
+  int needed = std::vsnprintf(nullptr, 0, format, measure);
+  va_end(measure);
+  if (needed < 0) {
+    va_end(args);
+    return needed;
+  }
+  std::vector<char> buffer(static_cast<size_t>(needed) + 1);
+  std::vsnprintf(buffer.data(), buffer.size(), format, args);
+  va_end(args);
+  _beginAnswer();
+  std::cout << buffer.data();
+  return needed;
+}
+// --- END auto-generated runner support ---
+
+class _Testing {
+public:
+    static std::tuple<std::string, std::vector<char>, std::vector<std::string>,
+                       Matrix, Matrix>
+    parse_input(const std::string& test_input) {
+        using namespace std;
+        istringstream in(test_input);
+        string line;
+
+        getline(in, line);
+        string x = line;
+        while (!x.empty() && (x.back() == ' ' || x.back() == '\t' || x.back() == '\r'))
+            x.pop_back();
+
+        getline(in, line); // --------
+
+        getline(in, line);
+        vector<char> alphabet;
+        { istringstream ss(line); string tok; while (ss >> tok) alphabet.push_back(tok[0]); }
+
+        getline(in, line); // --------
+
+        getline(in, line);
+        vector<string> states;
+        { istringstream ss(line); string tok; while (ss >> tok) states.push_back(tok); }
+
+        getline(in, line); // --------
+
+        // Transition matrix
+        getline(in, line); // header row
+        Matrix transition;
+        for (size_t i = 0; i < states.size(); i++) {
+            getline(in, line);
+            istringstream ss(line);
+            string tok;
+            ss >> tok; // skip row label
+            vector<double> row;
+            double val;
+            while (ss >> val) row.push_back(val);
+            transition.push_back(row);
+        }
+
+        getline(in, line); // --------
+
+        // Emission matrix
+        getline(in, line); // header row
+        Matrix emission;
+        for (size_t i = 0; i < states.size(); i++) {
+            getline(in, line);
+            istringstream ss(line);
+            string tok;
+            ss >> tok; // skip row label
+            vector<double> row;
+            double val;
+            while (ss >> val) row.push_back(val);
+            emission.push_back(row);
+        }
+
+        return make_tuple(x, alphabet, states, transition, emission);
+    }
+
+    static std::string formatted(const Matrix& results,
+                                  const std::vector<std::string>& states) {
+        using namespace std;
+        ostringstream os;
+        os << setprecision(17);
+        for (size_t i = 0; i < states.size(); i++) {
+            if (i > 0) os << '\t';
+            os << states[i];
+        }
+        os << '\n';
+        for (const auto& row : results) {
+            for (size_t j = 0; j < row.size(); j++) {
+                if (j > 0) os << '\t';
+                os << row[j];
+            }
+            os << '\n';
+        }
+        return os.str();
+    }
+
+    static std::string read_lines(std::istream& in) {
+        std::string line, lines;
+        while (std::getline(in, line)) lines += line + '\n';
+        if (!lines.empty()) lines.pop_back();
+        return lines;
+    }
+};
+
+int _guardedMain() {
+    auto test_input = _Testing::read_lines(std::cin);
+    auto [x, alphabet, states, transition, emission] = _Testing::parse_input(test_input);
+    auto results = SoftDecoding(x, alphabet, states, transition, emission);
+    _answerOut() << _Testing::formatted(results, states);
+    return 0;
+}
+
+
+int main() {
+  _installAnswerWatch();
+  try {
+    return _guardedMain();
+  } catch (const std::exception& error) {
+    std::cout.flush();
+    std::cout << "\n" << "----- your code crashed; the error is below -----"
+              << "\n" << error.what() << std::endl;
+    return 0;
+  } catch (...) {
+    std::cout.flush();
+    std::cout << "\n" << "----- your code crashed; the error is below -----"
+              << "\n" << "an exception that is not a std::exception"
+              << std::endl;
+    return 0;
+  }
+}

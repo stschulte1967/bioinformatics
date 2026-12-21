@@ -1,0 +1,10 @@
+import sys
+from typing import Iterable
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your eulerian_cycle function here, along with any subroutines you need
+# g[u] is the list of neighbors of the vertex u
+def eulerian_cycle(g: dict[int, list[int]]) -> Iterable[int]:
+    """Constructs an Eulerian cycle in a graph."""
+    return []

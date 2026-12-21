@@ -1,0 +1,1 @@
+Built to catch an illegal shortcut: the big value sits at the last position, and a 'modification' that drives an amino acid's mass to 0 could collect it twice. Every modified amino acid must keep positive mass, so the correct answer is the unmodified XZ.

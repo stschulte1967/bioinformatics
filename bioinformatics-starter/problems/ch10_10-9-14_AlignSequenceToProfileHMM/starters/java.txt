@@ -1,0 +1,13 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+        // Insert your AlignSequenceToProfileHMM function here, along with any subroutines you need
+        public static List<String> AlignSequenceToProfileHMM(String x,
+                                                             double theta, double sigma,
+                                                             char[] alphabet,
+                                                             List<String> alignment) {
+            return new ArrayList<>();
+        }
+}

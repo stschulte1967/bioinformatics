@@ -1,0 +1,1 @@
+The second column has half its symbols as spaces, which is at least theta = 0.4, so it is an insertion column: the profile has ONE match column, and the B is emitted by I1.

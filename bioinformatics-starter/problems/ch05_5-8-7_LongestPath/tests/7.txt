@@ -1,0 +1,1 @@
+This test makes sure that your code can correctly handle inputs that only contain one edge. If your output doesn’t match the correct output make sure that your implementation doesn’t contain an off-by-one error that prevents the use of the only edge in the graph.

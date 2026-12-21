@@ -1,0 +1,14 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+)
+
+// Insert your DistanceBetweenPatternAndStrings function here, along with any subroutines you need
+func DistanceBetweenPatternAndStrings(pattern string, Dna []string) int {
+    // Placeholder implementation for the autograder
+    return 0
+}

@@ -1,0 +1,1 @@
+This small and easy dataset is a quick check for your logic at the base level so that your debug at least faster because you can do this one by hand.

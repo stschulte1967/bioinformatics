@@ -1,0 +1,1 @@
+The optimal path passes directly from a deletion state to an insertion state (D3 -> I3). Remember that deletion states have an edge to the insertion state of the same column; if your Viterbi graph is missing the D -> I edges, you will return a path with lower probability.

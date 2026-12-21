@@ -1,0 +1,1 @@
+Five states that all emit the single observed symbol with probability 1: one iteration on a length-1 string, where no transitions are observed at all; expected transition counts are empty, exercising your 0/0 convention (uniform rows).

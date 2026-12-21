@@ -1,0 +1,1 @@
+There is only one state, A, so every transition row and emission row is estimated from a path that never leaves A; note x uses only two of the alphabet's symbols... the third gets frequency 0.

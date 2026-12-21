@@ -1,0 +1,1 @@
+This test dataset performs two checks. First, it makes sure that you didn’t forget to complement Pattern (i.e. you reversed Pattern, but not complemented), which would have an output of CACACA. Then, it makes sure that you didn’t forget to reverse Pattern (i.e. you complemented Pattern, but not reversed), which would have an output of TGTGTG.

@@ -1,0 +1,24 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    // Insert your OverlapAlignment function here, along with any subroutines you need
+    public static Tuple OverlapAlignment(double matchReward, double mismatchPenalty,
+                                         double indelPenalty, String s, String t) {
+        // Your implementation of the OverlapAlignment function goes here
+        return new Tuple(0, "", "");
+    }
+
+    public static class Tuple {
+        double alignmentScore;
+        String alignedS;
+        String alignedT;
+
+        public Tuple(double alignmentScore, String alignedS, String alignedT) {
+            this.alignmentScore = alignmentScore;
+            this.alignedS = alignedS;
+            this.alignedT = alignedT;
+        }
+    }
+}

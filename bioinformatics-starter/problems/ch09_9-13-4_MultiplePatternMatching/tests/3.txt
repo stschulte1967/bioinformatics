@@ -1,0 +1,1 @@
+Text contains overlapping occurrences of Patterns.

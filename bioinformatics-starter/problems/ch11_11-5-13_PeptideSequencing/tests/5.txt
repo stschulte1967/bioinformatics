@@ -1,0 +1,1 @@
+Every entry is 1, so every peptide of total mass 128 scores exactly 2; AG and GA tie, and the checker accepts any maximum-score peptide.

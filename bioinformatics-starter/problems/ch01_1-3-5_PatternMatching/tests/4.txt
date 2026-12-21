@@ -1,0 +1,1 @@
+This dataset checks for off-by-one errors at the end of Genome. Notice that TTT occurs at the very end of Genome, so if you were to miss the last k-mer of Genome, your code would output the following: 2 8 13.

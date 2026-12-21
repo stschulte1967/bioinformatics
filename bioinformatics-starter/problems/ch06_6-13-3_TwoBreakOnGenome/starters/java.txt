@@ -1,0 +1,10 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+
+class solution {
+    // Insert your TwoBreakOnGenome function here, along with any subroutines you need
+    public static List<List<Integer>> TwoBreakOnGenome(List<List<Integer>> P,
+                                                       int i1, int i2, int i3, int i4) {
+        return new ArrayList<>();
+    }
+}

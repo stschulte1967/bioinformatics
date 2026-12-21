@@ -1,0 +1,9 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+
+class solution {
+    // Insert your DistancesBetweenLeaves function here, along with any subroutines you need
+    public static HashMap<Integer, HashMap<Integer, Integer>> DistancesBetweenLeaves(int n, List<List<Integer>> edge_list) {
+        return new HashMap<>();
+    }
+}

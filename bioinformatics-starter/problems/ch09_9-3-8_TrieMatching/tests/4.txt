@@ -1,0 +1,1 @@
+Patterns with repeats or palindromic sequences, overlapping occurrences of a pattern, and/or incomplete matches at any point in Text.

@@ -1,0 +1,1 @@
+There is only ONE state, so the only possible path is AAAAA; note that state A emits z with probability 0 and x starts with z, so every path (there is only one) has probability 0. Your Viterbi implementation must not crash on log(0).

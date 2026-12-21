@@ -1,0 +1,11 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.io.*;
+import java.util.*;
+import java.util.stream.*;
+
+class solution {
+    // Insert your TwoBreakDistance function here, along with any subroutines you need
+    public static int TwoBreakDistance(List<List<Integer>> P, List<List<Integer>> Q) {
+        return 0;
+    }
+}

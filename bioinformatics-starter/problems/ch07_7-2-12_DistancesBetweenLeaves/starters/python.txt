@@ -1,0 +1,14 @@
+import sys
+import re
+import queue
+
+# Please do not remove package declarations because these are used by the autograder.
+
+WeightedEdge = tuple[int, int, int]
+DistMatrix = list[list[int]]
+
+
+# Insert your distances_between_leaves function here, along with any subroutines you need
+def distances_between_leaves(n: int,
+                             edge_list: list[WeightedEdge]) -> DistMatrix:
+    return []

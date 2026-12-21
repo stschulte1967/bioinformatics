@@ -1,0 +1,1 @@
+k = 1 with a vector exactly as long as the peptide's mass; the unmodified peptide GL already collects both rewards, so the best answer uses no modifications even though one is allowed.

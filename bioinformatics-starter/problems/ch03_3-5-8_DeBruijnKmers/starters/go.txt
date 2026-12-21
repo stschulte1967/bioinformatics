@@ -1,0 +1,18 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "sort"
+    "strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+type kMerEdgelist map[string][]string
+
+// Insert your DeBruijnKmers function here, along with any subroutines you need 
+func DeBruijnKmers(patterns []string) kMerEdgelist{
+  var _result0 kMerEdgelist
+  return _result0
+}

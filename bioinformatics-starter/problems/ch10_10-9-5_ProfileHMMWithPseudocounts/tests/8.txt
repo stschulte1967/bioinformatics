@@ -1,0 +1,1 @@
+theta = 0.9 keeps both half-space columns as match columns: each row has one match and one deletion, so both D1 -> I1/M2/D2 and M/D -> E rows get pseudocount mass.

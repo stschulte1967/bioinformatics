@@ -1,0 +1,1 @@
+The element 200 is not an amino acid mass away from 0 or from 57, so it has no incoming edges; make sure isolated stretches like this do not break your graph construction (the only edges are 0->57 and 200->257).

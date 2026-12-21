@@ -1,0 +1,1 @@
+The first column is two-thirds spaces (an insertion column) while the second is one-third spaces (a match column): one row passes through I0 and then D1 (it has a space in the match column), exercising the D1 -> E transition.

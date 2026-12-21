@@ -1,0 +1,1 @@
+This dataset first checks that k-mers with exactly d mismatches are being found. Then, it checks that k-mers with less than d mismatches are being allowed (i.e. you are not only allowing k-mers with exactly d mismatches). Next, it checks that you are not returning too few k-mers. Last, it checks that you are not returning too many k-mers.

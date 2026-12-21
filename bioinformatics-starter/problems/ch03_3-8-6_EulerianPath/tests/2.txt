@@ -1,0 +1,1 @@
+The simplest path: a straight line 0 -> 1 -> 2 -> 3. The path must start at 0 (out-degree exceeds in-degree) and end at 3.

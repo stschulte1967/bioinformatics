@@ -1,0 +1,1 @@
+A larger randomly generated example (the spectrum of a 5-residue peptide).

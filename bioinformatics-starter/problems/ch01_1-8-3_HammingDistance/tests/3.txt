@@ -1,0 +1,1 @@
+This dataset checks if your code is finding Edit Distance (which would be 2) instead of Hamming Distance.

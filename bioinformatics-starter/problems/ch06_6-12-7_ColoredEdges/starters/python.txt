@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your colored_edges function here, along with any subroutines you need
+def colored_edges(P: list[list[int]]) -> list[tuple[int, int]]:
+    """
+    Convert a list of chromosomes into a list of colored edges.
+    """
+    return []

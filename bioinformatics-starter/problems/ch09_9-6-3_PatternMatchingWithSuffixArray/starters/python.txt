@@ -1,0 +1,11 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your pattern_matching_with_suffix_array function here, along with any subroutines you need
+def pattern_matching_with_suffix_array(text: str, patterns: list[str]) -> dict[str, list[int]]:
+    """
+    Find all starting positions in Text where a string from Patterns appears as a
+    substring, using the suffix array of Text.
+    """
+    return {}

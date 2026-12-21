@@ -1,0 +1,9 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.Scanner;
+
+class solution {
+    // Insert your LongestCommonSubsequence function here, along with any subroutines you need
+    public static String LongestCommonSubsequence(String s, String t) {
+        return "";
+    }
+}

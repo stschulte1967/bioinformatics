@@ -1,0 +1,1 @@
+The threshold 999 is higher than any peptide's score, so no peptide-spectrum matches qualify and the correct output is empty.

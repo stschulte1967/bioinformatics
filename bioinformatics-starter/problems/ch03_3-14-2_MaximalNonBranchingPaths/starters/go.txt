@@ -1,0 +1,18 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+type AdjacencyList map[int][]int
+
+// Insert your MaximalNonBranchingPaths function here, along with any subroutines you need 
+func MaximalNonBranchingPaths(graph AdjacencyList) [][]int{
+  var _result0 [][]int
+  return _result0
+}

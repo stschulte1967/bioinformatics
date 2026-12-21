@@ -1,0 +1,19 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strconv"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your SpectralDictSize function here, along with any subroutines you need
+// Amino acid masses with multiplicities: 113 has 2 AAs (I,L), 128 has 2 AAs (K,Q).
+// Returns the number of peptides with score in [threshold, maxScore].
+// Use maxScore as the DP table height: only prefix scores in [0, maxScore] are kept.
+func SpectralDictSize(spectralVector []int, threshold int, maxScore int) int64 {
+	return 0
+}

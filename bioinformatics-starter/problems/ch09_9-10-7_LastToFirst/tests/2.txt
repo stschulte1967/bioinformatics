@@ -1,0 +1,1 @@
+The same Transform, this time at position 0. The symbol there is "s", the largest symbol in the string and the only copy of it, so it lands at the very last row of the first column. A good check that you count the symbols strictly smaller than Transform[i] rather than assuming a fixed alphabet.

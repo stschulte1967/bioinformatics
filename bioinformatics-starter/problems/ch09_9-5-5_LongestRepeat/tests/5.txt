@@ -1,0 +1,1 @@
+No substring of Text occurs twice, so the longest repeated substring is the empty string and your program must print nothing rather than a single character or an error. This is the one input where the answer has length 0, and it catches code that assumes a repeat always exists.

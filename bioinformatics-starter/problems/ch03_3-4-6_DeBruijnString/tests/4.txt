@@ -1,0 +1,1 @@
+A repeated edge: the 4-mer CTTC occurs twice in Text, so CTT's line must list TTC twice; duplicated edges are kept, not collapsed.

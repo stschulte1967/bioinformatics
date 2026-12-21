@@ -1,0 +1,1 @@
+A length-128 vector with threshold 5 and max_score 30; a handful of two-amino-acid peptides qualify.

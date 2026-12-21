@@ -1,0 +1,1 @@
+This is the sample dataset from the problem statement, and it also checks that you handle ties correctly: your code should output ALL most frequent k-mers, not just one. Here both CATG and GCAT occur three times, so both should be output. Note that this autograder does run the sample dataset on your code as a test.

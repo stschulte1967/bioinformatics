@@ -1,0 +1,1 @@
+k = 2, d = 1 with five pairs: small enough to trace by hand; watch for off-by-one errors in the gap.

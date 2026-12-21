@@ -1,0 +1,1 @@
+The same spectrum as the previous case but with M = 3: the rarer convolution elements are now allowed as masses, and a higher-scoring peptide such as 160-58-112 wins.

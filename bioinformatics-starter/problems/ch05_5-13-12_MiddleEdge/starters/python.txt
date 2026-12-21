@@ -1,0 +1,22 @@
+import sys
+from itertools import chain
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your middle_edge function here, along with any subroutines you need
+def middle_edge(match_reward: float, mismatch_penalty: float, indel_penalty: float,
+                s: str, t: str) -> tuple[tuple[int, int], tuple[int, int]]:
+    """
+    Compute the middle edge in the alignment graph of two strings.
+
+    Args:
+    match_reward (float): The reward for a match between two characters.
+    mismatch_penalty (float): The penalty for a mismatch between two characters.
+    indel_penalty (float): The penalty for an insertion or deletion.
+    s (str): The first string.
+    t (str): The second string.
+
+    Returns:
+    tuple[tuple[int, int], tuple[int, int]]: A tuple containing the start and end points of the middle edge.
+    """
+    return ((0, 0), (0, 0))  # Implement the function logic here

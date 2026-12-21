@@ -1,0 +1,10 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+
+class solution {
+    // Insert your StringReconstructionReadPairs function here, along with any subroutines you need
+    public static String StringReconstructionReadPairs(List<String[]> pairedReads, int k, int d) {
+
+        return "";
+    }
+}

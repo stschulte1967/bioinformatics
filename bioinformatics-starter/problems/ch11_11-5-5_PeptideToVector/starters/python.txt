@@ -1,0 +1,21 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+# Standard integer mass table for the 20 amino acids (plus toy alphabet X=4, Z=5)
+AMINO_ACID_MASSES = {
+    'G': 57, 'A': 71, 'S': 87, 'P': 97, 'V': 99,
+    'T': 101, 'C': 103, 'I': 113, 'L': 113, 'N': 114, 'D': 115,
+    'K': 128, 'Q': 128, 'E': 129, 'M': 131, 'H': 137,
+    'F': 147, 'R': 156, 'Y': 163, 'W': 186,
+    'X': 4, 'Z': 5
+}
+
+# Insert your peptide_to_vector function here, along with any subroutines you need
+def peptide_to_vector(peptide: str) -> list[int]:
+    """
+    Converts an amino acid string into a peptide vector.
+
+    Returns a binary vector of length equal to the total mass of the peptide,
+    where position i (1-indexed) is 1 if i is a prefix mass of the peptide.
+    """
+    return []

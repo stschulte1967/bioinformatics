@@ -1,0 +1,1 @@
+A single glycine: the vector has 57 entries, all 0 except a single 1 in the final position (the peptide's total mass).

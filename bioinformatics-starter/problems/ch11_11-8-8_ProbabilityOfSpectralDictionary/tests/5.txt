@@ -1,0 +1,5 @@
+All entries are 0 with threshold 0, so every peptide of the right mass scores
+0 and qualifies: this checks that a threshold of 0 INCLUDES score-0 peptides
+rather than excluding them. The vector has length 114, so both the single
+amino acid of mass 114 and the two-glycine peptide qualify, giving
+1/20 + 1/400 = 0.0525.

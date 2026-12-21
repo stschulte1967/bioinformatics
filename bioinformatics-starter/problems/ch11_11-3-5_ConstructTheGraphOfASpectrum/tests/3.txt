@@ -1,0 +1,1 @@
+The difference 128 - 0 is the shared mass of lysine (K) and glutamine (Q); either label is accepted. Also checks that you connect elements to each other (57->128 and 71->128), not just to the source node 0.

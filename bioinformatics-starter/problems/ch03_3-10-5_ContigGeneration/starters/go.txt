@@ -1,0 +1,16 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your ContigGeneration function here, along with any subroutines you need 
+func ContigGeneration(patterns []string) []string{
+  var _result0 []string
+  return _result0
+}

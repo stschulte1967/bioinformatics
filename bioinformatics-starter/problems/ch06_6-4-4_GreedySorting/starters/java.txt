@@ -1,0 +1,11 @@
+import java.io.*;
+import java.util.*;
+import java.util.stream.*;
+// Please do not remove package imports because these are used by the autograder.
+
+class solution {
+    // Insert your GreedySorting function here, along with any subroutines you need
+    public static List<List<Integer>> GreedySorting(List<Integer> P) {
+        return new ArrayList<>();
+    }
+}

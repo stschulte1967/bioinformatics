@@ -1,0 +1,18 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strconv"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your NearestNeighbors function here, along with any subroutines you need
+// Returns two adjacency maps for the two NNI neighbors of edge (a,b)
+// adj maps node -> ordered list of neighbors
+func NearestNeighbors(a int, b int, adj map[int][]int) (map[int][]int, map[int][]int) {
+	return adj, adj
+}

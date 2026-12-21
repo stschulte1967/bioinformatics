@@ -1,0 +1,1 @@
+This test checks that your algorithm can handle inverted segments and negative direction within the chromosome when creating the genome from colored edges.

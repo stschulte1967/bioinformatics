@@ -1,0 +1,21 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+)
+
+type edge struct {
+    x1 int
+    y1  int
+    x2 int
+    y2  int
+}
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your MiddleEdge function here, along with any subroutines you need 
+func MiddleEdge(match float64, mismatch float64, gap float64, s string, t string ) edge{
+  var _result0 edge
+  return _result0
+}

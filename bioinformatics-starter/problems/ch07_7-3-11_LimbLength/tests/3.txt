@@ -1,0 +1,1 @@
+This dataset asks for the limb length of leaf 3, and the pair you choose matters: leaves 0 and 2 (or 1 and 2) give the correct value of 11, while leaves 0 and 1 give 15. A solution that fixes one pair of leaves instead of minimizing over all pairs will report 15 here.

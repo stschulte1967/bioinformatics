@@ -1,0 +1,18 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+
+class ScoreLabels{
+    int score;
+    HashMap<Integer, String> labels;
+    ScoreLabels(int score, HashMap<Integer, String> labels) {
+        this.score = score;
+        this.labels = labels;
+    }
+}
+
+class solution {
+    // Insert your SmallParsimonyUnrootedTree function here, along with any subroutines you need
+    public static ScoreLabels SmallParsimonyUnrootedTree(List<List<Integer>> edge_list, List<String> leaves) {
+        return null;
+    }
+}

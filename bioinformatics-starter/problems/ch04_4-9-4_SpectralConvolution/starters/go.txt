@@ -1,0 +1,17 @@
+package main
+
+import (
+  "fmt"
+  "bufio"
+  "os"
+  "strings"
+  "strconv"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your SpectralConvolution function here, along with any subroutines you need
+func SpectralConvolution(Spectrum []int) []int {
+  var _result0 []int
+  return _result0
+}

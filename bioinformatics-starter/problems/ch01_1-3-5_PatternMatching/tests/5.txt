@@ -1,0 +1,1 @@
+This test dataset checks if your code correctly handles cases where instances of Pattern overlap in Genome. In this case, if you did not count overlaps, you would only find the first and last instances of ATA (ATATATA and ATATATA). However, there is indeed a third occurrence, where the other two overlap (ATATATA).

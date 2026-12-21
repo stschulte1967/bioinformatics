@@ -1,0 +1,24 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+)
+
+
+// Please do not remove package declarations because these are used by the autograder.
+//Our weightedEdge type is a struct, with two ints (representing the parent and child node) and a float (representing the weight)
+type weightedEdge struct{
+  parent int
+  child int
+  weight float64
+}
+
+// Insert your UPGMA function here, along with any subroutines you need 
+func UPGMA(D [][]int) []weightedEdge {
+  var _result0 []weightedEdge
+  return _result0
+}

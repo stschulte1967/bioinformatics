@@ -1,0 +1,1 @@
+This dataset checks that your code correctly considers the first character of each string. Off-by-one errors (can be caused by 0/1 indexing errors) in indexing the input strings could result in the solution erroneously ignoring the first characters of inputs. If your code outputs an empty string it is likely that your implementation includes some off-by-one error.

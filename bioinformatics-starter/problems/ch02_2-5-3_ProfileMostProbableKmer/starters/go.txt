@@ -1,0 +1,16 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os" 
+    "strings"
+    "strconv"
+)
+// Insert your ProfileMostProbableKmer function here, along with any subroutines you need.
+// We represent the profile matrix as an array of length 4, where each element in the array 
+// is a slice representing a row of the profile matrix.
+func ProfileMostProbableKmer(Text string, k int, Profile [4][]float64) string {
+  var _result0 string
+  return _result0
+}

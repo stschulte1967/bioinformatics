@@ -1,0 +1,1 @@
+A case where the only match is on the reverse strand, at the very end of Text. Checks boundary handling when scanning for reverse-complement encodings.

@@ -1,0 +1,1 @@
+This dataset checks if your code is correctly accounting for overlapping instances of Pattern in Text.

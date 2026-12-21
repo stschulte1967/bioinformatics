@@ -1,0 +1,10 @@
+#include <iostream>
+#include <string>
+#include <sstream>
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your NumberToPattern function here, along with any subroutines you need
+std::string NumberToPattern(int index, int k){
+  return {};
+}

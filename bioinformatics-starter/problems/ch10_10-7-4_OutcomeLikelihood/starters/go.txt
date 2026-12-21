@@ -1,0 +1,19 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strconv"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your OutcomeLikelihood function here, along with any subroutines you need
+// transition[i][j] is the probability of transitioning from states[i] to states[j].
+// emission[i][j] is the probability of emitting alphabet[j] from states[i].
+func OutcomeLikelihood(x string, alphabet []byte, states []string,
+	transition [][]float64, emission [][]float64) float64 {
+	return 0.0
+}

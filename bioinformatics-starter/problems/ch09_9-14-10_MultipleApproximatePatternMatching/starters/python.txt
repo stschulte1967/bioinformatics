@@ -1,0 +1,9 @@
+import sys
+from typing import Iterable
+
+# Insert your multiple_approximate_pattern_matching function here, along with any subroutines you need
+def multiple_approximate_pattern_matching(text: str, patterns: list[str], d: int) -> dict[str, Iterable[int]]:
+    """
+    Find all starting positions in text where each string from patterns appears as a substring, allowing for up to d mismatches.
+    """
+    return {}

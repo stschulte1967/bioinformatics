@@ -1,0 +1,1 @@
+One-dimensional points evenly spaced from 1.0 to 25.0. Starting from 1.0, the farthest point is 25.0, and the third center is the midpoint 13.0, because a point's distance to Centers is the MINIMUM of its distances to the chosen centers (not the sum or the average).

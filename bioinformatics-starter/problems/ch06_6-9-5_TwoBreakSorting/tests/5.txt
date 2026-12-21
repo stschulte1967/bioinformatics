@@ -1,0 +1,1 @@
+This test checks your algorithm on single-chromosome genomes whose first and last blocks point in opposite directions between P and Q; a shortest scenario here takes two 2-breaks.

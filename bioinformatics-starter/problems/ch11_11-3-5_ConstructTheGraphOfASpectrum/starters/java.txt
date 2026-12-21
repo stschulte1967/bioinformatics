@@ -1,0 +1,22 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    // Standard integer mass table for the 20 amino acids
+    // Available as a convenience; you may build your own.
+    public static final Map<Integer, Character> AMINO_MASS_TABLE = Map.ofEntries(
+        Map.entry(57, 'G'), Map.entry(71, 'A'), Map.entry(87, 'S'),
+        Map.entry(97, 'P'), Map.entry(99, 'V'), Map.entry(101, 'T'),
+        Map.entry(103, 'C'), Map.entry(113, 'I'), Map.entry(114, 'N'),
+        Map.entry(115, 'D'), Map.entry(128, 'K'), Map.entry(129, 'E'),
+        Map.entry(131, 'M'), Map.entry(137, 'H'), Map.entry(147, 'F'),
+        Map.entry(156, 'R'), Map.entry(163, 'Y'), Map.entry(186, 'W')
+    );
+
+    // Insert your SpectrumGraph function here, along with any subroutines you need
+    // Returns edges as int[]{src, dst} with labels as char, where dst - src equals an amino acid mass.
+    public static List<int[]> SpectrumGraph(int[] spectrum, List<Character> labels) {
+        return new ArrayList<>();
+    }
+}

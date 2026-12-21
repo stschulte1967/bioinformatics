@@ -1,0 +1,1 @@
+Every entry is negative AND no combination of standard amino acid masses sums to 100, so the dictionary is empty and the probability is 0.

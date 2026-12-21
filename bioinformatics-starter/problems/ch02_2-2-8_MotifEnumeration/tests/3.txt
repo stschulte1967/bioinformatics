@@ -1,0 +1,1 @@
+This dataset checks if your code work correctly when d > 0. If your code only counts motifs with d = 0 (and not d > 0), your code will only find a single motif (AAA, which is the only 3-mer that occurs perfectly in all of the strings of Dna). A correct solution would, in addition to AAA, find all 3-mers that differ from AAA by exactly 1 base.

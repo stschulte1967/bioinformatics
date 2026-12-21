@@ -1,0 +1,1 @@
+This test dataset checks if your code is correctly breaking ties when calling Profile-most Probable k-mer. Specifically, it makes sure that, when you call Profile-most Probable k-mer, in the event of a tie, you choose the first-occurring k-mer.

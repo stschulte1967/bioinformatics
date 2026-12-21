@@ -1,0 +1,1 @@
+x = B is a single symbol against a profile whose rows mostly spell AAAB: the path deletes match columns and emits the single B where it is cheapest.

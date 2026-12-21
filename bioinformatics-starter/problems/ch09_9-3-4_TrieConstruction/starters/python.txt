@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your trie_construction function here, along with any subroutines you need
+def trie_construction(patterns: list[str]) -> list[tuple[int, int, str]]:
+    """
+    Construct a trie from a collection of patterns.
+    """
+    return []

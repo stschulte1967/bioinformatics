@@ -1,0 +1,16 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+    "math/rand" //This should be helpful
+  )
+
+//Insert your GibbsSampler function here, along with any subroutines you need
+func GibbsSampler(Dna []string, k, t, N int) []string {
+  var _result0 []string
+  return _result0
+}

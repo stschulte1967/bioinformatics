@@ -1,0 +1,18 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+)
+
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your ColoredEdges function here, along with any subroutines you need 
+func ColoredEdges(P [][]int) [][2]int {
+  var _result0 [][2]int
+  return _result0
+}

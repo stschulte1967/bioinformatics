@@ -1,0 +1,1 @@
+The two centers coincide with the first two data points. Each of the remaining points is closer to one center or the other; make sure each point contributes the squared distance to its NEAREST center only.

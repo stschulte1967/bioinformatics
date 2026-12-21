@@ -1,0 +1,1 @@
+A five-amino-acid peptide with k = 2 whose optimum is the unmodified peptide: it checks that your code does not spend modifications it does not need.

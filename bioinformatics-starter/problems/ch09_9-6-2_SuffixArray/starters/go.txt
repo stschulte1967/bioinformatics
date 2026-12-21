@@ -1,0 +1,15 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your SuffixArray function here, along with any subroutines you need
+func SuffixArray(text string)[]int {
+  var _result0 []int
+  return _result0
+}

@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your farthest_first_traversa function here, along with any subroutines you need
+def farthest_first_traversal(k: int, m: int, data: list[tuple[float, ...]]) -> list[tuple[float, ...]]:
+    """
+    Perform the Farthest First Traversal algorithm on the given data.
+    """
+    return []

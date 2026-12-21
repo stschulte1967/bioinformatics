@@ -1,0 +1,1 @@
+This test checks that your algorithm works on two single chromosome genomes.

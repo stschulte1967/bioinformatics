@@ -1,0 +1,1 @@
+Two components: a simple path (5 3 4) and an isolated cycle (6 1 2 6). The cycle is reported exactly once and may start at any of its nodes.

@@ -1,0 +1,1 @@
+Every element of this spectrum is itself an amino acid mass, so node 0 has an edge to all 17 of them; a few pairs of elements also differ by an amino acid mass.

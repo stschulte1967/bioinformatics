@@ -1,0 +1,1 @@
+The three patterns begin with different characters, so nothing is shared and the trie is three separate chains hanging off the root. Node numbering carries the weight here: each chain must be numbered as it is inserted, so a solution that renumbers or reorders nodes at the end will build the right shape with the wrong labels.

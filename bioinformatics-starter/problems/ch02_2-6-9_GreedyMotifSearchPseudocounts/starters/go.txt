@@ -1,0 +1,15 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+  )
+
+//Insert your GreedyMotifSearchPseudocounts function here, along with any subroutines you need
+func GreedyMotifSearchPseudocounts(Dna []string, k int, t int) []string {
+  var _result0 []string
+  return _result0
+}

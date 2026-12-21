@@ -1,0 +1,44 @@
+#include <iostream>
+#include <string>
+#include <tuple>
+#include <sstream>
+#include <vector>
+#include <algorithm>
+#include <cctype>
+#include <cmath>
+#include <cassert>
+#include <ranges>
+#include <unordered_map>
+#include <unordered_set>
+#include <map>
+#include <set>
+#include <functional>
+#include <numeric>
+#include <utility>
+#include <array>
+#include <deque>
+#include <queue>
+#include <stack>
+#include <cstdint>
+#include <cstring>
+#include <limits>
+#include <optional>
+#include <variant>
+
+// Please do not remove package declarations because these are used by the autograder.
+
+struct ProfileHMMResult {
+  std::vector<std::string> states;                 // aligned row/col order
+  std::vector<char> alphabet;                      // aligned emission col order
+  std::vector<std::vector<double>> transition;     // [n_states x n_states]
+  std::vector<std::vector<double>> emission;       // [n_states x n_alpha]
+};
+
+// Insert your ProfileHMM function here, along with any subroutines you need
+ProfileHMMResult ProfileHMM(double theta,
+                            const std::vector<char>& alphabet,
+                            const std::vector<std::string>& alignment){
+  ProfileHMMResult res;
+  res.alphabet = alphabet;
+  return res;
+}

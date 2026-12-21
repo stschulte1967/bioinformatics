@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+DistMatrix = list[list[float]]
+
+
+# Insert your limb_length function here, along with any subroutines you need
+def limb_length(j: int, D: DistMatrix) -> float:
+    return 0.0

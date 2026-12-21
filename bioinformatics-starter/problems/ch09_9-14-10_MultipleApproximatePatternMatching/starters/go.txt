@@ -1,0 +1,16 @@
+
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+  "strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your MultipleApproximatePatternMatching function here, along with any subroutines you need
+func MultipleApproximatePatternMatching(Text string, Patterns []string, d int) map[string][]int {
+  return nil
+}

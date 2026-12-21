@@ -1,0 +1,15 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+  )
+
+//Insert your GreedyMotifSearch function here, along with any subroutines you need
+func GreedyMotifSearch(Dna []string, k int, t int) []string {
+  var _result0 []string
+  return _result0
+}

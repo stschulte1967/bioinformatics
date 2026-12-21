@@ -1,0 +1,21 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// The penalty charged for each insertion and each deletion.
+const indelPenalty = 1.0
+
+// Insert your FittingAlignment function here, along with any subroutines you need
+// BLOSUM[c1][c2] is the score of aligning the amino acid c1 against c2.
+func FittingAlignment( s string, t string, BLOSUM map[string]map[string]float64, indel float64) (float64, string, string){
+  var _result0 float64
+  var _result1 string
+  var _result2 string
+  return _result0, _result1, _result2
+}

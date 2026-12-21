@@ -1,0 +1,1 @@
+A figure-eight: two loops meeting at node 1. A cycle that finishes one loop and stops without using every edge is rejected.

@@ -1,0 +1,20 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+def probability_of_hidden_path(path: list[str],
+                               states: list[str],
+                               transition: list[list[float]]) -> float:
+    """
+    Return Pr(path) assuming uniform initial distribution over states.
+
+    Input:
+        path: list of state symbols (e.g., ['A','B','A',...])
+        states: ordered list of state symbols
+        transition: n x n transition matrix aligned with `states`
+
+    Output:
+        Probability of the hidden path.
+    """
+    return 0.0
+

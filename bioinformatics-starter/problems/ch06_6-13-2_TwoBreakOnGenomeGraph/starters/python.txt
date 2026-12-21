@@ -1,0 +1,11 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your two_break_on_genome_graph function here, along with any subroutines you need
+def two_break_on_genome_graph(genome_graph: list[tuple[int, int]], 
+                              i1: int, i2: int, i3: int, i4: int) -> list[tuple[int, int]]:
+    """
+    Apply a two-break on a genome graph.
+    """
+    return []

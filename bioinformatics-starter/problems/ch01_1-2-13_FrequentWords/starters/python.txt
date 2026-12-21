@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your frequent_words function here, along with any subroutines you need
+def frequent_words(text: str, k: int) -> list[str]:
+    """Find the most frequent k-mers in a given text."""
+    return []

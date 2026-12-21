@@ -1,0 +1,19 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "sort"
+)
+
+// Please do not remove package imports because these are used by the autograder.
+
+type kMerEdgelist map[string][]string
+
+// Insert your OverlapGraph function here, along with any subroutines you need
+func OverlapGraph(Patterns []string) kMerEdgelist {
+  var _result0 kMerEdgelist
+  return _result0
+}

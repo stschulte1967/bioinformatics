@@ -1,0 +1,1 @@
+All patterns share a prefix, but have distinct suffixes.

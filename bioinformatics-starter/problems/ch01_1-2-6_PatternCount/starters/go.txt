@@ -1,0 +1,16 @@
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+  "strconv"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your PatternCount function here, along with any subroutines you need
+func PatternCount(Text string, Pattern string) int {
+  var _result0 int
+  return _result0
+}

@@ -1,0 +1,7 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your ComputingFrequencies function here, along with any subroutines you need
+def computing_frequencies(text: str, k: int):
+    pass

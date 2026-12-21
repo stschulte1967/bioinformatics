@@ -1,0 +1,1 @@
+This distance matrix could be fit with a tree with more than 1 node whose degree is larger than 3.

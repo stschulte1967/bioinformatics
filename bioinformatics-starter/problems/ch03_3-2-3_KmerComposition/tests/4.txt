@@ -1,0 +1,1 @@
+k equals the length of Text, so the composition is a single k-mer: Text itself. An off-by-one in the loop bound returns zero k-mers here.

@@ -1,0 +1,1 @@
+The same 4-leaf tree as the sample dataset, but the internal edge is given as (4, 5) instead of (5, 4). The two nearest neighbors do not depend on which endpoint you read first, so your answer should be the same pair of trees.

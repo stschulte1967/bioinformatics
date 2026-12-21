@@ -1,0 +1,18 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"sort"
+	"strconv"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your ViterbiDecoding function here, along with any subroutines you need
+func ViterbiDecoding(x string, alphabet []byte, states []string, transition [][]float64, emission [][]float64) []string {
+    path := []string{}
+	return path
+}

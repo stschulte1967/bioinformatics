@@ -1,0 +1,23 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strconv"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+type Matrix = [][]float64
+
+// Insert your SoftDecoding function here, along with any subroutines you need
+// Returns an |x| x |states| matrix whose (i, k)-th element holds Pr(pi_i = k | x).
+// transition[i][j] is the probability of transitioning from states[i] to states[j].
+// emission[i][j] is the probability of emitting alphabet[j] from states[i].
+func SoftDecoding(x string, alphabet []byte, states []string,
+	transition Matrix, emission Matrix) Matrix {
+  var _result0 Matrix
+  return _result0
+}

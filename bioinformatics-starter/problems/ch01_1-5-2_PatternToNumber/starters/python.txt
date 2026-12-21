@@ -1,0 +1,7 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your PatternToNumber function here, along with any subroutines you need
+def pattern_to_number(pattern: str) -> int:
+    return 0

@@ -1,0 +1,10 @@
+import sys
+from typing import Iterable
+import functools as ft
+from collections import defaultdict
+# Insert your lloyd function here, along with any subroutines you need
+def lloyd(k: int, m: int, data: list[tuple[float, ...]]) -> list[tuple[float, ...]]:
+    """
+    Implement Lloyd's algorithm for k-means clustering.
+    """
+    return []

@@ -1,0 +1,1 @@
+This test checks that your algorithm handles a permutation whose interior is already sorted but whose first and last elements are negated, so the breakpoints cluster at the two ends.

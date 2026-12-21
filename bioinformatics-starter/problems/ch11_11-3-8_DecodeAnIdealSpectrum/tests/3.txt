@@ -1,0 +1,1 @@
+A two-amino-acid spectrum; AG and its reversal GA have the same ideal spectrum, so both are accepted.

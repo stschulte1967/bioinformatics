@@ -1,0 +1,1 @@
+Multiple repeats occur with the same frequency in Text and are the same length.

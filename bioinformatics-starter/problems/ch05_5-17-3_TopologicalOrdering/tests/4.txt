@@ -1,0 +1,1 @@
+Two disconnected components with node labels that are neither consecutive nor starting at 0. Nothing forces an order between the components, so 7 3 5 2 and 5 2 7 3 are equally correct; the only requirement is that 7 precedes 3 and 5 precedes 2. Do not assume the nodes are 0 through n-1, and do not simply sort the labels.

@@ -1,0 +1,1 @@
+A five-symbol outcome over a three-letter alphabet with a path that changes state once; five emission factors in total.

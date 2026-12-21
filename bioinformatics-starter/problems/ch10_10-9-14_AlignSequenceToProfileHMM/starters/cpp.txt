@@ -1,0 +1,36 @@
+#include <iostream>
+#include <string>
+#include <vector>
+#include <sstream>
+#include <tuple>
+#include <cassert>
+#include <algorithm>
+#include <ranges>
+#include <unordered_map>
+#include <unordered_set>
+#include <map>
+#include <set>
+#include <functional>
+#include <numeric>
+#include <utility>
+#include <array>
+#include <deque>
+#include <queue>
+#include <stack>
+#include <cstdint>
+#include <cstring>
+#include <cmath>
+#include <limits>
+#include <optional>
+#include <variant>
+using namespace std;
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your AlignSequenceToProfileHMM function here, along with any subroutines you need
+vector<string> AlignSequenceToProfileHMM(const string& x,
+                                         double theta, double sigma,
+                                         const vector<char>& alphabet,
+                                         const vector<string>& alignment){
+  return {};
+}

@@ -1,0 +1,1 @@
+k = 0: no modifications are allowed, the vector's length equals the peptide's mass, and the only valid answer is the unmodified peptide GA.

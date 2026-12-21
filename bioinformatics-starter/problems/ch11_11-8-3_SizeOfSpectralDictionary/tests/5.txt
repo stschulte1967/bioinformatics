@@ -1,0 +1,1 @@
+The chapter's toy example: the same length-14 vector as the probability version's sample, with threshold 1 and max_score 8; three of the toy peptides of mass 14 qualify.

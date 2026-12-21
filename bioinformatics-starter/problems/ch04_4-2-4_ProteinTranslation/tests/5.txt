@@ -1,0 +1,1 @@
+A larger RNA string; this is the Extra Dataset provided with earlier versions of this problem. Across this problem's datasets, all three stop codons appear.

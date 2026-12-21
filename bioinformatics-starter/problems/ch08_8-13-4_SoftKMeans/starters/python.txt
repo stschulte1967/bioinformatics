@@ -1,0 +1,19 @@
+import sys
+import math
+import functools as ft
+from collections import defaultdict
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your soft_k_means function here, along with any subroutines you need
+def soft_k_means(k: int, m: int, beta: float,
+                 data: list[tuple[float, ...]]) -> list[tuple[float, ...]]:
+    """
+    Implement the expectation maximization algorithm for soft k-means clustering.
+
+    The k centers are initialized to the FIRST k points of Data, and the
+    E-step/M-step pair is repeated exactly 100 times. The E-step builds the
+    responsibility matrix from the partition function with stiffness beta; the
+    M-step replaces each center with the weighted center of gravity of Data.
+    """
+    return []

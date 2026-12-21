@@ -1,0 +1,1 @@
+A two-symbol outcome: the likelihood sums FOUR path probabilities (AA, AB, BA, BB); check your forward recurrence against the by-hand sum.

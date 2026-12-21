@@ -1,0 +1,1 @@
+Heavy duplication: TT appears five times, but the adjacency list has just two lines (CT: TT and TT: TT); duplicated patterns are single nodes of the graph.

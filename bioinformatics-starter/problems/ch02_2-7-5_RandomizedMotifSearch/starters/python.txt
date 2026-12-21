@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your randomized_motif_search function here, along with any subroutines you need
+def randomized_motif_search(dna: list[str], k: int, t: int) -> list[str]:
+    """Implements the RandomizedMotifSearch algorithm with pseudocounts."""
+    return []

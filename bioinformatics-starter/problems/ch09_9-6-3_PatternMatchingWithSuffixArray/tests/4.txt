@@ -1,0 +1,1 @@
+Overlapping occurrences: "ATA" starts at 0, 2, and 4, and those occurrences overlap each other. The single-symbol pattern "A" tests the other extreme, a block of the suffix array spanning four rows. Both cases fail if you stop your second binary search at the first row that does not match instead of finding the LAST matching row.

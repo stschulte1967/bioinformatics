@@ -1,0 +1,1 @@
+Here d = 0, so no mismatches are allowed at all and the problem reduces to exact multiple pattern matching.

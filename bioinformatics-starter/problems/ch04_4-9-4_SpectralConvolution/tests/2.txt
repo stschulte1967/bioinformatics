@@ -1,0 +1,1 @@
+A spectrum of two masses, 0 and 200, whose convolution is the single element 200.

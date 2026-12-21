@@ -1,0 +1,13 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your affine_alignment function here, along with any subroutines you need
+def affine_alignment(match_reward: float, mismatch_penalty: float,
+                     gap_opening_penalty: float, gap_extension_penalty: float,
+                     s: str, t: str) -> tuple[float, str, str]:
+    """
+    Compute the affine alignment of two strings based on match reward, mismatch penalty, 
+    gap opening penalty, and gap extension penalty.
+    """
+    return (0.0, "", "")  # Implement the function logic here

@@ -1,0 +1,9 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+
+class solution {
+    // Insert your LongestRepeat function here, along with any subroutines you need
+    public static String LongestRepeat(String Text){
+        return null;
+    }
+}

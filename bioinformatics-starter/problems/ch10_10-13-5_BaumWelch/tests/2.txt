@@ -1,0 +1,1 @@
+A single state: all responsibilities are 1, so re-estimation returns transition (1) and the emission frequencies of x, and further iterations change nothing.

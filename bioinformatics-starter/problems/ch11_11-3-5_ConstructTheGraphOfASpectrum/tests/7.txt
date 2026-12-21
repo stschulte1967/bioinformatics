@@ -1,0 +1,1 @@
+A spectrum whose edges chain several steps deep (0 through 57, 71, 87 up to 352); checks pairs like 87->215 (mass 128) that skip over intermediate elements.

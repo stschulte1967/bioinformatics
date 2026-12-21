@@ -1,0 +1,1 @@
+k = 3, d = 1: the genome has length n + 2k + d - 1 = 10. Check the arithmetic that overlaps the prefix and suffix strings.

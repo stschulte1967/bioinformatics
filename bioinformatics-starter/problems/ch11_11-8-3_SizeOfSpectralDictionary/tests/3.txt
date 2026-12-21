@@ -1,0 +1,1 @@
+A length-128 vector with threshold 5 and max_score 20; all four qualifying peptides keep their running scores inside the table.

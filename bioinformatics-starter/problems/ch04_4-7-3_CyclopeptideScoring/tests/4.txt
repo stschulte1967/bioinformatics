@@ -1,0 +1,1 @@
+The peptide WWWW scored against its exact theoretical spectrum, giving a perfect score. Repeated masses must be matched with multiplicity.

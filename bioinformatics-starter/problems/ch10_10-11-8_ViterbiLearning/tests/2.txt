@@ -1,0 +1,1 @@
+A single state whose emission is deterministic (x with probability 1) while the observed string contains y: the only path is AAA, and re-estimation from that path gives emission frequencies 1/3 and 2/3 regardless of the starting parameters.

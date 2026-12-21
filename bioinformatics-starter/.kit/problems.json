@@ -1,0 +1,2589 @@
+{
+  "version": "c95e3f2",
+  "problems": [
+    {
+      "slug": "ch01_1-11-4_Neighborhood",
+      "chapter": 1,
+      "title": "Neighborhood",
+      "section": "1.11.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-2-13_FrequentWords",
+      "chapter": 1,
+      "title": "FrequentWords",
+      "section": "1.2.13",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-2-6_PatternCount",
+      "chapter": 1,
+      "title": "PatternCount",
+      "section": "1.2.6",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-3-2_ReverseComplement",
+      "chapter": 1,
+      "title": "ReverseComplement",
+      "section": "1.3.2",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-3-5_PatternMatching",
+      "chapter": 1,
+      "title": "PatternMatching",
+      "section": "1.3.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-4-5_ClumpFinding",
+      "chapter": 1,
+      "title": "ClumpFinding",
+      "section": "1.4.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-5-2_PatternToNumber",
+      "chapter": 1,
+      "title": "PatternToNumber",
+      "section": "1.5.2",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-5-4_NumberToPattern",
+      "chapter": 1,
+      "title": "NumberToPattern",
+      "section": "1.5.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-5-5_FrequencyArray",
+      "chapter": 1,
+      "title": "FrequencyArray",
+      "section": "1.5.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-7-10_MinimumSkew",
+      "chapter": 1,
+      "title": "MinimumSkew",
+      "section": "1.7.10",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-8-10_FrequentWordsMismatchesReverseComplements",
+      "chapter": 1,
+      "title": "FrequentWordsMismatchesReverseComplements",
+      "section": "1.8.10",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-8-3_HammingDistance",
+      "chapter": 1,
+      "title": "HammingDistance",
+      "section": "1.8.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-8-4_ApproximatePatternMatching",
+      "chapter": 1,
+      "title": "ApproximatePatternMatching",
+      "section": "1.8.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-8-6_ApproximatePatternCount",
+      "chapter": 1,
+      "title": "ApproximatePatternCount",
+      "section": "1.8.6",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch01_1-8-9_FrequentWordsMismatches",
+      "chapter": 1,
+      "title": "FrequentWordsMismatches",
+      "section": "1.8.9",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch02_2-11-1_DistanceBetweenPatternAndStrings",
+      "chapter": 2,
+      "title": "DistanceBetweenPatternAndStrings",
+      "section": "2.11.1",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch02_2-2-8_MotifEnumeration",
+      "chapter": 2,
+      "title": "MotifEnumeration",
+      "section": "2.2.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch02_2-4-9_MedianString",
+      "chapter": 2,
+      "title": "MedianString",
+      "section": "2.4.9",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch02_2-5-3_ProfileMostProbableKmer",
+      "chapter": 2,
+      "title": "ProfileMostProbableKmer",
+      "section": "2.5.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch02_2-5-5_GreedyMotifSearch",
+      "chapter": 2,
+      "title": "GreedyMotifSearch",
+      "section": "2.5.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch02_2-6-9_GreedyMotifSearchPseudocounts",
+      "chapter": 2,
+      "title": "GreedyMotifSearchPseudocounts",
+      "section": "2.6.9",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch02_2-7-5_RandomizedMotifSearch",
+      "chapter": 2,
+      "title": "RandomizedMotifSearch",
+      "section": "2.7.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch02_2-9-4_GibbsSampler",
+      "chapter": 2,
+      "title": "GibbsSampler",
+      "section": "2.9.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch03_3-10-5_ContigGeneration",
+      "chapter": 3,
+      "title": "ContigGeneration",
+      "section": "3.10.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch03_3-13-4_GappedGenomePath",
+      "chapter": 3,
+      "title": "GappedGenomePath",
+      "section": "3.13.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch03_3-14-2_MaximalNonBranchingPaths",
+      "chapter": 3,
+      "title": "MaximalNonBranchingPaths",
+      "section": "3.14.2",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch03_3-2-3_KmerComposition",
+      "chapter": 3,
+      "title": "KmerComposition",
+      "section": "3.2.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch03_3-3-10_OverlapGraph",
+      "chapter": 3,
+      "title": "OverlapGraph",
+      "section": "3.3.10",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch03_3-3-3_GenomePath",
+      "chapter": 3,
+      "title": "GenomePath",
+      "section": "3.3.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch03_3-4-6_DeBruijnString",
+      "chapter": 3,
+      "title": "DeBruijnString",
+      "section": "3.4.6",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch03_3-5-8_DeBruijnKmers",
+      "chapter": 3,
+      "title": "DeBruijnKmers",
+      "section": "3.5.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch03_3-8-11_KUniversalString",
+      "chapter": 3,
+      "title": "KUniversalString",
+      "section": "3.8.11",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch03_3-8-2_EulerianCycle",
+      "chapter": 3,
+      "title": "EulerianCycle",
+      "section": "3.8.2",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch03_3-8-6_EulerianPath",
+      "chapter": 3,
+      "title": "EulerianPath",
+      "section": "3.8.6",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch03_3-8-7_StringReconstruction",
+      "chapter": 3,
+      "title": "StringReconstruction",
+      "section": "3.8.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch03_3-9-16_StringReconstructionReadPairs",
+      "chapter": 3,
+      "title": "StringReconstructionReadPairs",
+      "section": "3.9.16",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch04_4-11-2_LinearSpectrum",
+      "chapter": 4,
+      "title": "LinearSpectrum",
+      "section": "4.11.2",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch04_4-13-1_LinearPeptideScoring",
+      "chapter": 4,
+      "title": "LinearPeptideScoring",
+      "section": "4.13.1",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch04_4-13-3_Trim",
+      "chapter": 4,
+      "title": "Trim",
+      "section": "4.13.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch04_4-19-1_Turnpike",
+      "chapter": 4,
+      "title": "Turnpike",
+      "section": "4.19.1",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch04_4-2-4_ProteinTranslation",
+      "chapter": 4,
+      "title": "ProteinTranslation",
+      "section": "4.2.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch04_4-2-7_PeptideEncoding",
+      "chapter": 4,
+      "title": "PeptideEncoding",
+      "section": "4.2.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch04_4-4-4_TheoreticalSpectrum",
+      "chapter": 4,
+      "title": "TheoreticalSpectrum",
+      "section": "4.4.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch04_4-5-2_CountingPeptidesWithGivenMass",
+      "chapter": 4,
+      "title": "CountingPeptidesWithGivenMass",
+      "section": "4.5.2",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch04_4-6-6_CyclopeptideSequencing",
+      "chapter": 4,
+      "title": "CyclopeptideSequencing",
+      "section": "4.6.6",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch04_4-7-3_CyclopeptideScoring",
+      "chapter": 4,
+      "title": "CyclopeptideScoring",
+      "section": "4.7.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch04_4-7-8_LeaderboardCyclopeptideSequencing",
+      "chapter": 4,
+      "title": "LeaderboardCyclopeptideSequencing",
+      "section": "4.7.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch04_4-9-4_SpectralConvolution",
+      "chapter": 4,
+      "title": "SpectralConvolution",
+      "section": "4.9.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch04_4-9-7_ConvolutionCyclopeptideSequencing",
+      "chapter": 4,
+      "title": "ConvolutionCyclopeptideSequencing",
+      "section": "4.9.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch05_5-10-10_LocalAlignment",
+      "chapter": 5,
+      "title": "LocalAlignment",
+      "section": "5.10.10",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch05_5-10-3_GlobalAlignment",
+      "chapter": 5,
+      "title": "GlobalAlignment",
+      "section": "5.10.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch05_5-11-3_EditDistance",
+      "chapter": 5,
+      "title": "EditDistance",
+      "section": "5.11.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch05_5-11-5_FittingAlignment",
+      "chapter": 5,
+      "title": "FittingAlignment",
+      "section": "5.11.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch05_5-11-7_OverlapAlignment",
+      "chapter": 5,
+      "title": "OverlapAlignment",
+      "section": "5.11.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch05_5-12-8_AffineAlignment",
+      "chapter": 5,
+      "title": "AffineAlignment",
+      "section": "5.12.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch05_5-13-12_MiddleEdge",
+      "chapter": 5,
+      "title": "MiddleEdge",
+      "section": "5.13.12",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch05_5-13-14_LinearSpaceAlignment",
+      "chapter": 5,
+      "title": "LinearSpaceAlignment",
+      "section": "5.13.14",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch05_5-14-5_MultipleAlignment",
+      "chapter": 5,
+      "title": "MultipleAlignment",
+      "section": "5.14.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch05_5-17-3_TopologicalOrdering",
+      "chapter": 5,
+      "title": "TopologicalOrdering",
+      "section": "5.17.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch05_5-5-10_Change",
+      "chapter": 5,
+      "title": "Change",
+      "section": "5.5.10",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch05_5-6-10_LongestPathLength",
+      "chapter": 5,
+      "title": "LongestPathLength",
+      "section": "5.6.10",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch05_5-8-5_LongestCommonSubsequence",
+      "chapter": 5,
+      "title": "LongestCommonSubsequence",
+      "section": "5.8.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch05_5-8-7_LongestPath",
+      "chapter": 5,
+      "title": "LongestPath",
+      "section": "5.8.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch06_6-11-5_SharedKMers",
+      "chapter": 6,
+      "title": "SharedKMers",
+      "section": "6.11.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch06_6-12-4_ChromosomeToCycle",
+      "chapter": 6,
+      "title": "ChromosomeToCycle",
+      "section": "6.12.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch06_6-12-5_CycleToChromosome",
+      "chapter": 6,
+      "title": "CycleToChromosome",
+      "section": "6.12.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch06_6-12-7_ColoredEdges",
+      "chapter": 6,
+      "title": "ColoredEdges",
+      "section": "6.12.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch06_6-12-8_GraphToGenome",
+      "chapter": 6,
+      "title": "GraphToGenome",
+      "section": "6.12.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch06_6-13-2_TwoBreakOnGenomeGraph",
+      "chapter": 6,
+      "title": "TwoBreakOnGenomeGraph",
+      "section": "6.13.2",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch06_6-13-3_TwoBreakOnGenome",
+      "chapter": 6,
+      "title": "TwoBreakOnGenome",
+      "section": "6.13.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch06_6-4-4_GreedySorting",
+      "chapter": 6,
+      "title": "GreedySorting",
+      "section": "6.4.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch06_6-5-6_BreakpointCount",
+      "chapter": 6,
+      "title": "BreakpointCount",
+      "section": "6.5.6",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch06_6-9-4_TwoBreakDistance",
+      "chapter": 6,
+      "title": "TwoBreakDistance",
+      "section": "6.9.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch06_6-9-5_TwoBreakSorting",
+      "chapter": 6,
+      "title": "TwoBreakSorting",
+      "section": "6.9.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch07_7-10-6_NearestNeighbors",
+      "chapter": 7,
+      "title": "NearestNeighbors",
+      "section": "7.10.6",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch07_7-10-8_LargeParsimonyHeuristicwithNNI",
+      "chapter": 7,
+      "title": "LargeParsimonyHeuristicwithNNI",
+      "section": "7.10.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch07_7-2-12_DistancesBetweenLeaves",
+      "chapter": 7,
+      "title": "DistancesBetweenLeaves",
+      "section": "7.2.12",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch07_7-3-11_LimbLength",
+      "chapter": 7,
+      "title": "LimbLength",
+      "section": "7.3.11",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch07_7-4-6_AdditivePhylogeny",
+      "chapter": 7,
+      "title": "AdditivePhylogeny",
+      "section": "7.4.6",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch07_7-6-8_UPGMA",
+      "chapter": 7,
+      "title": "UPGMA",
+      "section": "7.6.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch07_7-7-7_NeighborJoining",
+      "chapter": 7,
+      "title": "NeighborJoining",
+      "section": "7.7.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch07_7-9-10_SmallParsimony",
+      "chapter": 7,
+      "title": "SmallParsimony",
+      "section": "7.9.10",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch07_7-9-12_SmallParsimonyUnrootedTree",
+      "chapter": 7,
+      "title": "SmallParsimonyUnrootedTree",
+      "section": "7.9.12",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch08_8-13-4_SoftKMeans",
+      "chapter": 8,
+      "title": "SoftKMeans",
+      "section": "8.13.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch08_8-14-7_HierarchicalClustering",
+      "chapter": 8,
+      "title": "HierarchicalClustering",
+      "section": "8.14.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch08_8-6-2_FarthestFirstTraversal",
+      "chapter": 8,
+      "title": "FarthestFirstTraversal",
+      "section": "8.6.2",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch08_8-7-3_SquaredErrorDistortion",
+      "chapter": 8,
+      "title": "SquaredErrorDistortion",
+      "section": "8.7.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch08_8-8-3_Lloyd",
+      "chapter": 8,
+      "title": "Lloyd",
+      "section": "8.8.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-10-7_LastToFirst",
+      "chapter": 9,
+      "title": "LastToFirst",
+      "section": "9.10.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-10-8_BWMatching",
+      "chapter": 9,
+      "title": "BWMatching",
+      "section": "9.10.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-11-7_BetterBWMatching",
+      "chapter": 9,
+      "title": "BetterBWMatching",
+      "section": "9.11.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-13-4_MultiplePatternMatching",
+      "chapter": 9,
+      "title": "MultiplePatternMatching",
+      "section": "9.13.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-14-10_MultipleApproximatePatternMatching",
+      "chapter": 9,
+      "title": "MultipleApproximatePatternMatching",
+      "section": "9.14.10",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-16-6_TreeColoring",
+      "chapter": 9,
+      "title": "TreeColoring",
+      "section": "9.16.6",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-17-2_PartialSuffixArray",
+      "chapter": 9,
+      "title": "PartialSuffixArray",
+      "section": "9.17.2",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-21-8_SuffixTreeFromSuffixArray",
+      "chapter": 9,
+      "title": "SuffixTreeFromSuffixArray",
+      "section": "9.21.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-3-4_TrieConstruction",
+      "chapter": 9,
+      "title": "TrieConstruction",
+      "section": "9.3.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-3-8_TrieMatching",
+      "chapter": 9,
+      "title": "TrieMatching",
+      "section": "9.3.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-5-4_SuffixTree",
+      "chapter": 9,
+      "title": "SuffixTree",
+      "section": "9.5.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-5-5_LongestRepeat",
+      "chapter": 9,
+      "title": "LongestRepeat",
+      "section": "9.5.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-5-6_LongestSharedSubstring",
+      "chapter": 9,
+      "title": "LongestSharedSubstring",
+      "section": "9.5.6",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch09_9-5-7_ShortestNonsharedSubstring",
+      "chapter": 9,
+      "title": "ShortestNonsharedSubstring",
+      "section": "9.5.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch09_9-6-2_SuffixArray",
+      "chapter": 9,
+      "title": "SuffixArray",
+      "section": "9.6.2",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-6-3_PatternMatchingWithSuffixArray",
+      "chapter": 9,
+      "title": "PatternMatchingWithSuffixArray",
+      "section": "9.6.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-7-5_BurrowsWheelerTransform",
+      "chapter": 9,
+      "title": "BurrowsWheelerTransform",
+      "section": "9.7.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch09_9-9-11_InverseBurrowsWheelerTransform",
+      "chapter": 9,
+      "title": "InverseBurrowsWheelerTransform",
+      "section": "9.9.11",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch10_10-11-4_HMMParameterEstimation",
+      "chapter": 10,
+      "title": "HMMParameterEstimation",
+      "section": "10.11.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch10_10-11-8_ViterbiLearning",
+      "chapter": 10,
+      "title": "ViterbiLearning",
+      "section": "10.11.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch10_10-12-5_SoftDecoding",
+      "chapter": 10,
+      "title": "SoftDecoding",
+      "section": "10.12.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch10_10-13-5_BaumWelch",
+      "chapter": 10,
+      "title": "BaumWelch",
+      "section": "10.13.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch10_10-5-10_ProbabilityOfOutcomeGivenHiddenPath",
+      "chapter": 10,
+      "title": "ProbabilityOfOutcomeGivenHiddenPath",
+      "section": "10.5.10",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch10_10-5-8_ProbabilityOfHiddenPath",
+      "chapter": 10,
+      "title": "ProbabilityOfHiddenPath",
+      "section": "10.5.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch10_10-6-7_ViterbiDecoding",
+      "chapter": 10,
+      "title": "ViterbiDecoding",
+      "section": "10.6.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch10_10-7-4_OutcomeLikelihood",
+      "chapter": 10,
+      "title": "OutcomeLikelihood",
+      "section": "10.7.4",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch10_10-8-14_ProfileHMM",
+      "chapter": 10,
+      "title": "ProfileHMM",
+      "section": "10.8.14",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch10_10-9-14_AlignSequenceToProfileHMM",
+      "chapter": 10,
+      "title": "AlignSequenceToProfileHMM",
+      "section": "10.9.14",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch10_10-9-5_ProfileHMMWithPseudocounts",
+      "chapter": 10,
+      "title": "ProfileHMMWithPseudocounts",
+      "section": "10.9.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "many_answers": true
+    },
+    {
+      "slug": "ch11_11-11-3_SpectralAlignment",
+      "chapter": 11,
+      "title": "SpectralAlignment",
+      "section": "11.11.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch11_11-3-5_ConstructTheGraphOfASpectrum",
+      "chapter": 11,
+      "title": "ConstructTheGraphOfASpectrum",
+      "section": "11.3.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch11_11-3-8_DecodeAnIdealSpectrum",
+      "chapter": 11,
+      "title": "DecodeAnIdealSpectrum",
+      "section": "11.3.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch11_11-5-13_PeptideSequencing",
+      "chapter": 11,
+      "title": "PeptideSequencing",
+      "section": "11.5.13",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch11_11-5-5_PeptideToVector",
+      "chapter": 11,
+      "title": "PeptideToVector",
+      "section": "11.5.5",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch11_11-5-6_VectorToPeptide",
+      "chapter": 11,
+      "title": "VectorToPeptide",
+      "section": "11.5.6",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch11_11-6-2_PeptideIdentification",
+      "chapter": 11,
+      "title": "PeptideIdentification",
+      "section": "11.6.2",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch11_11-6-7_PSMSearch",
+      "chapter": 11,
+      "title": "PSMSearch",
+      "section": "11.6.7",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch11_11-8-3_SizeOfSpectralDictionary",
+      "chapter": 11,
+      "title": "SizeOfSpectralDictionary",
+      "section": "11.8.3",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    },
+    {
+      "slug": "ch11_11-8-8_ProbabilityOfSpectralDictionary",
+      "chapter": 11,
+      "title": "ProbabilityOfSpectralDictionary",
+      "section": "11.8.8",
+      "languages": [
+        "python",
+        "cpp",
+        "java",
+        "go"
+      ],
+      "tests": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "many_answers": false
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+An eight-amino-acid optimum: the longest peptide in the visible set, so it checks that your scan keeps extending rather than stopping at the first substring that reaches the target mass.

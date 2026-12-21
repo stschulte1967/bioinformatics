@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your longest_repeat function here, along with any subroutines you need
+def longest_repeat(text: str) -> str:
+    """
+    Find the longest repeated substring in the given text.
+    """
+    return ""

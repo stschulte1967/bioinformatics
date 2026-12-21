@@ -1,0 +1,1 @@
+The peptide WWWW scored against its CYCLIC theoretical spectrum. The cyclic score would be 14, but excluding wraparound subpeptides makes the linear score 11.

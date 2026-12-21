@@ -1,0 +1,1 @@
+This dataset checks that your code can handle inputs in which the two strings to be aligned are different lengths. This dataset is similar to test dataset 7 except that in this dataset string v is shorter than string w.

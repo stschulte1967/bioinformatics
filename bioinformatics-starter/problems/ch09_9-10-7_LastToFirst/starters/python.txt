@@ -1,0 +1,12 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your last_to_first function here, along with any subroutines you need
+def last_to_first(transform: str, i: int) -> int:
+    """
+    Given the Burrows-Wheeler transform of a string (the last column of the sorted
+    rotation matrix) and a position i in that last column, return the position of
+    the same symbol occurrence in the first column.
+    """
+    return 0

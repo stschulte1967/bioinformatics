@@ -1,0 +1,1 @@
+This test makes sure that your code is correctly parsing the gap opening and gap extension penalties. If your code swaps the values for the extension and opening penalties then your score will likely be 1 instead of the correct value of −1. The reconstructed alignment should not change even if you mix up the gap opening and gap extension penalties.

@@ -1,0 +1,1 @@
+The same six points with a nearly flat beta. Now every center pulls on every point almost equally, every entry of HiddenMatrix is close to 1/2, and both centers collapse toward the centroid of the whole dataset. This is the opposite extreme from the previous test, and together the two pin down the role of the stiffness parameter.

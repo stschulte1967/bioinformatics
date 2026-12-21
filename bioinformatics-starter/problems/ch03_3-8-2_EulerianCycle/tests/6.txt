@@ -1,0 +1,1 @@
+Node labels are not consecutive integers starting at 0 (they include 10); do not assume the nodes are numbered 0..n-1. Node 10 is visited three times.

@@ -1,0 +1,16 @@
+package main
+
+import (
+    "bufio"
+    "fmt"
+    "os"
+    "strconv"
+    "strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your SoftKMeans function here, along with any subroutines you need
+func SoftKMeans(k, m int, beta float64, data [][]float64) [][]float64 {
+  return nil
+}

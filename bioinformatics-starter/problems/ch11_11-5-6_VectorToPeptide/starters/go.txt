@@ -1,0 +1,26 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strconv"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Mass-to-amino-acid lookup (for ambiguous masses 113 and 128, any choice is accepted)
+var MassToAA = map[int]byte{
+	4: 'X', 5: 'Z', 57: 'G', 71: 'A', 87: 'S', 97: 'P', 99: 'V',
+	101: 'T', 103: 'C', 113: 'L', 114: 'N', 115: 'D',
+	128: 'Q', 129: 'E', 131: 'M', 137: 'H',
+	147: 'F', 156: 'R', 163: 'Y', 186: 'W',
+}
+
+// Insert your VectorToPeptide function here, along with any subroutines you need
+// Returns an amino acid string whose peptide vector matches the input.
+func VectorToPeptide(vec []int) string {
+  var _result0 string
+  return _result0
+}

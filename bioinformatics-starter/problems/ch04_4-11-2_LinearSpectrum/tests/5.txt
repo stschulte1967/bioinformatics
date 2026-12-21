@@ -1,0 +1,1 @@
+A 24-residue peptide containing all 20 standard amino acids. Unlike the cyclic spectrum, the linear spectrum omits wraparound subpeptides.

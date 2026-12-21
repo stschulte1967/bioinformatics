@@ -1,0 +1,1 @@
+k = 3: any circular 3-universal binary string of length 2^3 = 8 is accepted, not only the one shown.

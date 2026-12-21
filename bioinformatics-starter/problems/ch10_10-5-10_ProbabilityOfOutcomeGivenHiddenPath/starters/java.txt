@@ -1,0 +1,14 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+        // Insert your ProbabilityOfOutcomeGivenHiddenPath function here, along with any subroutines you need
+        public static double ProbabilityOfOutcomeGivenHiddenPath(String x,
+                                                                 char[] alphabet,
+                                                                 List<String> path,
+                                                                 List<String> states,
+                                                                 double[][] emission) {
+            return 0.0;
+        }
+}

@@ -1,0 +1,11 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your two_break_on_genome function here, along with any subroutines you need
+def two_break_on_genome(P: list[list[int]], 
+                        i1: int, i2: int, i3: int, i4: int) -> list[list[int]]:
+    """
+    Apply a two-break operation on a genome.
+    """
+    return []

@@ -1,0 +1,1 @@
+Two symbols: now the forward-backward product matters; each position's responsibilities must sum to 1.

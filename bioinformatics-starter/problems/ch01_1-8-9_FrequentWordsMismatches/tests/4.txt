@@ -1,0 +1,1 @@
+With d set to 0, every 3-mer of Text occurs exactly once, so all four of them tie for most frequent and all four belong in your answer. A solution that keeps a single best k-mer, or that replaces its answer whenever it sees an equal count instead of appending to it, will return only one string here.

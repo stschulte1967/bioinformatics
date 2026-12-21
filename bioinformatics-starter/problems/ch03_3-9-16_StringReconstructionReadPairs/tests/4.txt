@@ -1,0 +1,1 @@
+The key pitfall of read pairs: this graph has more than one Eulerian path, and not every one spells a consistent string. If your prefix and suffix strings disagree, try a different Eulerian path instead of giving up.

@@ -1,0 +1,1 @@
+A case with no matches at all; the correct output is empty.

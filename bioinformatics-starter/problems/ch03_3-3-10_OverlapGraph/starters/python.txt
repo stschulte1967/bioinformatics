@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your overlap_graph function here, along with any subroutines you need
+def overlap_graph(patterns: list[str]) -> dict[str, list[str]]:
+    """Forms the overlap graph of a collection of patterns."""
+    return {}

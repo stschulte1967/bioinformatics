@@ -1,0 +1,1 @@
+This is the sample dataset from the problem statement. Note that this autograder does run the sample dataset on your code as a test. It is the same thirteen points you clustered with the Lloyd algorithm, now clustered softly with stiffness beta = 2.7. The two centers are initialized to the FIRST two points of the data, and the E-step/M-step pair runs exactly 100 times.

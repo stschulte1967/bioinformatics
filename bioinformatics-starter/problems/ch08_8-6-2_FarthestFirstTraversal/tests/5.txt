@@ -1,0 +1,1 @@
+A small three-dimensional dataset with k = 2: after the first point is taken as the first center, the second center is simply the data point farthest from it. Good for checking your distance function in isolation, before the min-over-centers logic matters.

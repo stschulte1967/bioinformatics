@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your frequent_words_mismatches_reverse_complements function here, along with any subroutines you need
+def frequent_words_mismatches_reverse_complements(text: str, k: int, d: int) -> list[str]:
+    """Find the most frequent k-mers with up to d mismatches in a text, including reverse complements."""
+    return []

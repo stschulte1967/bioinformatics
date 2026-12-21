@@ -1,0 +1,1 @@
+This is the sample dataset from the problem statement, a 4-leaf tree whose only internal edge is (5, 4). Note that this autograder does run the sample dataset on your code as a test.

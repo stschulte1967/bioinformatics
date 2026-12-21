@@ -1,0 +1,1 @@
+No two elements of this spectrum (with 0 added) differ by an amino acid mass, so the graph has no edges and the correct output is empty.

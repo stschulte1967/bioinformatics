@@ -1,0 +1,1 @@
+A 10-leaf tree with longer strings, which takes several rounds of interchanges to settle. Each block you print must be the best interchange available from the previous block's tree.

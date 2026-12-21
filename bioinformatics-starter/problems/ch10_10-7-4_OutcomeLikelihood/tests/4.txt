@@ -1,0 +1,1 @@
+Every state emits the symbol z with probability 0, and x contains a z, so Pr(x) is exactly 0. Make sure a zero column in the emission matrix zeroes the likelihood instead of crashing your code.

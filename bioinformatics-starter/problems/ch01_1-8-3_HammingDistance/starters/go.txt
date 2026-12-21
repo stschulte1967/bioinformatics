@@ -1,0 +1,16 @@
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your HammingDistance function here, along with any subroutines you need
+func HammingDistance(s string, t string) int {
+  var _result0 int
+  return _result0
+}
+    

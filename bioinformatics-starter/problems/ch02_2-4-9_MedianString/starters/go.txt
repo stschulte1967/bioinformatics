@@ -1,0 +1,15 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os" 
+    "strings"
+    "strconv"
+)
+
+// Insert your MedianString function here, along with any subroutines you need
+func MedianString(Dna []string, k int) string {
+  var _result0 string
+  return _result0
+}

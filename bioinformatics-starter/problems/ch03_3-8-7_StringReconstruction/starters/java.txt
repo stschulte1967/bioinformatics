@@ -1,0 +1,11 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+
+class solution {
+    // Insert your StringReconstruction function here, along with any subroutines you need 
+    // java.util has already been imported for you
+    public static String StringReconstruction(List<String> patterns, int k) {
+
+        return "";
+    }
+}

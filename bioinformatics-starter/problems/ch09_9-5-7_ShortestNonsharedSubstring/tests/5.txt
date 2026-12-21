@@ -1,0 +1,1 @@
+This dataset checks that you build the second text's suffix collection from position 0, not position 1. The full suffix CCAAC is the only place CC appears at the start of Text2, so a solution that omits it treats CC as non-shared and answers CC, which is two characters shorter than the correct ACC but does occur in Text2.

@@ -1,0 +1,32 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strconv"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+type Edge struct {
+	Src, Dst int
+	Label    byte
+}
+
+// Standard integer mass table for the 20 amino acids
+// Available as a convenience; you may build your own.
+var AminoMassTable = map[int]byte{
+	57: 'G', 71: 'A', 87: 'S', 97: 'P', 99: 'V',
+	101: 'T', 103: 'C', 113: 'I', 114: 'N', 115: 'D',
+	128: 'K', 129: 'E', 131: 'M', 137: 'H',
+	147: 'F', 156: 'R', 163: 'Y', 186: 'W',
+}
+
+// Insert your SpectrumGraph function here, along with any subroutines you need
+// Returns edges (Src, Dst, Label) where Dst - Src equals an amino acid mass.
+func SpectrumGraph(spectrum []int) []Edge {
+  var _result0 []Edge
+  return _result0
+}

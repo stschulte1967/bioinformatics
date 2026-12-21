@@ -1,0 +1,1 @@
+This dataset checks that your code always picks the first-occurring Profile-most Probable k-mer in a given sequence of Dna. In the first sequence (GCCCAA), GCC and CCA are both Profile-most Probable k-mers. However, you must return GCC since it occurs earlier than CCA. Thus, if the first sequence of your output is CCA, this test case fails your code.

@@ -1,0 +1,27 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    public static final Map<Character, Integer> AMINO_MASS_TABLE;
+    static {
+        AMINO_MASS_TABLE = new HashMap<>();
+        AMINO_MASS_TABLE.put('G', 57); AMINO_MASS_TABLE.put('A', 71);
+        AMINO_MASS_TABLE.put('S', 87); AMINO_MASS_TABLE.put('P', 97);
+        AMINO_MASS_TABLE.put('V', 99); AMINO_MASS_TABLE.put('T', 101);
+        AMINO_MASS_TABLE.put('C', 103); AMINO_MASS_TABLE.put('I', 113);
+        AMINO_MASS_TABLE.put('L', 113); AMINO_MASS_TABLE.put('N', 114);
+        AMINO_MASS_TABLE.put('D', 115); AMINO_MASS_TABLE.put('K', 128);
+        AMINO_MASS_TABLE.put('Q', 128); AMINO_MASS_TABLE.put('E', 129);
+        AMINO_MASS_TABLE.put('M', 131); AMINO_MASS_TABLE.put('H', 137);
+        AMINO_MASS_TABLE.put('F', 147); AMINO_MASS_TABLE.put('R', 156);
+        AMINO_MASS_TABLE.put('Y', 163); AMINO_MASS_TABLE.put('W', 186);
+        AMINO_MASS_TABLE.put('X', 4); AMINO_MASS_TABLE.put('Z', 5);
+    }
+
+    // Insert your SpectralAlignment function here, along with any subroutines you need
+    // Returns modified peptide string, e.g. "XX(-1)Z(+2)"
+    public static String SpectralAlignment(String peptide, int[] spectralVector, int k) {
+        return "";
+    }
+}

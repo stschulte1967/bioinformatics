@@ -1,0 +1,1 @@
+This dataset checks if your code has an off-by-one error at the beginning of each sequence of Dna. Notice that the some of the motifs of the solution occur at the beginning of their respective sequences in Dna, so if your code did not check the first k-mer in each sequence of Dna, it would not find these sequences.

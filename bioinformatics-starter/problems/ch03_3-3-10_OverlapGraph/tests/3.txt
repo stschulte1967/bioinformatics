@@ -1,0 +1,1 @@
+A single pattern that overlaps itself: the only line of output is the self-loop CCCC: CCCC.

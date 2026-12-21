@@ -1,0 +1,1 @@
+This dataset checks for off-by-one errors at the beginning of Text. Notice that the optimal solution (AGCAGCTT) occurs at the very beginning of Text, so if your code does not check this k-mer, then your code will output a different (incorrect) k-mer as the solution.

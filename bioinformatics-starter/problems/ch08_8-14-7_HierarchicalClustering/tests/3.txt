@@ -1,0 +1,1 @@
+This distance matrix contains two points at distance zero (points 8 and 9), which must be merged first. Later merges involve clusters of unequal sizes; remember that the distance between clusters is the AVERAGE pairwise distance, not the minimum or the sum.

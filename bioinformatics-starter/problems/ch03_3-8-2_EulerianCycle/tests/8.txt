@@ -1,0 +1,1 @@
+Parallel edges: the edges 0 -> 1 and 1 -> 0 each appear twice, and each copy must be traversed once (the cycle visits both nodes twice).

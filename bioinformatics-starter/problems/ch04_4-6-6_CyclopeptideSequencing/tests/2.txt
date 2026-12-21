@@ -1,0 +1,1 @@
+The spectrum of a cyclic peptide formed of two amino acids that share mass 113. The smallest interesting case; the answer is written in masses, not letters, because I/L (and K/Q) are indistinguishable by mass.

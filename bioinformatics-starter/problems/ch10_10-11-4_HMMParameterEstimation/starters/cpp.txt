@@ -1,0 +1,40 @@
+#include <iostream>
+#include <string>
+#include <tuple>
+#include <sstream>
+#include <ranges>
+#include <vector>
+#include <algorithm>
+#include <numeric>
+#include <cassert>
+#include <iomanip>
+#include <unordered_map>
+#include <unordered_set>
+#include <map>
+#include <set>
+#include <functional>
+#include <utility>
+#include <array>
+#include <deque>
+#include <queue>
+#include <stack>
+#include <cstdint>
+#include <cstring>
+#include <cmath>
+#include <limits>
+#include <optional>
+#include <variant>
+// Please do not remove package declarations because these are used by the autograder.
+
+using Matrix = std::vector<std::vector<double>>;
+
+// Insert your HmmParameterEstimation function here, along with any subroutines you need
+// Returns {transition, emission} where:
+//   transition[i][j] is the probability of transitioning from states[i] to states[j].
+//   emission[i][j] is the probability of emitting alphabet[j] from states[i].
+std::pair<Matrix, Matrix> HmmParameterEstimation(const std::string& x,
+                                                  const std::vector<char>& alphabet,
+                                                  const std::string& pi,
+                                                  const std::vector<std::string>& states) {
+  return {};
+}

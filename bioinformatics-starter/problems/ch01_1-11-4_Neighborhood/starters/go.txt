@@ -1,0 +1,18 @@
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+  "strings"
+  "strconv"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your Neighbors function here, along with any subroutines you need
+func Neighbors(Pattern string, d int) []string {
+  var _result0 []string
+  return _result0
+}
+    

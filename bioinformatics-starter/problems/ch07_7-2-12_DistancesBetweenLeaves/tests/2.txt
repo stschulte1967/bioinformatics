@@ -1,0 +1,1 @@
+This adjacency list represents a tree of which all the edge weights are the same.

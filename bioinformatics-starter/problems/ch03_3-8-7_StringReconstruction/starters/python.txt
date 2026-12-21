@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your string_reconstruction function here, along with any subroutines you need
+def string_reconstruction(patterns: list[str], k: int) -> str:
+    """Reconstructs a string from its k-mer composition."""
+    return ""

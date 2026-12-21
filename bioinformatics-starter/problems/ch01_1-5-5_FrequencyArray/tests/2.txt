@@ -1,0 +1,1 @@
+This dataset checks if you have an off-by-one error at the end of Text (i.e. you are not counting the last k-mer in Text). There are three instances of AA (AAAAC, AAAAC, and AAAAC), but there is one instance of AC at the end (AAAAC).

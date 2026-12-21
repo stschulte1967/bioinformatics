@@ -1,0 +1,17 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your LongestPathLength function here, along with any subroutines you need 
+func LongestPathLength(m int, n int, Down[][]int, Right [][]int ) int{
+  var _result0 int
+  return _result0
+}

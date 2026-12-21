@@ -1,0 +1,15 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your ShortestNonsharedSubstring function here, along with any subroutines you need
+func ShortestNonsharedSubstring(text1 string, text2 string) string {
+  var _result0 string
+  return _result0
+}

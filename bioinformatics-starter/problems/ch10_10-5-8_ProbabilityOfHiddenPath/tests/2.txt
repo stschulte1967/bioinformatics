@@ -1,0 +1,1 @@
+The path consists of a single state, so there are no transitions to multiply at all: the answer is just the initial probability 1/2 (the transition from the silent initial state is divided equally between the states).

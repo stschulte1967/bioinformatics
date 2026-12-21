@@ -1,0 +1,18 @@
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+  "strconv"
+  "strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your ApproximatePatternMatching function here, along with any subroutines you need
+func ApproximatePatternMatching(Pattern string, Text string, d int) []int {
+  var _result0 []int
+  return _result0
+}
+    

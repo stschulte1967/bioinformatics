@@ -1,0 +1,4 @@
+The same construction with a five-letter alphabet and a third column: more
+symbols share the pseudocount mass, and the optimal path is still the
+all-match path, here M1 M2 M3. A solution whose pseudocounts are spread
+over the wrong number of symbols diverges from the two-letter case.

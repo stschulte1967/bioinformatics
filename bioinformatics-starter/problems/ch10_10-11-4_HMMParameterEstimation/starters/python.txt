@@ -1,0 +1,14 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your hmm_parameter_estimation function here, along with any subroutines you need
+def hmm_parameter_estimation(x: str, alphabet: list[str], pi: str,
+                              states: list[str]) -> tuple[list[list[float]], list[list[float]]]:
+    """
+    Estimates transition and emission matrices that maximize Pr(x, pi).
+
+    Returns (transition, emission) where:
+        transition[i][j] is the probability of transitioning from states[i] to states[j].
+        emission[i][j] is the probability of emitting alphabet[j] from states[i].
+    """
+    return ([], [])

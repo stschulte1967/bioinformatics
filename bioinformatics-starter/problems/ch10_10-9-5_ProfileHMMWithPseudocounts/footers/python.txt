@@ -1,0 +1,134 @@
+# --- BEGIN auto-generated runner support (do not edit) ---
+import sys as _sys
+import traceback as _traceback
+
+
+class _AnswerChannel:
+    """Pass the learner's prints through, and note that they happened."""
+
+    def __init__(self, stream):
+        self._stream = stream
+        self.used = False
+
+    def write(self, text):
+        """Forward one write, remembering the learner produced output."""
+        if text:
+            self.used = True
+        return self._stream.write(text)
+
+    def flush(self):
+        """Flush the underlying stream."""
+        return self._stream.flush()
+
+    def __getattr__(self, name):
+        """Defer anything else to the real stream."""
+        return getattr(self._stream, name)
+
+
+try:
+    _sys.stdout.reconfigure(line_buffering=True)
+except AttributeError:
+    pass
+_sys.stdout = _AnswerChannel(_sys.stdout)
+_answer_started = []
+
+
+def _begin_answer():
+    """Mark where the answer starts, but only if the learner printed."""
+    if _answer_started:
+        return
+    _answer_started.append(True)
+    if _sys.stdout.used:
+        _sys.stdout.write("%s\n" % "----- your answer is below -----")
+
+
+def _answer_print(*values, **options):
+    """Emit part of the answer."""
+    _begin_answer()
+    return print(*values, **options)
+
+
+def _answer_write(text):
+    """Emit part of the answer, for footers that use sys.stdout.write."""
+    _begin_answer()
+    return _sys.stdout.write(text)
+
+
+def _run_guarded(entry):
+    """Run the program, reporting a crash instead of dying on it."""
+    try:
+        entry()
+    except Exception:
+        _sys.stdout.flush()
+        print("%s" % "----- your code crashed; the error is below -----")
+        _traceback.print_exc(file=_sys.stdout)
+# --- END auto-generated runner support ---
+
+# ----------------------------
+# Helper functions
+# ----------------------------
+
+def _split_blocks(text: str) -> list[str]:
+    parts = [p.strip("\n") for p in text.strip().split("--------")]
+    return [p.strip() for p in parts if p.strip()]
+
+def _parse_symbols(line: str) -> list[str]:
+    return [tok for tok in line.strip().split() if tok]
+
+def _fmt_prob(p: float) -> str:
+    if abs(p) < 5e-13:
+        return "0"
+    s = f"{p:.3f}"
+    if "." in s:
+        s = s.rstrip("0")
+        if s.endswith("."):
+            s += "0"
+    return s
+
+def _format_matrix(rows: list[str], cols: list[str], mat: list[list[float]]) -> str:
+    out_lines = []
+    out_lines.append("\t" + "\t".join(cols))
+    for i, r in enumerate(rows):
+        out_lines.append("\t".join([r] + [_fmt_prob(mat[i][j]) for j in range(len(cols))]))
+    return "\n".join(out_lines)
+
+def _format_emission(rows: list[str], alphabet: list[str], em: list[list[float]]) -> str:
+    out_lines = []
+    out_lines.append("\t" + "\t".join(alphabet))
+    for i, r in enumerate(rows):
+        out_lines.append("\t".join([r] + [_fmt_prob(em[i][j]) for j in range(len(alphabet))]))
+    return "\n".join(out_lines)
+
+# ----------------------------
+# Testing harness
+# ----------------------------
+
+class _Testing(object):
+    @staticmethod
+    def parse_input(test_input: str):
+        blocks = _split_blocks(test_input)
+        theta, sigma = map(float, blocks[0].split())
+        alphabet = _parse_symbols(blocks[1])
+        alignment = [ln.strip() for ln in blocks[2].splitlines() if ln.strip()]
+        return theta, sigma, alphabet, alignment
+
+    @staticmethod
+    def run_test():
+        test_input = sys.stdin.read()
+        theta, sigma, alphabet, alignment = _Testing.parse_input(test_input)
+
+        states, alphabet_out, transition, emission = profile_hmm_with_pseudocounts(theta, sigma, alphabet, alignment)
+
+        _answer_print(" ".join(states))
+        _answer_print("--------")
+        _answer_print(" ".join(alphabet_out))
+        _answer_print("--------")
+        _answer_print(_format_matrix(states, states, transition))
+        _answer_print("--------")
+        _answer_print(_format_emission(states, alphabet_out, emission))
+
+def main():
+    _Testing.run_test()
+
+if __name__ == "__main__":
+    _run_guarded(main)

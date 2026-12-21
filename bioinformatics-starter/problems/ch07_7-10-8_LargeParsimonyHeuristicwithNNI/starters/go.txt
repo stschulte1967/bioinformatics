@@ -1,0 +1,25 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strconv"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// NNIStep holds one improvement step result
+type NNIStep struct {
+	Score  int
+	Labels map[interface{}]string
+	Adj    map[interface{}][]interface{}
+}
+
+// Insert your LargeParsimonyNNI function here, along with any subroutines you need
+// Returns one NNIStep per improvement (does not include initial tree)
+// Leaf nodes are strings, internal nodes are ints
+func LargeParsimonyNNI(n int, adj map[interface{}][]interface{}) []NNIStep {
+	return nil
+}

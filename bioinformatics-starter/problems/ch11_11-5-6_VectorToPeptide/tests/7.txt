@@ -1,0 +1,1 @@
+Three gaps of very different sizes (57, 186, 71): the 185-zero run before the second prefix mass is the longest in the chapter, so it checks that you keep scanning through long stretches of 0s.

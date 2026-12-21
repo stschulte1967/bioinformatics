@@ -1,0 +1,1 @@
+Two pairs of species are exactly the same distance apart, so at the first step of UPGMA there is a tie for the closest pair of clusters. Either pair may be merged first; the grader accepts any tie-breaking rule, as long as the rest of the tree follows from the choice you made.

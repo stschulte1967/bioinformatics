@@ -1,0 +1,1 @@
+This dataset makes sure that your code is correctly considering the last coin denomination in the Coins array. If your solution has an off-by-one indexing mistake while iterating over the Coins array it could be possible that the last coin is not considered. In this case code run on this dataset will output 2 instead of the correct answer, 1.

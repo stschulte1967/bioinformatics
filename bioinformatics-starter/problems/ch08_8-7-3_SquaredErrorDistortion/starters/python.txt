@@ -1,0 +1,11 @@
+import sys
+from typing import Iterable
+from itertools import takewhile
+# Insert your squared_error_distortion function here, along with any subroutines you need
+def squared_error_distortion(k: int, m: int,
+                             centers: list[tuple[float, ...]], 
+                             data: list[tuple[float, ...]]) -> float:
+    """
+    Calculate the squared error distortion of the data points with respect to the given centers.
+    """
+    return 0.0

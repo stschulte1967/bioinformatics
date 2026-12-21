@@ -1,0 +1,9 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.Scanner;
+
+class solution {
+    // Insert your PatternCount function here, along with any subroutines you need
+    public static int PatternCount(String Text, String Pattern) {
+        return 0;
+    }
+}

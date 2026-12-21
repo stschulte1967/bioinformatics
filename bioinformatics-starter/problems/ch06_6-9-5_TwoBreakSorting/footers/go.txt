@@ -1,0 +1,143 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// Only "fmt" and "os" are used here. Go requires imports to sit in the file's
+// import block, which lives in the learner-visible ::code section, so support
+// code that needed sync/atomic could not compile without editing what the
+// learner reads. _copyDone orders the write before the read instead.
+var _realStdout = os.Stdout
+var _learnerPrinted bool
+var _answerStarted bool
+var _copyDone = make(chan struct{})
+
+// _watchStdout copies the learner's output straight through as it arrives, so
+// it still appears as it is produced and survives a timeout, while noting
+// that they produced some.
+func _watchStdout() {
+	reader, writer, err := os.Pipe()
+	if err != nil {
+		close(_copyDone)
+		return
+	}
+	os.Stdout = writer
+	go func() {
+		chunk := make([]byte, 4096)
+		for {
+			count, readErr := reader.Read(chunk)
+			if count > 0 {
+				_learnerPrinted = true
+				_realStdout.Write(chunk[:count])
+			}
+			if readErr != nil {
+				break
+			}
+		}
+		close(_copyDone)
+	}()
+}
+
+func _beginAnswer() {
+	if _answerStarted {
+		return
+	}
+	_answerStarted = true
+	if os.Stdout != _realStdout {
+		os.Stdout.Close()
+		<-_copyDone
+		os.Stdout = _realStdout
+	}
+	if _learnerPrinted {
+		fmt.Fprintln(_realStdout, "----- your answer is below -----")
+	}
+}
+
+func _answerPrintln(values ...interface{}) {
+	_beginAnswer()
+	fmt.Fprintln(_realStdout, values...)
+}
+
+func _answerPrint(values ...interface{}) {
+	_beginAnswer()
+	fmt.Fprint(_realStdout, values...)
+}
+
+func _answerPrintf(format string, values ...interface{}) {
+	_beginAnswer()
+	fmt.Fprintf(_realStdout, format, values...)
+}
+
+// _guard reports a panic instead of letting it kill the program, so the
+// learner keeps the output they printed while debugging.
+func _guard() {
+	if problem := recover(); problem != nil {
+		_beginAnswer()
+		fmt.Fprintln(_realStdout, "----- your code crashed; the error is below -----")
+		fmt.Fprintln(_realStdout, problem)
+	}
+}
+// --- END auto-generated runner support ---
+//parse input parses a series of space separated ints into a slice of ints, where the ints have a + or - indicating their sign preceding them (example: -3 +4 +1 +5 -2)
+func parseInput(testInput string) []int {
+    var P []int
+    for _, s := range strings.Split(testInput, " ") {
+        i, _ := strconv.Atoi(s)
+        P = append(P, i)
+    }
+    return P
+}
+
+//Reads in a genome of format (+1 -3 -6 -5)(+2 -4)
+func parseGenome(genomeStr string)[][]int{
+  var genome [][]int 
+  for i, s := range strings.Split(genomeStr, ")(") {
+    trimmed := s
+    if(i==0){
+       trimmed = trimmed[1:]
+    }
+    if(i==len(strings.Split(genomeStr, ")("))-1){
+      trimmed = trimmed[:len(trimmed)-1]
+    }
+    genome = append(genome, parseInput(trimmed))
+   
+  }
+  return genome
+}
+/*Prints a 3d slice of ints in the following format:
+(+1 -2 -3 +4)
+(+1 -2 -3)(+4)
+(+1 -2 -4 -3)
+(+1 +2 -4 -3)
+*/
+func printGenomeSequence(genome [][][]int){
+  for _, cycle := range genome {
+    
+    for _, block := range cycle {
+      _answerPrint("(")
+      for i, elem := range block {
+        if(i!=len(block)-1){
+        _answerPrintf("%+d ", elem)
+        } else {
+            _answerPrintf("%+d", elem)
+        }
+      }
+      _answerPrint(")")
+    }
+    _answerPrint("\n")  }
+  _answerPrintln()
+}
+
+func main() {
+	_watchStdout()
+	defer _guard()
+  //Read in two slices of slices of ints (genomes P and Q) in the format 
+  //(+1 +2 +3 +4 +5 +6)
+//(+1 -3 -6 -5)(+2 -4)
+  scanner := bufio.NewScanner(os.Stdin)
+  // raise the buffer so very long input lines are not truncated
+  scanner.Buffer(make([]byte, 1024*1024), 16*1024*1024)
+  scanner.Scan()
+  P := parseGenome(scanner.Text())
+  scanner.Scan()
+  Q := parseGenome(scanner.Text())
+  //Call TwoBreakSorting on P
+  printGenomeSequence(TwoBreakSorting(P, Q))
+}

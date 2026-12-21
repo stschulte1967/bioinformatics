@@ -1,0 +1,1 @@
+The 2-mer CC occurs twice in Text, so node CC has two outgoing edges (CT and CG) that must be grouped on a single line.

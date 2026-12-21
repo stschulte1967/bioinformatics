@@ -1,0 +1,1 @@
+The smallest possible interesting case: n = 3 points, so exactly two merges. The closest pair (points 1 and 3) merges first, and the final line must contain all three points.

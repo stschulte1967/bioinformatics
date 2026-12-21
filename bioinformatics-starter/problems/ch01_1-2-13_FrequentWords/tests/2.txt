@@ -1,0 +1,1 @@
+This dataset checks whether you count the last k-mer in Text (TTTT in this example). If you do not count the last k-mer, you will report additional "most frequent" 4-mers alongside TTTT.

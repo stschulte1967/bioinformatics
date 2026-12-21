@@ -1,0 +1,1 @@
+This test checks that your algorithm is able to apply 2-break on the colored edges when there are only two edges in the list of colored edges.

@@ -1,0 +1,41 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+
+class solution {
+    // Insert your LongestPath function here, along with any subroutines you need
+    public static Result LongestPath(int source, int sink, Map<Integer, List<Edge>> adjacency) {
+        // Your implementation of the LongestPath function goes here
+        return new Result(0, new ArrayList<>());
+    }
+
+    // One outgoing edge: the node it leads to and the weight it carries.
+    public static class Edge {
+        int target;
+        int weight;
+
+        public Edge(int target, int weight) {
+            this.target = target;
+            this.weight = weight;
+        }
+
+        public int getTarget() {
+            return this.target;
+        }
+
+        public int getWeight() {
+            return this.weight;
+        }
+    }
+
+    // The longest path found: its total weight and the nodes along it.
+    public static class Result {
+        int pathLength;
+        List<Integer> path;
+
+        public Result(int pathLength, List<Integer> path) {
+            this.pathLength = pathLength;
+            this.path = path;
+        }
+    }
+}

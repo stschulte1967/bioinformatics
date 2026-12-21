@@ -1,0 +1,1 @@
+The second column of the alignment is all spaces, so it is an insertion column and the profile has a single match column: the B of x = AB must be emitted by an insertion state.

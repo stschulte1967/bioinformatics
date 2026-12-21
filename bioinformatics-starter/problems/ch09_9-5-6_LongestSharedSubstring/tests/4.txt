@@ -1,0 +1,1 @@
+The two strings are identical, so the longest shared substring is the whole of Text1. This is the largest answer the problem can return for an input of this size, and it catches a solution that only ever searches proper substrings or that stops one character short of the end.

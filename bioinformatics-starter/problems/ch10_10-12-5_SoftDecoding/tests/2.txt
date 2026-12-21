@@ -1,0 +1,1 @@
+A single state and a single symbol: the only possible responsibility is Pr(pi_1 = A | x) = 1. The smallest possible output (a header and one row).

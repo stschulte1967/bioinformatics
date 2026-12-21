@@ -1,0 +1,1 @@
+This is the sample dataset from the problem statement. Note that this autograder does run the sample dataset on your code as a test. The toy peptide XXZ against a length-14 vector with k = 2; any modified variant achieving the maximum score is accepted.

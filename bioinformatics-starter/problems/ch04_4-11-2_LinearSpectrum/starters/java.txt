@@ -1,0 +1,20 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.Scanner;
+import java.util.Map;
+import static java.util.Map.entry;
+import java.util.List;
+import java.util.ArrayList;
+
+class solution {
+    public static Map<String, Integer> MASSES = Map.ofEntries(
+        entry("G", 57), entry("A", 71), entry("S", 87), entry("P", 97), entry("V", 99),
+        entry("T", 101), entry("C", 103), entry("I", 113), entry("L", 113), entry("N", 114),
+        entry("D", 115), entry("K", 128), entry("Q", 128), entry("E", 129), entry("M", 131),
+        entry("H", 137), entry("F", 147), entry("R", 156), entry("Y", 163), entry("W", 186)
+    );
+
+    // Insert your LinearSpectrum function here, along with any subroutines you need
+    public static List<Integer> LinearSpectrum(String Peptide) {
+        return null;
+    }
+}

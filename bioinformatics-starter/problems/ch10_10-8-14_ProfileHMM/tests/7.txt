@@ -1,0 +1,1 @@
+theta = 0.9 keeps BOTH half-space columns as match columns (0.5 < 0.9): each row passes through one match state and one deletion state, in opposite orders.

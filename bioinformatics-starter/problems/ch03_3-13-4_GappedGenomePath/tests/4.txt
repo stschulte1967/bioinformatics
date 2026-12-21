@@ -1,0 +1,1 @@
+Reads longer than the gap (k = 5, d = 1): the genome has length 14 and the prefix/suffix overlap is long.

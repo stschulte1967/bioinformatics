@@ -1,0 +1,1 @@
+This dataset checks if your code correctly handles cases where occurrences of Pattern overlap. For example, any occurrence of the string CCC should count as 2 occurrences of CC (CCC and CCC). In this dataset, there are 5 occurrences of CC including overlaps. (ATCCGATCCCATGCCCA TG)

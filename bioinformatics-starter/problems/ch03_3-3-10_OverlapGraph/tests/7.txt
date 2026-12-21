@@ -1,0 +1,1 @@
+A node with three distinct neighbors (TT: TT TG TC) plus duplicated patterns; neighbors may be listed in any order.

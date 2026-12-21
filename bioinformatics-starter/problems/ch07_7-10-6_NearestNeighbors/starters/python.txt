@@ -1,0 +1,17 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your nearest_neighbors function here, along with any subroutines you need
+def nearest_neighbors(a: int, b: int, adj: dict) -> tuple:
+    """
+    Solves the Nearest Neighbors of a Tree Problem.
+
+    Given an edge (a, b) in an unrooted binary tree, returns the two NNI
+    (Nearest Neighbor Interchange) adjacency lists.
+
+    a: first internal node of the edge
+    b: second internal node of the edge
+    adj: adjacency dict mapping node -> list of neighbors (ordered as given)
+    Returns: (adj1, adj2) where each is an adjacency dict for one NNI neighbor
+    """
+    return ()

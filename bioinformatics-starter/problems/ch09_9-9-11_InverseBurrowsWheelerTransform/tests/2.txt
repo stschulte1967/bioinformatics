@@ -1,0 +1,1 @@
+Every character of the transform is distinct, so each symbol occurs once and the first-to-last correspondence never has to choose between two copies of the same character. It isolates the reconstruction walk from the occurrence counting that a general input demands.

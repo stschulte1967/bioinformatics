@@ -1,0 +1,1 @@
+A repeat-heavy Text: the 3-mer GGG occurs five times and must appear five times in your output. The k-mers may be printed in any order.

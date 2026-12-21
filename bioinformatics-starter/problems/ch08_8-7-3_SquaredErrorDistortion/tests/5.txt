@@ -1,0 +1,1 @@
+Here k = 1, so the distortion is just the average squared distance to the single center, which is also the first data point (contributing zero).

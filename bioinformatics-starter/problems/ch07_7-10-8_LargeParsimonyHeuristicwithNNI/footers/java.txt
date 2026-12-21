@@ -1,0 +1,127 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// Types are named in full on purpose: this is appended AFTER the learner's
+// class, and Java requires every import to precede all type declarations.
+class _Runner {
+    static boolean learnerPrinted = false;
+    static boolean atLineStart = true;
+    static boolean answerStarted = false;
+    static java.io.PrintStream real = System.out;
+
+    static void watchStandardOut() {
+        java.io.OutputStream watching = new java.io.FilterOutputStream(real) {
+            @Override
+            public void write(int oneByte) throws java.io.IOException {
+                learnerPrinted = true;
+                atLineStart = (oneByte == '\n');
+                real.write(oneByte);
+            }
+
+            @Override
+            public void write(byte[] bytes, int offset, int length) throws java.io.IOException {
+                if (length > 0) {
+                    learnerPrinted = true;
+                    atLineStart = (bytes[offset + length - 1] == '\n');
+                }
+                real.write(bytes, offset, length);
+            }
+        };
+        System.setOut(new java.io.PrintStream(watching, true));
+    }
+
+    static void beginAnswer() {
+        if (answerStarted) {
+            return;
+        }
+        answerStarted = true;
+        if (learnerPrinted) {
+            if (!atLineStart) {
+                real.println();
+            }
+            real.println("----- your answer is below -----");
+        }
+    }
+
+    static void print(Object value) {
+        beginAnswer();
+        real.print(value);
+    }
+
+    static void println(Object value) {
+        beginAnswer();
+        real.println(value);
+    }
+
+    static void println() {
+        beginAnswer();
+        real.println();
+    }
+
+    static void printf(String format, Object... values) {
+        beginAnswer();
+        real.printf(format, values);
+    }
+
+    static void reportCrash(Throwable problem) {
+        beginAnswer();
+        real.flush();
+        real.println("----- your code crashed; the error is below -----");
+        real.println(problem);
+    }
+}
+// --- END auto-generated runner support ---
+public class Main {
+    static int hamming(String a, String b) {
+        int count = 0;
+        for (int i = 0; i < a.length(); i++)
+            if (a.charAt(i) != b.charAt(i)) count++;
+        return count;
+    }
+
+    public static void _guardedMain(String[] args) throws Exception {
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        int n = Integer.parseInt(br.readLine().trim());
+        Map<Object, List<Object>> adj = new LinkedHashMap<>();
+        String line;
+        while ((line = br.readLine()) != null) {
+            line = line.trim();
+            if (!line.contains("->")) continue;
+            String[] parts = line.split("->");
+            Object u, v;
+            try { u = Integer.parseInt(parts[0]); } catch (NumberFormatException e) { u = parts[0]; }
+            try { v = Integer.parseInt(parts[1]); } catch (NumberFormatException e) { v = parts[1]; }
+            adj.computeIfAbsent(u, k -> new ArrayList<>()).add(v);
+        }
+        var steps = solution.LargeParsimonyNNI(n, adj);
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < steps.size(); i++) {
+            if (i > 0) sb.append('\n');
+            Object[] step = steps.get(i);
+            int score = (int) step[0];
+            @SuppressWarnings("unchecked")
+            var labels = (Map<Object, String>) step[1];
+            @SuppressWarnings("unchecked")
+            var stepAdj = (Map<Object, List<Object>>) step[2];
+            sb.append(score).append('\n');
+            for (var entry : stepAdj.entrySet()) {
+                for (var neighbor : entry.getValue()) {
+                    String lu = labels.get(entry.getKey());
+                    String lv = labels.get(neighbor);
+                    if (lu != null && lv != null)
+                        sb.append(lu).append("->").append(lv).append(":").append(hamming(lu, lv)).append('\n');
+                }
+            }
+        }
+        _Runner.print(sb);
+    }
+
+    public static void main(String[] args) {
+        _Runner.watchStandardOut();
+        try {
+            _guardedMain(args);
+        } catch (Throwable problem) {
+            _Runner.reportCrash(problem);
+        }
+    }
+
+}

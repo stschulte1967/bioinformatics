@@ -1,0 +1,127 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// Types are named in full on purpose: this is appended AFTER the learner's
+// class, and Java requires every import to precede all type declarations.
+class _Runner {
+    static boolean learnerPrinted = false;
+    static boolean atLineStart = true;
+    static boolean answerStarted = false;
+    static java.io.PrintStream real = System.out;
+
+    static void watchStandardOut() {
+        java.io.OutputStream watching = new java.io.FilterOutputStream(real) {
+            @Override
+            public void write(int oneByte) throws java.io.IOException {
+                learnerPrinted = true;
+                atLineStart = (oneByte == '\n');
+                real.write(oneByte);
+            }
+
+            @Override
+            public void write(byte[] bytes, int offset, int length) throws java.io.IOException {
+                if (length > 0) {
+                    learnerPrinted = true;
+                    atLineStart = (bytes[offset + length - 1] == '\n');
+                }
+                real.write(bytes, offset, length);
+            }
+        };
+        System.setOut(new java.io.PrintStream(watching, true));
+    }
+
+    static void beginAnswer() {
+        if (answerStarted) {
+            return;
+        }
+        answerStarted = true;
+        if (learnerPrinted) {
+            if (!atLineStart) {
+                real.println();
+            }
+            real.println("----- your answer is below -----");
+        }
+    }
+
+    static void print(Object value) {
+        beginAnswer();
+        real.print(value);
+    }
+
+    static void println(Object value) {
+        beginAnswer();
+        real.println(value);
+    }
+
+    static void println() {
+        beginAnswer();
+        real.println();
+    }
+
+    static void printf(String format, Object... values) {
+        beginAnswer();
+        real.printf(format, values);
+    }
+
+    static void reportCrash(Throwable problem) {
+        beginAnswer();
+        real.flush();
+        real.println("----- your code crashed; the error is below -----");
+        real.println(problem);
+    }
+}
+// --- END auto-generated runner support ---
+public class Main {
+    public static class Data {
+        double matchReward;
+        double mismatchPenalty;
+        double indelPenalty;
+        String s;
+        String t;
+
+        public Data(double matchReward, double mismatchPenalty, double indelPenalty,
+                    String s, String t) {
+            this.matchReward = matchReward;
+            this.mismatchPenalty = mismatchPenalty;
+            this.indelPenalty = indelPenalty;
+            this.s = s;
+            this.t = t;
+        }
+    }
+
+    public static Data parseInput(String testInput) {
+        String[] lines = testInput.split("\n");
+        String[] parameters = lines[0].trim().split("\\s+");
+        double matchReward = Double.parseDouble(parameters[0]);
+        double mismatchPenalty = Double.parseDouble(parameters[1]);
+        double indelPenalty = Double.parseDouble(parameters[2]);
+        String s = lines[1].trim();
+        String t = lines[2].trim();
+        return new Data(matchReward, mismatchPenalty, indelPenalty, s, t);
+    }
+
+    public static String formatted(solution.Tuple[] middleEdge) {
+        return String.format("%d %d\n%d %d", middleEdge[0].first, middleEdge[0].second,
+                             middleEdge[1].first, middleEdge[1].second);
+    }
+
+    public static void _guardedMain(String[] args) throws Exception {
+        Scanner scanner = new Scanner(System.in);
+        String testInput = scanner.useDelimiter("\\A").next();
+        scanner.close();
+
+        Data data = parseInput(testInput);
+        solution.Tuple[] middleEdge = solution.MiddleEdge(data.matchReward, data.mismatchPenalty,
+                                        data.indelPenalty, data.s, data.t);
+        _Runner.println(formatted(middleEdge));
+    }
+
+    public static void main(String[] args) {
+        _Runner.watchStandardOut();
+        try {
+            _guardedMain(args);
+        } catch (Throwable problem) {
+            _Runner.reportCrash(problem);
+        }
+    }
+
+}

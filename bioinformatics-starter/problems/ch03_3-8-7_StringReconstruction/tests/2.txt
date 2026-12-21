@@ -1,0 +1,1 @@
+k = 2 with four reads: the de Bruijn graph is a short path and the reconstruction (GGACT) is unique.

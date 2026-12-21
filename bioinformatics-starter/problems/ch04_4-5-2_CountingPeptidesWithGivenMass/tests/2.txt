@@ -1,0 +1,1 @@
+A mass smaller than 57, the lightest amino acid mass, so no peptide can have this mass and the correct count is 0.

@@ -1,0 +1,1 @@
+A larger starting tree with 8 leaves, so the heuristic has more internal edges to try at each round.

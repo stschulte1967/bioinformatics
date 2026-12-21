@@ -1,0 +1,1 @@
+A much larger tree, so that you cannot eyeball the answer. The two neighbors still differ from the input tree only in which subtree hangs off each end of the given internal edge.

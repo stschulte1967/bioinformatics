@@ -1,0 +1,23 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"math"
+	"os"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+type Result struct {
+	States     []string
+	Alphabet   []byte
+	Transition [][]float64 // [n_states x n_states]
+	Emission   [][]float64 // [n_states x n_alphabet]
+}
+
+// Insert your ProfileHMMWithPseudocounts function here, along with any subroutines you need
+func ProfileHMMWithPseudocounts(theta float64, sigma float64, alphabet []byte, alignment []string) Result {
+	return Result{Alphabet: alphabet}
+}

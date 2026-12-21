@@ -1,0 +1,1 @@
+The two strings differ drastically in length, so one recursion argument shrinks to a single symbol long before the other does. This is the second base case: a tall, one-column rectangle whose optimal alignment is a run of indels with one column carrying the lone symbol of the shorter string.

@@ -1,0 +1,1 @@
+This dataset checks if you are only counting instances where the number of mismatches is exactly equal to d (i.e. ignoring instances where mismatch < d).

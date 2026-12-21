@@ -1,0 +1,1 @@
+A balanced 8-leaf tree whose internal edge (12, 13) sits in the middle of the tree, so both endpoints have two internal neighbors rather than two leaves.

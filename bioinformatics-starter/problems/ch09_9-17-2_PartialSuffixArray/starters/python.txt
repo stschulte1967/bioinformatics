@@ -1,0 +1,10 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your partial_suffix_array function here, along with any subroutines you need
+def partial_suffix_array(text: str, k: int) -> list[tuple[int, int]]:
+    """
+    Generate a partial suffix array for the given text and interval K.
+    """
+    return []

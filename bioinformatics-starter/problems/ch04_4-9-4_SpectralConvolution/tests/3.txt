@@ -1,0 +1,1 @@
+Six copies of mass 186 plus a lone 3. The difference 183 must appear six times in your output: the convolution is a multiset, and multiplicities matter.

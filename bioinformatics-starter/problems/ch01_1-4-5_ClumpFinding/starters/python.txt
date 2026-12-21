@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your find_clumps function here, along with any subroutines you need
+def find_clumps(genome: str, k: int, l: int, t: int) -> list[str]:
+    """Find patterns forming clumps in a genome."""
+    return []

@@ -1,0 +1,1 @@
+The mirror image of the previous test: the EMISSION matrix is uniform, so the decoding is driven entirely by the transitions, and the best path never pays the 0.1 penalty of switching states.

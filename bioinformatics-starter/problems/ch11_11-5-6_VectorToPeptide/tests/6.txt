@@ -1,0 +1,1 @@
+The gaps spell the amino acids A, C, G, T; a reminder that peptide vectors and DNA strings are different beasts.

@@ -1,0 +1,1 @@
+A small and hand-solvable dataset taken from the example problem on Stepik.

@@ -1,0 +1,1 @@
+There are repeats in Text, so several internal edges of the suffix tree carry multi-symbol labels (the LCP array has large entries).

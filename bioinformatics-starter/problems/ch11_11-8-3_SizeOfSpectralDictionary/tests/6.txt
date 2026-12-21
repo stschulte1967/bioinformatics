@@ -1,0 +1,1 @@
+A tiny toy case built to expose the table clamp: the peptide XZ's running score dips to -2 after its first amino acid, so only ZX is counted and the answer is 1 (an answer of 2 means your DP keeps negative running scores).

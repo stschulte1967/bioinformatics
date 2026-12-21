@@ -1,0 +1,1 @@
+This dataset checks whether you count the k-mer at the very START of Text. TTC occurs twice, at positions 0 and 12, and every other 3-mer occurs once, so TTC is the unique answer. If your loop begins at position 1 rather than 0, TTC drops to one occurrence, every 3-mer ties, and you will report all twelve of them instead of TTC alone.

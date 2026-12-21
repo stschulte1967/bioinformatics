@@ -1,0 +1,22 @@
+import sys
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your spectral_dict_prob function here, along with any subroutines you need
+def spectral_dict_prob(spectral_vector: list[int], threshold: int,
+                       max_score: int) -> float:
+    """
+    Computes the probability of the spectral dictionary.
+    Returns the sum of Pr(peptide) over all peptides whose score against the
+    spectral vector is at least threshold and at most max_score.
+    Use max_score as the height of your dynamic programming table: only
+    prefix scores between 0 and max_score are kept (a peptide whose running
+    score ever leaves this range is not counted).
+
+    Alphabet and probabilities depend on the length of spectral_vector:
+      - If len(spectral_vector) >= 57: use the standard 20 amino acid alphabet
+        (masses 57-186). Each amino acid has probability 1/20. I and L both
+        have mass 113, K and Q both have mass 128 — each still counts as 1/20.
+      - If len(spectral_vector) < 57: use the toy alphabet {X=4, Z=5},
+        each with probability 1/2. This case arises in the textbook examples.
+    """
+    return 0.0

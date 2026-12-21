@@ -1,0 +1,4 @@
+This dataset sets d to 0, which reduces the problem to ordinary frequent
+words: a k-mer is counted only where it occurs exactly, and CC is the only
+2-mer of Text that occurs more than once. A solution that still allows one
+mismatch reports extra 2-mers alongside CC.

@@ -1,0 +1,1 @@
+A dataset in three dimensions whose first point appears twice. The duplicate contributes distance zero once the first center is chosen, so it should never be selected again; if your output repeats a center, check how you compute the distance from a point to the set of centers.

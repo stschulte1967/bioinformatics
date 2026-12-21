@@ -1,0 +1,41 @@
+#include <iostream>
+#include <string>
+#include <tuple>
+#include <sstream>
+#include <vector>
+#include <unordered_map>
+#include <algorithm>
+#include <iterator>
+#include <cctype>
+#include <cassert>
+#include <ranges>
+#include <unordered_set>
+#include <map>
+#include <set>
+#include <functional>
+#include <numeric>
+#include <utility>
+#include <array>
+#include <deque>
+#include <queue>
+#include <stack>
+#include <cstdint>
+#include <cstring>
+#include <cmath>
+#include <limits>
+#include <optional>
+#include <variant>
+
+// Please do not remove package declarations because these are used by the autograder.
+
+using Matrix = std::vector<std::vector<double>>;
+
+// Insert your ViterbiDecoding function here, along with any subroutines you need
+std::vector<std::string> ViterbiDecoding(const std::string& x,
+                                         const std::vector<char>& alphabet,
+                                         const std::vector<std::string>& states,
+                                         const Matrix& transition,
+                                         const Matrix& emission){
+    std::vector<std::string> path{};
+    return path;
+}

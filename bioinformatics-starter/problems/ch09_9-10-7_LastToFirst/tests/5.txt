@@ -1,0 +1,1 @@
+A DNA Transform (the Burrows-Wheeler transform of AATCGGGTTCAATCGGGGT$), the alphabet you will meet everywhere else in this chapter. Position 13 holds a "G", the fourth "G" in the last column. Eight symbols of Transform are strictly smaller than "G" (the terminator, four "A"s, and three "C"s), so the answer is 8 + 3 = 11 - both halves of the count have to be right.

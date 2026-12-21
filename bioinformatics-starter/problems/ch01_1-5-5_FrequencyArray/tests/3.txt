@@ -1,0 +1,1 @@
+This dataset checks if you have an off-by-one error at the beginning of Text (i.e. you are not counting the first k-mer in Text). There are two instances of AA (TTAAA and TTAAA), but there is one instance of TA (TTAAA) and one instance of TT (TTAAA).

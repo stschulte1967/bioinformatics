@@ -1,0 +1,1 @@
+This test checks that your algorithm is able to convert from cycle to chromosome and get the correct integer for the chromosome label. Since this input is in increasing edge order, all of the chromosome numbers should be positive.

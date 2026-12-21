@@ -1,0 +1,1 @@
+Another general case where there are 4 input species with a 4 × 4 distance matrix.

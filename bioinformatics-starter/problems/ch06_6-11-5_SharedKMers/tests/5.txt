@@ -1,0 +1,1 @@
+This test checks that your algorithm is able to identify shared k-mers for two matching sequences.

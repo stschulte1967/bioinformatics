@@ -1,0 +1,26 @@
+package main
+
+import (
+	"bufio"
+	"fmt"
+	"os"
+	"strings"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Standard integer mass table for the 20 amino acids (plus toy alphabet X=4, Z=5)
+var AminoMassTable = map[byte]int{
+	'G': 57, 'A': 71, 'S': 87, 'P': 97, 'V': 99,
+	'T': 101, 'C': 103, 'I': 113, 'L': 113, 'N': 114, 'D': 115,
+	'K': 128, 'Q': 128, 'E': 129, 'M': 131, 'H': 137,
+	'F': 147, 'R': 156, 'Y': 163, 'W': 186,
+	'X': 4, 'Z': 5,
+}
+
+// Insert your PeptideToVector function here, along with any subroutines you need
+// Returns a binary vector of length equal to the total mass, with 1s at prefix mass positions.
+func PeptideToVector(peptide string) []int {
+  var _result0 []int
+  return _result0
+}

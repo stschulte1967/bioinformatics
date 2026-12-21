@@ -1,0 +1,8 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your median_string function here, along with any subroutines you need
+def median_string(dna: list[str], k: int) -> str:
+    """Identifies the median string of length k in a collection of longer strings."""
+    return ""

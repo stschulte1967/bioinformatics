@@ -1,0 +1,15 @@
+package main
+
+  import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"    
+)
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your GenomePath function here, along with any subroutines you need 
+func GenomePath( path []string) string{
+  var _result0 string
+  return _result0
+}

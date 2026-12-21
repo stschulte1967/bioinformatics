@@ -1,0 +1,1 @@
+This test dataset checks if your code is checking the first sequence in Dna. If your code only checks the last two sequences in the dataset, the 3-mer AAA exists perfectly in both and will thus be output. If your code checks the first sequence of Dna (AACAA), however, it will find that AAA does not appear. Thus, AAA is not a motif in Dna, and no sequences should be output.

@@ -1,0 +1,1 @@
+A length-411 vector whose optimum is the five-amino-acid peptide GASPV.

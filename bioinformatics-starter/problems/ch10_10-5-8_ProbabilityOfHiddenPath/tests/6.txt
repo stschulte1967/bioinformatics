@@ -1,0 +1,1 @@
+A shorter path through the sample dataset's HMM: four transitions plus the initial 1/2 factor.

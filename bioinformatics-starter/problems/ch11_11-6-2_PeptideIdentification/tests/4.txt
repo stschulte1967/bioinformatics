@@ -1,0 +1,1 @@
+Both of the optimum's masses are ambiguous: 113 is shared by isoleucine and leucine, 128 by lysine and glutamine. Only the substring that actually occurs in the proteome is the answer.

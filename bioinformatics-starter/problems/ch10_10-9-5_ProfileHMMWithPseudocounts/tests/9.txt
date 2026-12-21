@@ -1,0 +1,1 @@
+Every column has half its symbols as spaces, which is at least theta = 0.1, so there are NO match columns. The states are just S, I0, and E; check that your pseudocount step still normalizes the S and I0 rows over their two allowed transitions (to I0 and E).

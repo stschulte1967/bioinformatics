@@ -1,0 +1,17 @@
+package main
+
+import (
+  "bufio"
+  "fmt"
+  "os"
+  "strconv"
+  "strings"
+)
+
+// Please do not remove package imports because these are used by the autograder.
+
+// Insert your PartialSuffixArray function here, along with any subroutines you need
+func PartialSuffixArray(Text string, K int) [][]int {
+  var _result0 [][]int
+  return _result0
+}

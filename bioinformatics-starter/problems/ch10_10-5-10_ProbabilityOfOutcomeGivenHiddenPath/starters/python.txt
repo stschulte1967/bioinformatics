@@ -1,0 +1,15 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+def probability_of_outcome_given_hidden_path(x: str,
+                                            alphabet: list[str],
+                                            path: list[str],
+                                            states: list[str],
+                                            emission: list[list[float]]) -> float:
+    """
+    Return Pr(x | path) = product over i of emission[path[i]][x[i]].
+    Assumes len(x) == len(path).
+    emission is an n_states x n_alphabet matrix aligned with `states` (rows) and `alphabet` (cols).
+    """
+    return 0.0

@@ -1,0 +1,1 @@
+A single-symbol outcome: no transitions are used, and the answer is decided by the initial factor (equal for both states) times one emission probability.

@@ -1,0 +1,1 @@
+This simple dataset is used to check if your code correctly reconstructs the longest common subsequence from the backtracking matrix. Common errors include forgetting to reverse the reconstruction before returning (result: CA), terminating reconstruction too early (result: C), and starting reconstruction too late (result: A).

@@ -1,0 +1,12 @@
+import sys
+import itertools as it
+
+# Please do not remove package declarations because these are used by the autograder.
+
+DistMatrix = list[list[int]]
+WeightedEdge = tuple[int, int, float]
+
+
+# Insert your upgma function here, along with any subroutines you need
+def upgma(D: DistMatrix) -> list[WeightedEdge]:
+    return []

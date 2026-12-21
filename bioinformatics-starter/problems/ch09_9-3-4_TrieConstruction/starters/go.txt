@@ -1,0 +1,17 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+    "strings"
+    "strconv"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your TrieConstruction function here, along with any subroutines you need
+func TrieConstruction(Patterns []string) [][]string {
+  var _result0 [][]string
+  return _result0
+}

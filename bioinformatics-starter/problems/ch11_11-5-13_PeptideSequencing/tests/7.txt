@@ -1,0 +1,1 @@
+Every entry of this toy vector is negative, so the maximum score is negative; your code must still return the best peptide (ZX here beats XZ) rather than give up on negative scores.

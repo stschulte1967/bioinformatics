@@ -1,0 +1,11 @@
+// Please do not remove package imports because these are used by the autograder.
+import java.util.*;
+import java.io.*;
+import java.util.stream.Collectors;
+
+class solution {
+    // Insert your TopologicalOrdering function here, along with any subroutines you need
+    public static List<Integer> TopologicalOrdering(Map<Integer, List<Integer>> Graph) {
+        return null;
+    }
+}

@@ -1,0 +1,15 @@
+import sys
+import math
+
+# Please do not remove package declarations because these are used by the autograder.
+
+def align_sequence_to_profile_hmm(x: str,
+                                  theta: float,
+                                  sigma: float,
+                                  alphabet: list[str],
+                                  alignment: list[str]) -> list[str]:
+    """
+    Align x to HMM(Alignment, theta, sigma) and return the optimal hidden path
+    as a list of state names.
+    """
+    return []

@@ -1,0 +1,1 @@
+The complete directed graph on 5 nodes: every node has in- and out-degree 4, and the cycle uses all 20 edges (21 nodes printed).

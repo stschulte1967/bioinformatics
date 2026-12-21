@@ -1,0 +1,180 @@
+
+// --- BEGIN auto-generated runner support (do not edit) ---
+// Types are named in full on purpose: this is appended AFTER the learner's
+// class, and Java requires every import to precede all type declarations.
+class _Runner {
+    static boolean learnerPrinted = false;
+    static boolean atLineStart = true;
+    static boolean answerStarted = false;
+    static java.io.PrintStream real = System.out;
+
+    static void watchStandardOut() {
+        java.io.OutputStream watching = new java.io.FilterOutputStream(real) {
+            @Override
+            public void write(int oneByte) throws java.io.IOException {
+                learnerPrinted = true;
+                atLineStart = (oneByte == '\n');
+                real.write(oneByte);
+            }
+
+            @Override
+            public void write(byte[] bytes, int offset, int length) throws java.io.IOException {
+                if (length > 0) {
+                    learnerPrinted = true;
+                    atLineStart = (bytes[offset + length - 1] == '\n');
+                }
+                real.write(bytes, offset, length);
+            }
+        };
+        System.setOut(new java.io.PrintStream(watching, true));
+    }
+
+    static void beginAnswer() {
+        if (answerStarted) {
+            return;
+        }
+        answerStarted = true;
+        if (learnerPrinted) {
+            if (!atLineStart) {
+                real.println();
+            }
+            real.println("----- your answer is below -----");
+        }
+    }
+
+    static void print(Object value) {
+        beginAnswer();
+        real.print(value);
+    }
+
+    static void println(Object value) {
+        beginAnswer();
+        real.println(value);
+    }
+
+    static void println() {
+        beginAnswer();
+        real.println();
+    }
+
+    static void printf(String format, Object... values) {
+        beginAnswer();
+        real.printf(format, values);
+    }
+
+    static void reportCrash(Throwable problem) {
+        beginAnswer();
+        real.flush();
+        real.println("----- your code crashed; the error is below -----");
+        real.println(problem);
+    }
+}
+// --- END auto-generated runner support ---
+public class Main {
+    static List<String> splitBlocks(String s) {
+        String[] parts = s.split("--------");
+        List<String> out = new ArrayList<>();
+        for (String p : parts) {
+            String t = p.trim();
+            if (!t.isEmpty()) out.add(t);
+        }
+        return out;
+    }
+
+    static String readAllStdin() throws IOException {
+        StringBuilder sb = new StringBuilder();
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        String line;
+        while ((line = br.readLine()) != null) sb.append(line).append("\n");
+        if (sb.length() > 0) sb.setLength(sb.length() - 1);
+        return sb.toString();
+    }
+
+    static String fmtProb(double p) {
+        if (Math.abs(p) < 5e-13) return "0";
+        String s = String.format(Locale.US, "%.3f", p);
+        while (s.endsWith("0")) s = s.substring(0, s.length() - 1);
+        if (s.endsWith(".")) s = s + "0";
+        return s;
+    }
+
+    static String joinAlphabet(List<Character> alphabet) {
+        StringBuilder sb = new StringBuilder();
+        for (int i = 0; i < alphabet.size(); i++) {
+            if (i > 0) sb.append(" ");
+            sb.append(alphabet.get(i));
+        }
+        return sb.toString();
+    }
+
+    static String formatMatrix(List<String> rows, List<String> cols, double[][] mat) {
+        StringBuilder sb = new StringBuilder();
+        sb.append("\t").append(String.join("\t", cols)).append("\n");
+        for (int i = 0; i < rows.size(); i++) {
+            sb.append(rows.get(i));
+            for (int j = 0; j < cols.size(); j++) {
+                sb.append("\t").append(fmtProb(mat[i][j]));
+            }
+            sb.append("\n");
+        }
+        return sb.toString().stripTrailing();
+    }
+
+    static String formatEmission(List<String> rows, List<Character> alphabet, double[][] em) {
+        StringBuilder sb = new StringBuilder();
+        sb.append("\t");
+        for (int j = 0; j < alphabet.size(); j++) {
+            if (j > 0) sb.append("\t");
+            sb.append(alphabet.get(j));
+        }
+        sb.append("\n");
+        for (int i = 0; i < rows.size(); i++) {
+            sb.append(rows.get(i));
+            for (int j = 0; j < alphabet.size(); j++) {
+                sb.append("\t").append(fmtProb(em[i][j]));
+            }
+            sb.append("\n");
+        }
+        return sb.toString().stripTrailing();
+    }
+
+    public static void _guardedMain(String[] args) throws Exception {
+        String input = readAllStdin();
+        List<String> blocks = splitBlocks(input);
+
+        String[] first = blocks.get(0).trim().split("\\s+");
+        double theta = Double.parseDouble(first[0]);
+        double sigma = Double.parseDouble(first[1]);
+
+        List<Character> alphabet = new ArrayList<>();
+        for (String tok : blocks.get(1).trim().split("\\s+")) {
+            if (!tok.isEmpty()) alphabet.add(tok.charAt(0));
+        }
+
+        List<String> alignment = new ArrayList<>();
+        for (String row : blocks.get(2).split("\\R")) {
+            row = row.trim();
+            if (!row.isEmpty()) alignment.add(row);
+        }
+
+        solution.Result res = solution.ProfileHMMWithPseudocounts(theta, sigma, alphabet, alignment);
+
+        _Runner.println(String.join(" ", res.states));
+        _Runner.println("--------");
+        _Runner.println(joinAlphabet(res.alphabet));
+        _Runner.println("--------");
+        _Runner.println(formatMatrix(res.states, res.states, res.transition));
+        _Runner.println("--------");
+        _Runner.println(formatEmission(res.states, res.alphabet, res.emission));
+    }
+
+    public static void main(String[] args) {
+        _Runner.watchStandardOut();
+        try {
+            _guardedMain(args);
+        } catch (Throwable problem) {
+            _Runner.reportCrash(problem);
+        }
+    }
+
+}

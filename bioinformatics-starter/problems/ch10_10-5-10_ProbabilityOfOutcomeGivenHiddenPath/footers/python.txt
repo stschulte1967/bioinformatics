@@ -1,0 +1,129 @@
+# --- BEGIN auto-generated runner support (do not edit) ---
+import sys as _sys
+import traceback as _traceback
+
+
+class _AnswerChannel:
+    """Pass the learner's prints through, and note that they happened."""
+
+    def __init__(self, stream):
+        self._stream = stream
+        self.used = False
+
+    def write(self, text):
+        """Forward one write, remembering the learner produced output."""
+        if text:
+            self.used = True
+        return self._stream.write(text)
+
+    def flush(self):
+        """Flush the underlying stream."""
+        return self._stream.flush()
+
+    def __getattr__(self, name):
+        """Defer anything else to the real stream."""
+        return getattr(self._stream, name)
+
+
+try:
+    _sys.stdout.reconfigure(line_buffering=True)
+except AttributeError:
+    pass
+_sys.stdout = _AnswerChannel(_sys.stdout)
+_answer_started = []
+
+
+def _begin_answer():
+    """Mark where the answer starts, but only if the learner printed."""
+    if _answer_started:
+        return
+    _answer_started.append(True)
+    if _sys.stdout.used:
+        _sys.stdout.write("%s\n" % "----- your answer is below -----")
+
+
+def _answer_print(*values, **options):
+    """Emit part of the answer."""
+    _begin_answer()
+    return print(*values, **options)
+
+
+def _answer_write(text):
+    """Emit part of the answer, for footers that use sys.stdout.write."""
+    _begin_answer()
+    return _sys.stdout.write(text)
+
+
+def _run_guarded(entry):
+    """Run the program, reporting a crash instead of dying on it."""
+    try:
+        entry()
+    except Exception:
+        _sys.stdout.flush()
+        print("%s" % "----- your code crashed; the error is below -----")
+        _traceback.print_exc(file=_sys.stdout)
+# --- END auto-generated runner support ---
+
+def _split_blocks(text: str) -> list[str]:
+    parts = [p.strip("\n") for p in text.strip().split("--------")]
+    return [p.strip() for p in parts if p.strip()]
+
+def _parse_symbols(block: str) -> list[str]:
+    return block.strip().split()
+
+def _parse_path(block: str) -> list[str]:
+    # Path line is typically like "ABABBBAAAA" (no spaces).
+    s = block.strip()
+    return [ch for ch in s]
+
+def _parse_emission_table(block: str, states: list[str], alphabet: list[str]) -> list[list[float]]:
+    # Dense matrix aligned to `states` (rows) and `alphabet` (cols)
+    row_idx = {s: i for i, s in enumerate(states)}
+    col_idx = {a: j for j, a in enumerate(alphabet)}
+    n = len(states)
+    m = len(alphabet)
+    E = [[0.0] * m for _ in range(n)]
+
+    lines = [ln.rstrip("\n") for ln in block.splitlines() if ln.strip() != ""]
+    header = lines[0].split()  # column labels (alphabet symbols)
+
+    for r in lines[1:]:
+        toks = r.split()
+        row_state = toks[0]
+        vals = list(map(float, toks[1:]))
+
+        ri = row_idx[row_state]
+        for j, sym in enumerate(header):
+            cj = col_idx[sym]
+            E[ri][cj] = vals[j]
+
+    return E
+
+class _Testing(object):
+    @staticmethod
+    def parse_input(test_input: str):
+        blocks = _split_blocks(test_input)
+        x = blocks[0].strip()
+        alphabet = _parse_symbols(blocks[1])
+        path = _parse_path(blocks[2])
+        states = _parse_symbols(blocks[3])
+        emission = _parse_emission_table(blocks[4], states, alphabet)
+        return (x, alphabet, path, states, emission)
+
+    @staticmethod
+    def formated(result: float) -> str:
+        return str(result)
+
+    @staticmethod
+    def run_test():
+        test_input = sys.stdin.read()
+        data = _Testing.parse_input(test_input)
+        res = probability_of_outcome_given_hidden_path(*data)
+        _answer_print(_Testing.formated(res))
+
+def main():
+    _Testing.run_test()
+
+if __name__ == "__main__":
+    _run_guarded(main)
+

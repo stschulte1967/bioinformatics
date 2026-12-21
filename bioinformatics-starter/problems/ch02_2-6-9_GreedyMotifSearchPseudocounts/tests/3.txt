@@ -1,0 +1,1 @@
+This dataset checks your pseudocount implementation on a larger input. If your output is GAGGC TCATC TCGGC GAGTC GCAGC GCGGC GCGGC GCATC, you are running GreedyMotifSearch without applying pseudocounts.

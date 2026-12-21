@@ -1,0 +1,1 @@
+The smallest possible instance: a single row with a single symbol over a one-letter alphabet. One match column; the pseudocount step still spreads sigma over the allowed transitions, so S -> M1 gets (1 + 0.01)/(1 + 0.03).

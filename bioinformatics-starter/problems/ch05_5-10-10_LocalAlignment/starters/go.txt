@@ -1,0 +1,17 @@
+package main
+
+import (
+    "fmt"
+    "bufio"
+    "os"
+)
+
+// Please do not remove package declarations because these are used by the autograder.
+
+// Insert your LocalAlignment function here, along with any subroutines you need 
+func LocalAlignment(match float64, mismatch float64, gap float64, s string, t string ) (float64, string, string){
+  var _result0 float64
+  var _result1 string
+  var _result2 string
+  return _result0, _result1, _result2
+}

@@ -1,0 +1,1 @@
+Leucine's mass 113 is shared with isoleucine and glutamine's 128 with lysine, so IQ, LK and IK all produce this same vector: the peptide vector cannot tell those pairs apart.

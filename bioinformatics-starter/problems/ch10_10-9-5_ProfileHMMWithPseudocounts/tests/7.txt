@@ -1,0 +1,1 @@
+Two insertion columns before the single match column: the I0 self-loop is observed twice in one row, and pseudocounts spread the rest.

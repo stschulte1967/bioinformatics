@@ -1,0 +1,1 @@
+A gapless two-column alignment of identical rows AA, aligned against x = AB: the profile strongly expects A in both columns, but the B must still be placed; the best path is M1 M2 with M2 emitting the unlikely B (pseudocount mass).

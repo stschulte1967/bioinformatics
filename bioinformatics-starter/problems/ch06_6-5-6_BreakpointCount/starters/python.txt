@@ -1,0 +1,11 @@
+import sys
+
+# Please do not remove package declarations because these are used by the autograder.
+
+# Insert your breakpoint_count function here, along with any subroutines you need
+def breakpoint_count(P: list[int]) -> int:
+    """
+    Calculates the number of breakpoints in the given permutation.
+    """
+    return 0
+

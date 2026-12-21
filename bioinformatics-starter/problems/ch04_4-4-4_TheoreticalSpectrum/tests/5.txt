@@ -1,0 +1,1 @@
+A 24-residue peptide containing all 20 standard amino acids, so every row of the mass table is exercised.
