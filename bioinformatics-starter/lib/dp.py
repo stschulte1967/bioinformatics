@@ -30,6 +30,22 @@ def output_lcs(backtrack: list[list[str]], v:str, i:int, j:int) -> str:
     else:
         return output_lcs(backtrack, v, i-1, j-1) + v[i-1]
 
+def reverse_complement(text:str) -> str:
+    reverseText = ""
+    for c in text[::-1]:
+        match c:
+            case 'A':
+                reverseText += 'T'
+            case 'T':
+                reverseText += 'A'
+            case 'C':
+                reverseText += 'G'
+            case 'G':
+                reverseText += 'C'
+            case _:
+                reverseText = 'X'
+    return reverseText
+
 def hamming_distance(s1: str,s2: str) -> int:
     """Calculate the Hamming distance between two strings."""
     n = len(s1)
@@ -97,3 +113,111 @@ def order_topological(graph: dict[int, list[int]]) -> list[int]:
         sys.exit("graph is not a DAG") 
     return new_order
 
+def approximate_pattern_matching(pattern: str, text: str, d: int) -> list[int]:
+    positions: list[int] = []
+    textlen = len(text)
+    patternlen = len(pattern)
+    for i in range(textlen - patternlen + 1):
+        if hamming_distance(text[i:i+patternlen], pattern) <= d:
+            positions.append(i)
+    return positions
+
+def approximate_pattern_count(text: str, pattern:str, d:int) -> int:
+    """Count the occurrences of a pattern in a text, allowing for up to d mismatches."""
+    count: int = 0
+    textlen: int = len(text)
+    patternlen: int  = len(pattern)
+    for i in range(textlen - patternlen + 1):
+        if hamming_distance(text[i:i+patternlen], pattern) <= d:
+            count += 1
+    return count
+
+def frequent_words_with_mismatches(text: str, k: int, d: int) -> list[str]:
+    frequentPatterns: list[str] = []
+    freqMap: dict[str, int] = {}
+    n = len(text)
+    for i in range(n - k + 1):
+        pattern = text[i:i+k]
+        neighborhood = neighbors(pattern, d)
+        for neighbor in neighborhood:
+            if neighbor in freqMap:
+                freqMap[neighbor] += 1
+            else:
+                freqMap[neighbor] = 1
+ 
+    maxFreq = max(freqMap.values())
+    for key, value in freqMap.items():
+        if value == maxFreq:
+            frequentPatterns.append(key)
+    return frequentPatterns
+
+def frequent_words_mismatches_reverse_complements(text: str, k: int, d: int) -> list[str]:
+    """Find the most frequent k-mers with up to d mismatches in a text, including reverse complements."""
+    frequentPatterns: list[str] = []
+    freqMap: dict[str, int] = {}
+    n = len(text)
+    for i in range(n - k + 1):
+        pattern = text[i:i+k]
+        neighborhood = neighbors(pattern, d) + neighbors(reverse_complement(pattern), d)
+        for neighbor in neighborhood:
+            if neighbor in freqMap:
+                freqMap[neighbor] += 1
+            else:
+                freqMap[neighbor] = 1
+ 
+    maxFreq = max(freqMap.values())
+    for key, value in freqMap.items():
+        if value == maxFreq:
+            frequentPatterns.append(key)
+    return frequentPatterns
+
+def motif_enumeration(dna: list[str], k: int, d: int) -> list[str]:
+    """Implements the MotifEnumeration algorithm."""
+    patterns: set[str] = set()
+    for string in dna:
+        for i in range(len(string) - k + 1):
+            pattern = string[i:i+k]
+            neighborhood = neighbors(pattern, d)
+            for neighbour in neighborhood:
+                found = True
+                for string2 in dna:
+                    if not any([hamming_distance(neighbour, string2[j:j+k]) <= d for j in range(len(string2) - k + 1)]):
+                        found = False
+                        break
+                if found:
+                    patterns.add(neighbour)
+    return list(patterns)
+
+def longest_path_in_dag(s: int, t: int, e: dict[int, list[tuple[int, int]]]) -> tuple[int, list[int]]:
+    """
+    Calculate the longest path between two nodes in a weighted directed acyclic graph.
+
+    Args:
+    s (int): The starting node.
+    t (int): The ending node.
+    e (dict[int, list[tuple[int, int]]]): A dictionary representing the graph, where keys are nodes,
+        and values are lists of tuples (neighbor, weight).
+
+    Returns:
+    tuple[int, list[int]]: A tuple containing the length of the longest path and the list of nodes in the path.
+    """
+    e= dict(sorted(e.items()))
+    pos: dict[int,tuple[int,int]] = {}
+    pos[s] = (0,-1)
+    for start, values in e.items():
+        for target in values:
+            end = target[0]
+            weight = target[1]
+            if end not in pos:
+                pos[end] = (pos[start][0] + weight, start)
+            elif (pos[start][0] + weight) > pos[end][0]: 
+                pos[target[0]] = (pos[start][0] + weight, start)
+    #print(pos)
+    predecesor = pos[t][1]
+    order = [t]
+    while predecesor != -1:
+        order = [predecesor] + order
+        predecesor = pos[predecesor][1] 
+        
+
+    return (pos[t][0], order)

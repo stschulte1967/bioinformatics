@@ -6,6 +6,7 @@ from lib.dp import (
     neighbors,
     nodes_without_incoming_edges,
     output_lcs,
+    longest_path_in_dag
 )
 
 
@@ -87,6 +88,32 @@ class NodesWithoutIncomingEdgesTests(unittest.TestCase):
             graph = {0: [1], 1: [2], 3: [1], 4: [2]}
     
             self.assertEqual(nodes_without_incoming_edges(graph), [0, 3, 4])
+
+class ComparingQuiz1(unittest.TestCase):
+    def test_longest_common_sequence(self):
+        s: str = "TGTACG"
+        t: str = "GCTAGT"
+
+        self.assertEqual(output_lcs(lcs_back_track(s, t), s, len(s), len(t)), "GTAG")
+
+    def test_dag(self):
+        e: dict[int, list[tuple[int, int]]] = {}
+       
+        e = {0:[(1,3),(2,6),(3,5)],1:[(2,2),(5,4)], 
+             2:[(4,4),(5,3),(6,7)],3:[(4,4),(5,5)],
+             4:[(6,2)],5:[(6,1)] }
+
+        self.assertCountEqual(longest_path_in_dag(0,6,e), (13,[1, 2, 3]))
+
+    #def test_disconnected_nodes(self):
+    #    graph = {0: [1, 2], 1: [3], 2: [], 3: []}
+
+    #    self.assertEqual(nodes_without_incoming_edges(graph), [0])
+
+    #def test_for_example1_graph(self):
+    #        graph = {0: [1], 1: [2], 3: [1], 4: [2]}
+    # 
+    #        self.assertEqual(nodes_without_incoming_edges(graph), [0, 3, 4])
 
 
 if __name__ == "__main__":
