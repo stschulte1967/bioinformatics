@@ -10,4 +10,4 @@ def longest_common_subsequence(s: str, t: str) -> str:
     """
     Calculate the longest common subsequence of two strings.
     """
-    return  output_lcs(lcs_back_track(s,t),s, len(s), len(t)) # Implement the function logic here
+    return  output_lcs(lcs_back_track(s,t)[1],s, len(s), len(t)) # Implement the function logic here

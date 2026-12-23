@@ -1,24 +1,30 @@
 import copy
 import sys
 
-def lcs_back_track(v: str, w: str)->list[list[str]]:
+def lcs_back_track(v: str, w: str, m: float = 1.0, mm: float = 0.0, indel: float = 0.0  )-> tuple[float,list[list[str]]]:
     len_v = len(v) + 1
     len_w = len(w) + 1
     backtrack: list[list[str]] = [["" for _ in range(len_w)] for _ in range(len_v)]
-    s: list[list[int]] = [[0 for _ in range(len_w)] for _ in range(len_v)]
+    s: list[list[float]] = [[0 for _ in range(len_w)] for _ in range(len_v)]
+    for i in range(1,len_v):
+        s[i][0] = s[i-1][0] - indel
+        backtrack[i][0] = "|"
+    for j in range(1,len_w):
+            s[0][j] = s[0][j-1] - indel
+            backtrack[0][j] = "-"
     for i in range(1,len_v):
         for j in range(1,len_w):
-            match = 0
+            match = -mm
             if v[i-1] == w[j-1]:
-                match = 1
-            s[i][j] = max([s[i-1][j], s[i][j-1], s[i-1][j-1] + match])
-            if s[i][j] == s[i-1][j]:
+                match = m
+            s[i][j] = max([s[i-1][j] - indel, s[i][j-1] - indel, s[i-1][j-1] + match])
+            if s[i][j] == s[i-1][j] - indel:
                 backtrack[i][j] = "|"
-            elif s[i][j] == s[i][j-1]:
+            elif s[i][j] == s[i][j-1] - indel:
                 backtrack[i][j] = "-"
             elif s[i][j] == s[i-1][j-1] + match:
                 backtrack[i][j] = "\\"
-    return backtrack
+    return s[len(v)][len(w)], backtrack
 
 def output_lcs(backtrack: list[list[str]], v:str, i:int, j:int) -> str:
     if i == 0 or j == 0:
@@ -29,6 +35,20 @@ def output_lcs(backtrack: list[list[str]], v:str, i:int, j:int) -> str:
         return output_lcs(backtrack, v, i, j-1)
     else:
         return output_lcs(backtrack, v, i-1, j-1) + v[i-1]
+
+def output_alignments(backtrack: list[list[str]], s:str, t:str, i:int, j:int) -> tuple[str,str]:
+    if i == 0 and j == 0:
+        return "",""
+    if backtrack[i][j] == "|":
+        part1, part2 = output_alignments(backtrack, s, t, i-1, j)
+        return part1 + s[i-1], part2 + "-"
+    elif backtrack[i][j] == "-":
+        part1, part2 = output_alignments(backtrack, s, t, i, j-1)
+        return part1 + "-", part2 + t[j-1]
+    else: 
+        part1, part2 = output_alignments(backtrack, s, t, i-1, j-1)
+        return part1 + s[i-1], part2 + t[j-1]
+
 
 def reverse_complement(text:str) -> str:
     reverseText = ""

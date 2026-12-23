@@ -1,4 +1,5 @@
 import sys
+from lib.dp import lcs_back_track, output_alignments
 
 # Please do not remove package declarations because these are used by the autograder.
 
@@ -18,4 +19,7 @@ def global_alignment(match_reward: float, mismatch_penalty: float, indel_penalty
     Returns:
     tuple[float, str, str]: A tuple containing the alignment score and the aligned strings.
     """
-    return (0.0, "", "")  # Implement the function logic here
+    lcs,backtrack = lcs_back_track(s, t, match_reward, mismatch_penalty, indel_penalty)
+    align_s, align_t = output_alignments(backtrack, s, t, len(s), len(t))
+
+    return (lcs, align_s, align_t)  # Implement the function logic here
